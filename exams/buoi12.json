@@ -1,0 +1,309 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Khảo Sát Hàm Số",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Hàm số $y = -x^3 + 6x^2 - 9x + 2$ đồng biến trên khoảng nào dưới đây?",
+      "o": [
+        "$(1; 3)$",
+        "$(-\\infty; 1)$",
+        "$(3; +\\infty)$",
+        "$(0; 3)$"
+      ],
+      "a": 0,
+      "solved": true,
+      "sol": [
+        "Tập xác định: $D = \\mathbb{R}$.",
+        "Tính đạo hàm: $y' = -3x^2 + 12x - 9$.",
+        "Giải phương trình $y' = 0 \\Leftrightarrow -3x^2 + 12x - 9 = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$.",
+        "Vì hệ số của $x^2$ trong $y'$ là $-3 < 0$ nên $y' > 0 \\Leftrightarrow x \\in (1; 3)$.",
+        "Vậy hàm số đồng biến trên khoảng $(1; 3)$. Chọn đáp án đầu tiên."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Hàm số $y = \\frac{1}{3}x^3 - x^2 - 3x + 4$ đạt cực tiểu tại điểm nào sau đây?",
+      "o": [
+        "$x = -1$",
+        "$x = 1$",
+        "$x = 3$",
+        "$x = -3$"
+      ],
+      "a": 2,
+      "solved": true,
+      "sol": [
+        "Tập xác định: $D = \\mathbb{R}$.",
+        "Tính đạo hàm: $y' = x^2 - 2x - 3$.",
+        "Giải phương trình $y' = 0 \\Leftrightarrow x = -1$ hoặc $x = 3$.",
+        "Tính đạo hàm cấp hai: $y'' = 2x - 2$.",
+        "Ta có $y''(-1) = -4 < 0$ (cực đại) và $y''(3) = 4 > 0$ (cực tiểu).",
+        "Vậy hàm số đạt cực tiểu tại $x = 3$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Số đường tiệm cận đứng của đồ thị hàm số $y = \\frac{\\sqrt{x+4}-2}{x^2-2x}$ là",
+      "o": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Điều kiện xác định: $x + 4 \\ge 0$ và $x^2 - 2x \\ne 0 \\Leftrightarrow x \\ge -4, x \\ne 0, x \\ne 2$.",
+        "Nghiệm của mẫu số là $x = 0$ và $x = 2$ (đều thỏa mãn $x \\ge -4$).",
+        "Xét tại $x = 0$: $\\lim_{x \\to 0} \\frac{\\sqrt{x+4}-2}{x(x-2)} = \\lim_{x \\to 0} \\frac{x}{x(x-2)(\\sqrt{x+4}+2)} = \\lim_{x \\to 0} \\frac{1}{(x-2)(\\sqrt{x+4}+2)} = -\\frac{1}{8}$ (hữu hạn), nên $x = 0$ không phải tiệm cận đứng.",
+        "Xét tại $x = 2$: tử số tiến tới $\\sqrt{6} - 2 > 0$, mẫu số tiến tới $0$, nên $\\lim_{x \\to 2^+} y = +\\infty$ và $\\lim_{x \\to 2^-} y = -\\infty$. Do đó $x = 2$ là tiệm cận đứng.",
+        "Vậy đồ thị hàm số có đúng $1$ đường tiệm cận đứng."
+      ]
+    },
+    {
+      "t": "drag",
+      "q": "Cho hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$ và hàm số $y = f'(x)$ là hàm bậc ba có đồ thị như hình vẽ. Kéo ô vuông thích hợp thả vào vị trí tương ứng:<br>Hàm số $y = f(x)$ có [[0]] điểm cực trị.<br>Giá trị lớn nhất của hàm số $g(x) = f(x) + \\frac{1}{2}x^2 - 2x$ trên đoạn $[-1; 2]$ bằng [[1]].",
+      "graph": {
+        "fn": [
+          "(x+1)*(x-1)*(x-2)"
+        ],
+        "x": [
+          -2,
+          3
+        ],
+        "y": [
+          -3,
+          4
+        ],
+        "xstep": 1,
+        "ystep": 1,
+        "pts": [
+          {
+            "x": -1,
+            "y": 0,
+            "t": "-1"
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "t": "2"
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "t": "1"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "t": "2"
+          }
+        ]
+      },
+      "c": [
+        "$2$",
+        "$3$",
+        "$f(-1) + \\frac{5}{2}$",
+        "$f(2) - 2$",
+        "$f(0)$",
+        "$1$"
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "solved": true,
+      "sol": [
+        "Ô [[0]]: Từ đồ thị $y = f'(x)$, ta thấy đồ thị cắt trục hoành và đổi dấu tại $3$ điểm phân biệt $x = -1, x = 1, x = 2$. Vậy hàm số $y = f(x)$ có $3$ điểm cực trị.",
+        "Ô [[1]]: Xét $g(x) = f(x) + \\frac{1}{2}x^2 - 2x$ trên $[-1; 2]$, ta có $g'(x) = f'(x) + x - 2 = f'(x) - (2 - x)$.",
+        "Vẽ đường thẳng $d: y = 2 - x$ đi qua hai điểm $(0; 2)$ và $(2; 0)$. Quan sát trên đoạn $[-1; 2]$, đồ thị $y = f'(x)$ nằm hoàn toàn phía dưới đường thẳng $d$ (chỉ tiếp xúc tại $(0; 2)$ và cắt tại $(2; 0)$).",
+        "Suy ra $g'(x) \\le 0, \\forall x \\in [-1; 2]$ (dấu bằng chỉ xảy ra tại $x = 0$ và $x = 2$), nên $g(x)$ nghịch biến trên $[-1; 2]$.",
+        "Do đó $\\max_{[-1; 2]} g(x) = g(-1) = f(-1) + \\frac{1}{2}(-1)^2 - 2(-1) = f(-1) + \\frac{5}{2}$."
+      ]
+    },
+    {
+      "t": "drag",
+      "q": "Cho hàm số $y = f(x) = \\frac{ax - 2}{bx + c}$ ($a, b, c \\in \\mathbb{R}$) có đồ thị như hình vẽ (nhận $x = 1$ làm tiệm cận đứng và $y = -2$ làm tiệm cận ngang). Kéo ô vuông thích hợp thả vào vị trí tương ứng:<br>Trong các số $a, b, c$ có tất cả [[0]] số dương.<br>Giá trị của tổng $a + b + c$ bằng [[1]].",
+      "graph": {
+        "fn": [
+          "(-2*x-2)/(x-1)"
+        ],
+        "x": [
+          -4,
+          6
+        ],
+        "y": [
+          -6,
+          6
+        ],
+        "xstep": 1,
+        "ystep": 1,
+        "lines": [
+          [
+            1,
+            -6,
+            1,
+            6
+          ],
+          [
+            -4,
+            -2,
+            6,
+            -2
+          ]
+        ],
+        "pts": [
+          {
+            "x": 0,
+            "y": 2,
+            "t": "2"
+          },
+          {
+            "x": -1,
+            "y": 0,
+            "t": "-1"
+          }
+        ]
+      },
+      "c": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$",
+        "$-2$",
+        "$4$"
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "solved": true,
+      "sol": [
+        "Đồ thị cắt trục tung $Oy$ tại điểm $(0; 2)$ nên $f(0) = \\frac{-2}{c} = 2 \\Rightarrow c = -1$.",
+        "Đồ thị có tiệm cận đứng $x = 1$ nên $-\\frac{c}{b} = 1 \\Rightarrow b = -c = 1$.",
+        "Đồ thị có tiệm cận ngang $y = -2$ nên $\\frac{a}{b} = -2 \\Rightarrow a = -2b = -2$.",
+        "Ô [[0]]: Với $a = -2, b = 1, c = -1$, chỉ có duy nhất $1$ số dương là $b = 1$.",
+        "Ô [[1]]: Tổng $a + b + c = -2 + 1 + (-1) = -2$."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Cho hàm số $y = f(x) = \\frac{x^2 - 2x + 2}{x - 1}$ có đồ thị là $(C)$. Mỗi phát biểu sau đây là đúng hay sai?",
+      "s": [
+        "Tổng giá trị cực đại và giá trị cực tiểu của hàm số bằng $0$.",
+        "Đường tiệm cận xiên của đồ thị $(C)$ đi qua điểm $A(0; 1)$.",
+        "Tâm đối xứng của đồ thị $(C)$ là điểm $I(1; 0)$.",
+        "Có đúng một tiếp tuyến của $(C)$ vuông góc với đường thẳng $d: x - 3y + 2 = 0$."
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "solved": true,
+      "sol": [
+        "Biến đổi hàm số: $f(x) = \\frac{(x-1)^2 + 1}{x - 1} = x - 1 + \\frac{1}{x - 1}$, tập xác định $D = \\mathbb{R} \\setminus \\{1\\}$.",
+        "Ý 1 (Đúng): $f'(x) = 1 - \\frac{1}{(x-1)^2} = 0 \\Leftrightarrow (x-1)^2 = 1 \\Leftrightarrow x = 0$ hoặc $x = 2$. Khi đó $y_{CĐ} = f(0) = -2$ và $y_{CT} = f(2) = 2$, nên $y_{CĐ} + y_{CT} = 0$.",
+        "Ý 2 (Sai): Đường tiệm cận xiên là $y = x - 1$. Thay $x = 0$ được $y = -1 \\ne 1$, nên không đi qua $A(0; 1)$.",
+        "Ý 3 (Đúng): Tâm đối xứng là giao điểm của tiệm cận đứng $x = 1$ và tiệm cận xiên $y = x - 1$, tọa độ là $I(1; 0)$.",
+        "Ý 4 (Sai): Đường thẳng $d: y = \\frac{1}{3}x + \\frac{2}{3}$ có hệ số góc $\\frac{1}{3}$, nên tiếp tuyến vuông góc với $d$ có hệ số góc $k = -3$. Giải $f'(x) = -3 \\Leftrightarrow 1 - \\frac{1}{(x-1)^2} = -3 \\Leftrightarrow (x-1)^2 = \\frac{1}{4} \\Leftrightarrow x = \\frac{3}{2}$ hoặc $x = \\frac{1}{2}$, cho $2$ tiếp tuyến phân biệt."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Cho hàm số bậc ba $y = f(x) = ax^3 + bx^2 + cx + d$ ($a \\ne 0$) có đồ thị như hình vẽ. Mỗi phát biểu sau đây là đúng hay sai?",
+      "graph": {
+        "fn": [
+          "-x^3+3*x^2-1"
+        ],
+        "x": [
+          -1.5,
+          3.5
+        ],
+        "y": [
+          -2.5,
+          4
+        ],
+        "xstep": 1,
+        "ystep": 1,
+        "pts": [
+          {
+            "x": 0,
+            "y": -1,
+            "t": "-1"
+          },
+          {
+            "x": 2,
+            "y": 3,
+            "t": "(2;3)"
+          }
+        ]
+      },
+      "s": [
+        "Trong các hệ số $a, b, c, d$ có đúng $2$ số dương.",
+        "Hàm số đạt cực đại tại $x = 2$.",
+        "Phương trình $2f(x) - 5 = 0$ có $3$ nghiệm thực phân biệt.",
+        "Đồ thị đã cho là đồ thị của hàm số $y = -x^3 + 3x^2 + 1$."
+      ],
+      "a": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "solved": true,
+      "sol": [
+        "Ý 1 (Sai): Nhánh cuối đồ thị đi xuống nên $a < 0$; đồ thị cắt $Oy$ tại $(0; -1)$ nên $d = -1 < 0$; hàm số có $2$ cực trị là $x = 0$ và $x = 2$ nên $c = 0$ và $x_{CT} + x_{CĐ} = -\\frac{2b}{3a} = 2 > 0 \\Rightarrow b > 0$. Vậy chỉ có đúng $1$ số dương là $b$.",
+        "Ý 2 (Đúng): Quan sát đồ thị thấy điểm cực đại có tọa độ $(2; 3)$, nên hàm số đạt cực đại tại $x = 2$.",
+        "Ý 3 (Đúng): $2f(x) - 5 = 0 \\Leftrightarrow f(x) = 2,5$. Vì $-1 < 2,5 < 3$ nên đường thẳng $y = 2,5$ cắt đồ thị tại $3$ điểm phân biệt.",
+        "Ý 4 (Sai): Vì $f(0) = -1$ nên $d = -1$, hàm số đúng là $y = -x^3 + 3x^2 - 1$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho hàm số $f(x)$ có đạo hàm, nghịch biến và nhận giá trị dương trên khoảng $(0; +\\infty)$. Hàm số $g(x) = \\frac{f(x)}{x}$ có [[0]] điểm cực trị trên khoảng $(0; +\\infty)$.",
+      "a": [
+        0
+      ],
+      "solved": true,
+      "sol": [
+        "Trên khoảng $(0; +\\infty)$, theo giả thiết ta có $x > 0$, $f(x) > 0$ và $f'(x) \\le 0$.",
+        "Tính đạo hàm: $g'(x) = \\frac{x \\cdot f'(x) - f(x)}{x^2}$.",
+        "Vì $x \\cdot f'(x) \\le 0$ và $-f(x) < 0$ nên $x \\cdot f'(x) - f(x) < 0$ với mọi $x \\in (0; +\\infty)$.",
+        "Suy ra $g'(x) < 0, \\forall x \\in (0; +\\infty)$, nên $g(x)$ luôn nghịch biến và có $0$ điểm cực trị trên $(0; +\\infty)$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho hàm số bậc bốn $y = f(x)$ có bảng biến thiên như sau:<br><table><tr><th>$x$</th><th>$-\\infty$</th><th></th><th>$-1$</th><th></th><th>$0$</th><th></th><th>$1$</th><th></th><th>$+\\infty$</th></tr><tr><td>$f'(x)$</td><td></td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr><tr><td>$f(x)$</td><td>$+\\infty$</td><td>$\\searrow$</td><td>$-2$</td><td>$\\nearrow$</td><td>$-1$</td><td>$\\searrow$</td><td>$-2$</td><td>$\\nearrow$</td><td>$+\\infty$</td></tr></table><br>Đồ thị hàm số $g(x) = \\frac{x^2 - 1}{f^2(x) + 3f(x) + 2}$ có tất cả [[0]] đường tiệm cận (gồm cả tiệm cận đứng và tiệm cận ngang).",
+      "a": [
+        6
+      ],
+      "solved": true,
+      "sol": [
+        "Xét tiệm cận ngang: Khi $x \\to \\pm\\infty$, $f(x) \\to +\\infty$ (bậc $4$) nên mẫu $f^2(x) + 3f(x) + 2$ có bậc $8$, lớn hơn bậc $2$ của tử số $x^2 - 1$. Do đó $\\lim_{x \\to \\pm\\infty} g(x) = 0$, suy ra có $1$ tiệm cận ngang $y = 0$.",
+        "Xét tiệm cận đứng: $f^2(x) + 3f(x) + 2 = 0 \\Leftrightarrow f(x) = -1$ hoặc $f(x) = -2$.",
+        "Phương trình $f(x) = -1$ có $3$ nghiệm phân biệt là $x = 0$, $x_1 < -1$ và $x_2 > 1$. Cả $3$ nghiệm này đều không làm tử số $x^2 - 1$ bằng $0$, nên tạo ra $3$ tiệm cận đứng.",
+        "Phương trình $f(x) = -2$ có $2$ nghiệm kép (tiếp xúc tại hai điểm cực tiểu) là $x = -1$ và $x = 1$. Vì $x = \\pm 1$ chỉ là nghiệm đơn của tử $x^2 - 1 = (x-1)(x+1)$, sau khi rút gọn dưới mẫu vẫn còn nhân tử $(x-1)$ và $(x+1)$, nên $x = -1$ và $x = 1$ đều là tiệm cận đứng ($2$ tiệm cận đứng).",
+        "Tổng số đường tiệm cận của đồ thị $g(x)$ là $1 + 3 + 2 = 6$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho đồ thị hàm số $f(x) = \\frac{x^2 - x}{x - 2}$ có trục đối xứng là đường thẳng $y = ax + b$. Biết $T = a + b$, tổng tất cả các giá trị của $T$ bằng [[0]].",
+      "a": [
+        4
+      ],
+      "solved": true,
+      "sol": [
+        "Viết lại hàm số: $f(x) = x + 1 + \\frac{2}{x - 2}$.",
+        "Đồ thị hàm số có tiệm cận đứng $\\Delta_1: x - 2 = 0$ và tiệm cận xiên $\\Delta_2: x - y + 1 = 0$.",
+        "Trục đối xứng của đồ thị là hai đường phân giác của các góc tạo bởi $\\Delta_1$ và $\\Delta_2$, có phương trình: $\\frac{|x - 2|}{1} = \\frac{|x - y + 1|}{\\sqrt{2}} \\Leftrightarrow x - y + 1 = \\pm\\sqrt{2}(x - 2)$.",
+        "Trường hợp 1: $y = (1 - \\sqrt{2})x + (1 + 2\\sqrt{2}) \\Rightarrow T_1 = a_1 + b_1 = 2 + \\sqrt{2}$.",
+        "Trường hợp 2: $y = (1 + \\sqrt{2})x + (1 - 2\\sqrt{2}) \\Rightarrow T_2 = a_2 + b_2 = 2 - \\sqrt{2}$.",
+        "Tổng tất cả các giá trị của $T$ là $T_1 + T_2 = (2 + \\sqrt{2}) + (2 - \\sqrt{2}) = 4$."
+      ]
+    }
+  ]
+}

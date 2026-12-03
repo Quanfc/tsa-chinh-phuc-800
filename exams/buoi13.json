@@ -1,0 +1,202 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Khảo Sát Hàm Số & Hàm Hợp",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "tf",
+      "q": "Cho hàm số $f(x)=\\frac{1}{x-2}$ có đồ thị $(C)$. Xét tính đúng sai của các mệnh đề sau:",
+      "s": [
+        "Hàm số đã cho nghịch biến trên tập xác định của nó.",
+        "Giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $[3;5]$ bằng $\\frac{1}{3}$.",
+        "Đồ thị hàm số $y=(x^2+x)f(x)$ có đường tiệm cận xiên $y=ax+b$ với $a+b=4$.",
+        "Tiếp tuyến của $(C)$ tại điểm $M(3;1)$ tạo với hai trục tọa độ một tam giác có diện tích bằng $8$."
+      ],
+      "a": [0, 1, 1, 1],
+      "solved": true,
+      "sol": [
+        "Ý 1 (Sai): Tập xác định $D=\\mathbb{R}\\setminus\\{2\\}$, đạo hàm $f'(x)=-\\frac{1}{(x-2)^2}<0$ với mọi $x\\ne 2$. Hàm số nghịch biến trên từng khoảng $(-\\infty;2)$ và $(2;+\\infty)$, không nghịch biến trên tập xác định $D$ (vì $1<3$ nhưng $f(1)=-1<f(3)=1$).",
+        "Ý 2 (Đúng): Vì hàm số nghịch biến trên $[3;5]$ nên $\\min_{[3;5]} f(x)=f(5)=\\frac{1}{5-2}=\\frac{1}{3}$.",
+        "Ý 3 (Đúng): Ta có $y=\\frac{x^2+x}{x-2}=x+3+\\frac{6}{x-2}$. Suy ra tiệm cận xiên là $y=x+3$, do đó $a=1, b=3 \\Rightarrow a+b=4$.",
+        "Ý 4 (Đúng): Hệ số góc tiếp tuyến tại $M(3;1)$ là $f'(3)=-\\frac{1}{(3-2)^2}=-1$. Phương trình tiếp tuyến là $y=-1(x-3)+1=-x+4$. Đường thẳng cắt $Ox$ tại $A(4;0)$ và cắt $Oy$ tại $B(0;4)$, nên diện tích tam giác $OAB$ là $S=\\frac{1}{2}\\cdot OA\\cdot OB=\\frac{1}{2}\\cdot 4\\cdot 4=8$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Cho hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$ và có đồ thị $(C_1)$. Biết tiếp tuyến với $(C_1)$ tại điểm có hoành độ bằng $2$ là $y=3x-1$. Phương trình tiếp tuyến với đồ thị $(C_2)$ của hàm số $y=f(x^3+1)$ tại điểm có hoành độ bằng $1$ là:",
+      "o": [
+        "$y=9x-4$",
+        "$y=3x+2$",
+        "$y=9x+14$",
+        "$y=3x-4$"
+      ],
+      "a": 0,
+      "solved": true,
+      "sol": [
+        "Vì tiếp tuyến của $(C_1)$ tại $x=2$ là $y=3x-1$ nên $f'(2)=3$ và $f(2)=3\\cdot 2-1=5$.",
+        "Đặt $g(x)=f(x^3+1)$, ta có $g'(x)=3x^2 f'(x^3+1)$.",
+        "Tại $x=1$: $g(1)=f(1^3+1)=f(2)=5$ và $g'(1)=3\\cdot 1^2\\cdot f'(2)=3\\cdot 3=9$.",
+        "Phương trình tiếp tuyến của $(C_2)$ tại điểm có hoành độ bằng $1$ là $y=9(x-1)+5=9x-4$. Chọn đáp án $y=9x-4$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Tổng tất cả các giá trị nguyên của tham số $m$ để hàm số $y=2026^{\\frac{3x+2}{x+m}}$ nghịch biến trên khoảng $(2;+\\infty)$ bằng [[0]].",
+      "a": [-3],
+      "solved": true,
+      "sol": [
+        "Vì cơ số $2026>1$ nên hàm số $y=2026^{\\frac{3x+2}{x+m}}$ nghịch biến trên $(2;+\\infty)$ khi và chỉ khi hàm số $u(x)=\\frac{3x+2}{x+m}$ nghịch biến trên $(2;+\\infty)$.",
+        "Ta có $u'(x)=\\frac{3m-2}{(x+m)^2}$. Điều kiện để $u(x)$ nghịch biến trên $(2;+\\infty)$ là $\\begin{cases} 3m-2<0 \\\\ -m\\notin (2;+\\infty) \\end{cases} \\Leftrightarrow \\begin{cases} m<\\frac{2}{3} \\\\ -m\\le 2 \\end{cases} \\Leftrightarrow -2\\le m<\\frac{2}{3}$.",
+        "Vì $m\\in\\mathbb{Z}$ nên $m\\in\\{-2;-1;0\\}$.",
+        "Tổng các giá trị nguyên của $m$ là $(-2)+(-1)+0=-3$."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Cho hàm số $f(x)=\\frac{1}{3}x^3-mx^2+9x-2$ có đồ thị $(C)$. Xét tính đúng sai của các mệnh đề sau:",
+      "s": [
+        "Có tất cả $7$ giá trị nguyên của $m$ để hàm số $f(x)$ không có điểm cực trị.",
+        "Với $m=5$, hàm số $f(x)$ đạt cực tiểu tại $x=9$.",
+        "Có tất cả $5$ giá trị nguyên của $m$ để hàm số $f(x)$ đồng biến trên $\\mathbb{R}$.",
+        "Hàm số $y=\\ln(3f(x)-x^3+(3m+1)x^2-27x+7)-mx+2$ đồng biến trên $\\mathbb{R}$ thì giá trị lớn nhất của $m$ là $-1$."
+      ],
+      "a": [1, 1, 0, 1],
+      "solved": true,
+      "sol": [
+        "Ý 1 (Đúng): Ta có $f'(x)=x^2-2mx+9$. Hàm số bậc ba không có cực trị khi $\\Delta'=m^2-9\\le 0 \\Leftrightarrow -3\\le m\\le 3$. Có $7$ giá trị nguyên $m\\in\\{-3;-2;-1;0;1;2;3\\}$.",
+        "Ý 2 (Đúng): Với $m=5$, $f'(x)=x^2-10x+9=0 \\Leftrightarrow x=1$ hoặc $x=9$. Vì hệ số bậc cao nhất dương nên $x=1$ là điểm cực đại và $x=9$ là điểm cực tiểu.",
+        "Ý 3 (Sai): Vì $a=\\frac{1}{3}>0$, hàm số đồng biến trên $\\mathbb{R}$ khi $f'(x)\\ge 0$ với mọi $x\\in\\mathbb{R} \\Leftrightarrow \\Delta'=m^2-9\\le 0 \\Leftrightarrow -3\\le m\\le 3$, có $7$ giá trị nguyên chứ không phải $5$.",
+        "Ý 4 (Đúng): Rút gọn biểu thức trong logarit: $3f(x)-x^3+(3m+1)x^2-27x+7=x^2+1>0$ với mọi $x\\in\\mathbb{R}$. Suy ra $y=\\ln(x^2+1)-mx+2$ và $y'=\\frac{2x}{x^2+1}-m$. Hàm số đồng biến trên $\\mathbb{R} \\Leftrightarrow m\\le \\frac{2x}{x^2+1}$ với mọi $x\\in\\mathbb{R}$. Do $\\frac{2x}{x^2+1}+1=\\frac{(x+1)^2}{x^2+1}\\ge 0$ nên $\\min_{\\mathbb{R}}\\frac{2x}{x^2+1}=-1$ (đạt tại $x=-1$). Vậy $m\\le -1$, giá trị lớn nhất của $m$ là $-1$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Số giá trị nguyên của tham số $m$ để đồ thị hàm số $y=\\frac{x-2}{\\sqrt{mx^2-6x+1}}$ có đúng bốn đường tiệm cận là [[0]].",
+      "a": [8],
+      "solved": true,
+      "sol": [
+        "Để đồ thị hàm số có đúng $4$ đường tiệm cận thì đồ thị phải có $2$ đường tiệm cận ngang và $2$ đường tiệm cận đứng.",
+        "Điều kiện có $2$ đường tiệm cận ngang: cần $m>0$. Khi đó $\\lim_{x\\to+\\infty}y=\\frac{1}{\\sqrt{m}}$ và $\\lim_{x\\to-\\infty}y=-\\frac{1}{\\sqrt{m}}$ là $2$ tiệm cận ngang phân biệt.",
+        "Điều kiện có $2$ đường tiệm cận đứng: phương trình $g(x)=mx^2-6x+1=0$ có $2$ nghiệm phân biệt khác nghiệm của tử là $x=2$.",
+        "Suy ra $\\begin{cases} m>0 \\\\ \\Delta'=9-m>0 \\\\ g(2)=4m-11\\ne 0 \\end{cases} \\Leftrightarrow \\begin{cases} 0<m<9 \\\\ m\\ne\\frac{11}{4} \\end{cases}$.",
+        "Vì $m\\in\\mathbb{Z}$ nên $m\\in\\{1;2;3;4;5;6;7;8\\}$. Có tất cả $8$ giá trị nguyên thỏa mãn."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Cho hàm số $y=f(x)$ có đạo hàm trên $\\mathbb{R}$ là $f'(x)=(x-1)(x+2)$. Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-10;20]$ để hàm số $g(x)=f(x^2+2x-m)$ đồng biến trên khoảng $(0;2)$?",
+      "o": [
+        "$20$",
+        "$21$",
+        "$19$",
+        "$22$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Ta có $g'(x)=(2x+2)f'(x^2+2x-m)$. Với $x\\in(0;2)$ thì $2x+2>0$.",
+        "Hàm số $g(x)$ đồng biến trên $(0;2) \\Leftrightarrow f'(x^2+2x-m)\\ge 0$ với mọi $x\\in(0;2)$.",
+        "Giải bất phương trình $f'(t)=(t-1)(t+2)\\ge 0 \\Leftrightarrow t\\le -2$ hoặc $t\\ge 1$.",
+        "Đặt $u(x)=x^2+2x-m$. Trên $(0;2)$, $u(x)$ đồng biến và nhận mọi giá trị trong khoảng $(-m;8-m)$.",
+        "Do đó $u(x)\\in(-\\infty;-2]\\cup[1;+\\infty)$ với mọi $x\\in(0;2) \\Leftrightarrow 8-m\\le -2$ hoặc $-m\\ge 1 \\Leftrightarrow m\\ge 10$ hoặc $m\\le -1$.",
+        "Kết hợp $m\\in\\mathbb{Z}\\cap[-10;20]$, ta được $m\\in\\{-10;-9;\\dots;-1\\}\\cup\\{10;11;\\dots;20\\}$. Tổng cộng có $10+11=21$ giá trị nguyên."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Cho hàm số bậc ba $y=f(x)$ có đồ thị là đường cong như hình vẽ bên dưới. Số nghiệm thực phân biệt của phương trình $f(f(x))=1$ là:",
+      "graph": {
+        "fn": ["x^3-3*x+1"],
+        "x": [-2.8, 2.8],
+        "y": [-2.5, 4.5],
+        "xstep": 1,
+        "ystep": 1,
+        "pts": [
+          {"x": -1, "y": 3, "t": "(-1;3)"},
+          {"x": 1, "y": -1, "t": "(1;-1)"},
+          {"x": 0, "y": 1, "t": "1"}
+        ]
+      },
+      "o": [
+        "$5$",
+        "$6$",
+        "$7$",
+        "$9$"
+      ],
+      "a": 2,
+      "solved": true,
+      "sol": [
+        "Đặt $t=f(x)$, phương trình trở thành $f(t)=1$.",
+        "Từ đồ thị, đường thẳng $y=1$ cắt đồ thị $y=f(t)$ tại $3$ điểm có hoành độ $t_1<-1$, $t_2=0\\in(-1;3)$ và $t_3\\in(1;2)\\subset(-1;3)$.",
+        "Với $f(x)=t_1<-1$: đường thẳng $y=t_1$ nằm dưới giá trị cực tiểu $-1$ nên cắt đồ thị tại $1$ điểm.",
+        "Với $f(x)=0\\in(-1;3)$: cắt đồ thị tại $3$ điểm phân biệt.",
+        "Với $f(x)=t_3\\in(-1;3)$: cắt đồ thị tại $3$ điểm phân biệt.",
+        "Vì $t_1,t_2,t_3$ đôi một khác nhau nên tổng số nghiệm thực phân biệt là $1+3+3=7$."
+      ]
+    },
+    {
+      "t": "drag",
+      "q": "Cho hàm số $y=f(x)$ liên tục trên $\\mathbb{R}$ và có đạo hàm $f'(x)=(x+1)(x-2)(x-4)$. Số điểm cực trị của hàm số $y=f(|x|)$ là [[0]] và số điểm cực trị của hàm số $y=f(x^2-2|x|)$ là [[1]].",
+      "c": [
+        "$3$",
+        "$5$",
+        "$7$",
+        "$9$"
+      ],
+      "a": [1, 2],
+      "solved": true,
+      "sol": [
+        "Ô [[0]]: Phương trình $f'(x)=0$ có $3$ nghiệm đơn là $x=-1, x=2, x=4$, trong đó có $k=2$ điểm cực trị dương. Do đó số điểm cực trị của $y=f(|x|)$ là $2k+1=2\\cdot 2+1=5$.",
+        "Ô [[1]]: Xét hàm $h(x)=f(x^2-2x)$ với $x>0$. Khi đó $g(x)=f(x^2-2|x|)=h(|x|)$ nên số điểm cực trị của $g(x)$ là $2k_h+1$, với $k_h$ là số điểm cực trị dương của $h(x)$.",
+        "Ta có $h'(x)=(2x-2)f'(x^2-2x)=2(x-1)(x^2-2x+1)(x^2-2x-2)(x^2-2x-4)=2(x-1)^3(x^2-2x-2)(x^2-2x-4)$.",
+        "Các nghiệm bội lẻ dương của $h'(x)=0$ là $x=1$ (bội 3), $x=1+\\sqrt{3}$ (bội 1) và $x=1+\\sqrt{5}$ (bội 1). Suy ra $k_h=3$.",
+        "Vậy số điểm cực trị của hàm số $y=f(x^2-2|x|)$ là $2\\cdot 3+1=7$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho hàm số bậc ba $y=f(x)$ có đồ thị như hình vẽ bên dưới. Số nghiệm thực của phương trình $|f(x^3-3x)|=\\frac{3}{2}$ là [[0]].",
+      "graph": {
+        "fn": ["x^3-3*x"],
+        "x": [-2.6, 2.6],
+        "y": [-3, 3],
+        "xstep": 1,
+        "ystep": 1,
+        "pts": [
+          {"x": -1, "y": 2, "t": "(-1;2)"},
+          {"x": 1, "y": -2, "t": "(1;-2)"},
+          {"x": 2, "y": 2, "t": "(2;2)"},
+          {"x": -2, "y": -2, "t": "(-2;-2)"}
+        ]
+      },
+      "a": [18],
+      "solved": true,
+      "sol": [
+        "Đặt $u=x^3-3x$. Phương trình trở thành $|f(u)|=\\frac{3}{2} \\Leftrightarrow f(u)=\\frac{3}{2}$ hoặc $f(u)=-\\frac{3}{2}$.",
+        "Quan sát đồ thị $y=f(u)$: đường thẳng $y=\\frac{3}{2}$ cắt đồ thị tại $3$ điểm có hoành độ $u_1,u_2,u_3$ đều thuộc khoảng $(-2;2)$.",
+        "Tương tự, đường thẳng $y=-\\frac{3}{2}$ cắt đồ thị tại $3$ điểm có hoành độ $u_4,u_5,u_6$ đều thuộc khoảng $(-2;2)$ và khác $u_1,u_2,u_3$.",
+        "Xét hàm $u(x)=x^3-3x$ có cực đại bằng $2$ (tại $x=-1$) và cực tiểu bằng $-2$ (tại $x=1$). Với mỗi giá trị $u_i\\in(-2;2)$, phương trình $x^3-3x=u_i$ có đúng $3$ nghiệm thực phân biệt.",
+        "Vậy tổng số nghiệm thực của phương trình là $6\\cdot 3=18$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Gọi $S$ là tập hợp tất cả các giá trị thực của tham số $m$ sao cho giá trị lớn nhất của hàm số $y=|x^3-3x+m+1|$ trên đoạn $[0;2]$ bằng $5$. Tổng tất cả các phần tử của $S$ bằng:",
+      "o": [
+        "$-2$",
+        "$0$",
+        "$2$",
+        "$-4$"
+      ],
+      "a": 0,
+      "solved": true,
+      "sol": [
+        "Xét hàm số $g(x)=x^3-3x+m+1$ trên $[0;2]$. Ta có $g'(x)=3x^2-3=0 \\Leftrightarrow x=1\\in[0;2]$ (loại $x=-1$).",
+        "Tính các giá trị: $g(0)=m+1$, $g(1)=m-1$, $g(2)=m+3$. Suy ra $\\min_{[0;2]}g(x)=m-1$ và $\\max_{[0;2]}g(x)=m+3$.",
+        "Khi đó $\\max_{[0;2]}|g(x)|=\\max\\{|m+3|,|m-1|\\}=5$.",
+        "Trường hợp 1: $|m+3|=5$ và $|m-1|\\le 5$. Giải $|m+3|=5 \\Leftrightarrow m=2$ (thỏa $|2-1|=1\\le 5$) hoặc $m=-8$ (loại vì $|-8-1|=9>5$).",
+        "Trường hợp 2: $|m-1|=5$ và $|m+3|\\le 5$. Giải $|m-1|=5 \\Leftrightarrow m=6$ (loại vì $|6+3|=9>5$) hoặc $m=-4$ (thỏa $|-4+3|=1\\le 5$).",
+        "Vậy $S=\\{2;-4\\}$, tổng các phần tử của $S$ bằng $2+(-4)=-2$."
+      ]
+    }
+  ]
+}

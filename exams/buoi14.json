@@ -1,0 +1,199 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Ứng Dụng Hàm Số & Khảo Sát Hàm Số",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Một chiếc lều cắm trại được thiết kế có dạng hình chóp tứ giác đều với thể tích bằng $12\\text{ m}^3$. Bốn mặt bên của lều được may bằng vải bạt. Để diện tích vải bạt cần dùng là nhỏ nhất, độ dài cạnh đáy của chiếc lều gần nhất với giá trị nào sau đây?",
+      "o": [
+        "$3,25\\text{ m}$",
+        "$3,71\\text{ m}$",
+        "$4,12\\text{ m}$",
+        "$2,94\\text{ m}$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Gọi độ dài cạnh đáy của hình chóp tứ giác đều là $x > 0$ (m) và chiều cao là $h > 0$ (m).",
+        "Thể tích khối chóp là $V = \\frac{1}{3}x^2 h = 12 \\Rightarrow h = \\frac{36}{x^2}$.",
+        "Độ dài trung đoạn (chiều cao của một mặt bên) là $d = \\sqrt{h^2 + \\left(\\frac{x}{2}\\right)^2} = \\sqrt{\\frac{1296}{x^4} + \\frac{x^2}{4}}$.",
+        "Diện tích vải bạt cần dùng chính là diện tích xung quanh: $S_{xq} = 4 \\cdot \\frac{1}{2}xd = 2x\\sqrt{\\frac{1296}{x^4} + \\frac{x^2}{4}} = \\sqrt{\\frac{5184}{x^2} + x^4}$.",
+        "Xét hàm số $f(x) = \\frac{5184}{x^2} + x^4$ với $x > 0$. Ta có $f'(x) = -\\frac{10368}{x^3} + 4x^3 = 0 \\Leftrightarrow x^6 = 2592 \\Leftrightarrow x = \\sqrt[6]{2592} \\approx 3,71\\text{ (m)}$.",
+        "Lập bảng biến thiên thấy $f'(x)$ đổi dấu từ âm sang dương qua $x = \\sqrt[6]{2592}$, nên $S_{xq}$ đạt giá trị nhỏ nhất tại $x \\approx 3,71\\text{ m}$. Chọn phương án thứ hai."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Một doanh nghiệp sản xuất một loại linh kiện để xuất khẩu. Giả sử khi sản xuất được $x$ sản phẩm, tổng chi phí doanh nghiệp bỏ ra là $F(x) = 3000 - 48x + x^2$ (USD). Bộ phận nghiên cứu thị trường chỉ ra số sản phẩm bán ra phụ thuộc vào giá bán $t$ (USD/sản phẩm) theo hàm cầu $x(t) = 240 - 4t$ ($0 < t < 60$). Doanh nghiệp phải chịu mức thuế $20\\%$ trên tổng doanh thu. Để thu được lợi nhuận lớn nhất, doanh nghiệp cần bán ra [[0]] sản phẩm.",
+      "a": [40],
+      "solved": true,
+      "sol": [
+        "Từ hàm cầu $x = 240 - 4t$ với $0 < t < 60$, ta rút ra $t = 60 - \\frac{x}{4}$ và điều kiện $0 < x < 240$.",
+        "Tổng doanh thu khi bán $x$ sản phẩm là $R(x) = x \\cdot t = x\\left(60 - \\frac{x}{4}\\right) = 60x - 0,25x^2$ (USD).",
+        "Do phải đóng thuế $20\\%$ trên tổng doanh thu nên doanh thu sau thuế là $R_{\\text{st}}(x) = 0,8R(x) = 48x - 0,2x^2$ (USD).",
+        "Hàm lợi nhuận của doanh nghiệp là $L(x) = R_{\\text{st}}(x) - F(x) = (48x - 0,2x^2) - (3000 - 48x + x^2) = -1,2x^2 + 96x - 3000$.",
+        "Ta có $L'(x) = -2,4x + 96 = 0 \\Leftrightarrow x = 40 \\in (0; 240)$.",
+        "Vì $L(x)$ là hàm bậc hai có hệ số $a = -1,2 < 0$ nên lợi nhuận đạt giá trị lớn nhất khi $x = 40$ sản phẩm."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Một chiếc thang dài $10\\text{ m}$ tựa vào một bức tường thẳng đứng trên mặt đất bằng phẳng. Khi đầu dưới của thang di chuyển trên mặt đất ra xa bức tường với tốc độ không đổi $1,5\\text{ m/s}$ thì đầu trên của thang trượt xuống dọc theo bức tường. Tại thời điểm đầu trên của thang cách mặt đất $6\\text{ m}$, tốc độ trượt xuống của nó bằng [[0]] $\\text{m/s}$.",
+      "svg": "<svg viewBox='0 0 280 200' xmlns='http://www.w3.org/2000/svg'><line x1='50' y1='20' x2='50' y2='165' stroke='#334155' stroke-width='3'/><line x1='35' y1='165' x2='250' y2='165' stroke='#334155' stroke-width='3'/><line x1='50' y1='55' x2='195' y2='165' stroke='#b45309' stroke-width='4'/><rect x='50' y='153' width='12' height='12' fill='none' stroke='#334155' stroke-width='1.5'/><line x1='200' y1='165' x2='238' y2='165' stroke='#dc2626' stroke-width='2'/><polygon points='238,165 230,160 230,170' fill='#dc2626'/><text x='132' y='100' font-size='13' fill='#b45309' font-weight='bold'>10 m</text><text x='18' y='115' font-size='13' fill='#0f172a'>6 m</text><text x='198' y='154' font-size='12' fill='#dc2626'>1,5 m/s</text></svg>",
+      "a": [2],
+      "solved": true,
+      "sol": [
+        "Gọi $x(t)$ (m) là khoảng cách từ chân thang đến tường và $y(t)$ (m) là độ cao của đầu trên chiếc thang so với mặt đất tại thời điểm $t$ ($x, y > 0$).",
+        "Theo định lý Pythagore, ta luôn có mối liên hệ $x^2 + y^2 = 10^2 = 100$.",
+        "Đạo hàm hai vế theo thời gian $t$: $2x \\cdot x'(t) + 2y \\cdot y'(t) = 0 \\Leftrightarrow x \\cdot x'(t) + y \\cdot y'(t) = 0$.",
+        "Tại thời điểm $y = 6\\text{ m}$, ta tính được $x = \\sqrt{100 - 6^2} = 8\\text{ m}$.",
+        "Thay $x = 8$, $y = 6$ và $x'(t) = 1,5$ vào hệ thức đạo hàm: $8 \\cdot 1,5 + 6 \\cdot y'(t) = 0 \\Leftrightarrow y'(t) = -\\frac{12}{6} = -2\\text{ (m/s)}$.",
+        "Vậy tốc độ trượt xuống của đầu trên chiếc thang tại thời điểm đó là $|y'(t)| = 2\\text{ m/s}$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Một bể nước có dạng hình nón ngược (đỉnh ở dưới) với bán kính đáy bằng $3\\text{ m}$ và chiều cao bằng $6\\text{ m}$. Nước được bơm vào bể với tốc độ không đổi $3\\text{ m}^3/\\text{phút}$. Khi mực nước trong bể đạt độ sâu $2\\text{ m}$, tốc độ dâng lên của mực nước bằng [[0]] $\\text{m/phút}$ (làm tròn kết quả đến hàng phần trăm).",
+      "svg": "<svg viewBox='0 0 260 210' xmlns='http://www.w3.org/2000/svg'><ellipse cx='120' cy='35' rx='65' ry='14' fill='#f8fafc' stroke='#334155' stroke-width='2'/><line x1='55' y1='35' x2='120' y2='185' stroke='#334155' stroke-width='2'/><line x1='185' y1='35' x2='120' y2='185' stroke='#334155' stroke-width='2'/><polygon points='88,110 152,110 120,185' fill='#bae6fd' opacity='0.75'/><ellipse cx='120' cy='110' rx='32' ry='7' fill='#7dd3fc' stroke='#0284c7' stroke-width='1.5'/><line x1='120' y1='35' x2='120' y2='185' stroke='#64748b' stroke-dasharray='4,3' stroke-width='1.5'/><line x1='120' y1='35' x2='185' y2='35' stroke='#dc2626' stroke-width='1.5'/><text x='145' y='28' font-size='12' fill='#dc2626'>R = 3 m</text><text x='195' y='115' font-size='12' fill='#334155'>H = 6 m</text><text x='125' y='152' font-size='12' fill='#0369a1' font-weight='bold'>h</text></svg>",
+      "a": [0.95],
+      "e": 0.006,
+      "solved": true,
+      "sol": [
+        "Gọi $h(t)$ (m) là độ sâu mực nước và $r(t)$ (m) là bán kính mặt thoáng của nước tại thời điểm $t$.",
+        "Theo định lý Talet (hai tam giác đồng dạng), ta có $\\frac{r}{3} = \\frac{h}{6} \\Rightarrow r = \\frac{h}{2}$.",
+        "Thể tích nước trong bể tại thời điểm $t$ là $V(t) = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\left(\\frac{h}{2}\\right)^2 h = \\frac{\\pi}{12}h^3$.",
+        "Đạo hàm hai vế theo thời gian $t$: $V'(t) = \\frac{\\pi}{4}h^2 \\cdot h'(t)$.",
+        "Theo giả thiết, $V'(t) = 3\\text{ m}^3/\\text{phút}$ và tại thời điểm xét thì $h = 2\\text{ m}$.",
+        "Thay vào phương trình: $3 = \\frac{\\pi}{4} \\cdot 2^2 \\cdot h'(t) \\Leftrightarrow \\pi \\cdot h'(t) = 3 \\Leftrightarrow h'(t) = \\frac{3}{\\pi} \\approx 0,95\\text{ (m/phút)}$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Tổng bình phương tất cả các nghiệm thực của phương trình $2026^{x^3 - x^2 - 2x + 1} - 2026^{2x - 3} + x^3 - x^2 - 4x + 4 = 0$ bằng [[0]].",
+      "a": [9],
+      "solved": true,
+      "sol": [
+        "Biến đổi phương trình đã cho về dạng tương đương: $2026^{x^3 - x^2 - 2x + 1} + (x^3 - x^2 - 2x + 1) = 2026^{2x - 3} + (2x - 3)$.",
+        "Xét hàm số đặc trưng $f(t) = 2026^t + t$ trên $\\mathbb{R}$.",
+        "Ta có $f'(t) = 2026^t \\ln 2026 + 1 > 0$ với mọi $t \\in \\mathbb{R}$, suy ra $f(t)$ đồng biến trên $\\mathbb{R}$.",
+        "Do đó $f(x^3 - x^2 - 2x + 1) = f(2x - 3) \\Leftrightarrow x^3 - x^2 - 2x + 1 = 2x - 3 \\Leftrightarrow x^3 - x^2 - 4x + 4 = 0$.",
+        "Phân tích thành nhân tử: $x^2(x - 1) - 4(x - 1) = 0 \\Leftrightarrow (x - 1)(x - 2)(x + 2) = 0 \\Leftrightarrow x \\in \\{1; 2; -2\\}$.",
+        "Tổng bình phương tất cả các nghiệm là $1^2 + 2^2 + (-2)^2 = 1 + 4 + 4 = 9$."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Cho các số thực dương $x, y, z$ thỏa mãn $\\log_3 x = \\log_4 y = \\log_{12} z = \\log_{13}(x + y + z)$. Xét tính đúng sai của các mệnh đề sau:",
+      "s": [
+        "Có đúng một bộ số dương $(x; y; z)$ thỏa mãn giả thiết bài toán.",
+        "Tỉ số $\\frac{y}{x} = \\frac{16}{9}$.",
+        "Tổng $x + y + z = 196$.",
+        "Giá trị của biểu thức $\\log_{12}(xyz)$ nhỏ hơn $4$."
+      ],
+      "a": [1, 1, 0, 0],
+      "solved": true,
+      "sol": [
+        "Đặt $\\log_3 x = \\log_4 y = \\log_{12} z = \\log_{13}(x + y + z) = t \\Rightarrow x = 3^t,\\; y = 4^t,\\; z = 12^t$ và $x + y + z = 13^t$.",
+        "Suy ra $3^t + 4^t + 12^t = 13^t \\Leftrightarrow \\left(\\frac{3}{13}\\right)^t + \\left(\\frac{4}{13}\\right)^t + \\left(\\frac{12}{13}\\right)^t = 1$.",
+        "Xét hàm số $g(t) = \\left(\\frac{3}{13}\\right)^t + \\left(\\frac{4}{13}\\right)^t + \\left(\\frac{12}{13}\\right)^t$. Vì các cơ số đều thuộc $(0; 1)$ nên $g(t)$ nghịch biến trên $\\mathbb{R}$. Mặt khác $g(2) = \\frac{9 + 16 + 144}{169} = 1$, nên phương trình có nghiệm duy nhất $t = 2$.",
+        "Ý 1 ĐÚNG: Với $t = 2$ duy nhất, chỉ có đúng một bộ số dương $(x; y; z) = (9; 16; 144)$ thỏa mãn.",
+        "Ý 2 ĐÚNG: Ta có $\\frac{y}{x} = \\frac{16}{9}$.",
+        "Ý 3 SAI: Tổng $x + y + z = 9 + 16 + 144 = 169 \\neq 196$.",
+        "Ý 4 SAI: Ta có $xyz = 9 \\cdot 16 \\cdot 144 = 144^2 = 12^4 \\Rightarrow \\log_{12}(xyz) = \\log_{12}(12^4) = 4$, không nhỏ hơn $4$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có đạo hàm $f'(x) = (x - 2)^2(x + 2)^3(4 - x)$. Hàm số $y = f(x)$ đồng biến trên khoảng nào dưới đây?",
+      "o": [
+        "$(-\\infty; -2)$",
+        "$(-2; 4)$",
+        "$(4; +\\infty)$",
+        "$(2; +\\infty)$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Giải phương trình $f'(x) = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 2 \\text{ (nghiệm bội chẵn)} \\\\ x = -2 \\text{ (nghiệm bội lẻ)} \\\\ x = 4 \\text{ (nghiệm bội lẻ)}\\end{array}\\right.$.",
+        "Xét dấu $f'(x)$: trên $(4; +\\infty)$, ta có $(x - 2)^2 > 0$, $(x + 2)^3 > 0$, $(4 - x) < 0 \\Rightarrow f'(x) < 0$.",
+        "Qua nghiệm bội lẻ $x = 4$ đạo hàm đổi dấu thành dương, qua nghiệm bội chẵn $x = 2$ đạo hàm không đổi dấu, qua nghiệm bội lẻ $x = -2$ đạo hàm đổi dấu thành âm.",
+        "Suy ra $f'(x) \\ge 0$ với mọi $x \\in (-2; 4)$ và $f'(x) = 0$ chỉ tại hữu hạn điểm $x = 2$.",
+        "Do đó hàm số đồng biến trên khoảng $(-2; 4)$. Chọn phương án thứ hai."
+      ]
+    },
+    {
+      "t": "drag",
+      "q": "Cho hàm số $y = \\frac{ax^2 + bx - 1}{cx + 1}$ có đồ thị như hình vẽ (với hai điểm cực trị là $(0; -1)$ và $(2; 7)$, tiệm cận đứng là $x = 1$). Kéo thả giá trị thích hợp vào các ô trống: $a =$ [[0]]; $b =$ [[1]]; $c =$ [[2]].",
+      "graph": {
+        "fn": [
+          "(-2*x^2+x-1)/(-x+1)"
+        ],
+        "x": [-3, 5],
+        "y": [-6, 12],
+        "xstep": 1,
+        "ystep": 2,
+        "lines": [
+          [1, -6, 1, 12],
+          [-3, -5, 5, 11]
+        ],
+        "pts": [
+          {"x": 0, "y": -1, "t": "(0;-1)"},
+          {"x": 2, "y": 7, "t": "(2;7)"}
+        ]
+      },
+      "c": [
+        "$-2$",
+        "$-1$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "a": [0, 2, 1],
+      "solved": true,
+      "sol": [
+        "Đồ thị hàm số có tiệm cận đứng $x = 1$ nên nghiệm của mẫu số là $x = 1$: $c \\cdot 1 + 1 = 0 \\Leftrightarrow c = -1$.",
+        "Khi đó hàm số có dạng $y = \\frac{ax^2 + bx - 1}{-x + 1}$.",
+        "Tính đạo hàm: $y' = \\frac{(2ax + b)(-x + 1) + (ax^2 + bx - 1)}{(-x + 1)^2} = \\frac{-ax^2 + 2ax + b - 1}{(-x + 1)^2}$.",
+        "Hàm số đạt cực đại tại $x = 0$ nên $y'(0) = 0 \\Leftrightarrow b - 1 = 0 \\Leftrightarrow b = 1$.",
+        "Đồ thị đi qua điểm cực tiểu $(2; 7)$ nên $\\frac{4a + 2(1) - 1}{-2 + 1} = 7 \\Leftrightarrow \\frac{4a + 1}{-1} = 7 \\Leftrightarrow 4a + 1 = -7 \\Leftrightarrow a = -2$.",
+        "Vậy $a = -2$, $b = 1$, $c = -1$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x^2(x - 2)(x^2 - 2mx + m + 2)$ với mọi $x \\in \\mathbb{R}$. Có bao nhiêu giá trị nguyên của tham số $m \\in [-5; 5]$ để hàm số $g(x) = f(|x|)$ có đúng $5$ điểm cực trị?",
+      "o": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Số điểm cực trị của hàm số $g(x) = f(|x|)$ bằng $2k + 1$, với $k$ là số điểm cực trị dương của hàm số $y = f(x)$.",
+        "Để $g(x)$ có đúng $5$ điểm cực trị thì $2k + 1 = 5 \\Leftrightarrow k = 2$, tức là $f'(x)$ phải có đúng $2$ nghiệm dương bội lẻ.",
+        "Phương trình $f'(x) = 0$ đã có sẵn nghiệm bội chẵn $x = 0$ và một nghiệm dương đơn $x = 2$. Do đó phương trình $h(x) = x^2 - 2mx + m + 2 = 0$ (*) phải sinh thêm đúng $1$ nghiệm dương bội lẻ khác $2$ (và không được nhận $x = 2$ làm nghiệm đơn vì sẽ làm $x = 2$ thành nghiệm bội chẵn).",
+        "Điều này xảy ra khi và chỉ khi (*) có hai nghiệm phân biệt $x_1 \\le 0 < x_2$ và $x_2 \\neq 2$.",
+        "Trường hợp 1: $x_1 < 0 < x_2 \\Leftrightarrow m + 2 < 0 \\Leftrightarrow m < -2$. Khi đó $h(2) = 6 - 3m > 12 \\neq 0$ nên $x_2 \\neq 2$ luôn thỏa mãn.",
+        "Trường hợp 2: $x_1 = 0 < x_2 \\Rightarrow h(0) = 0 \\Leftrightarrow m = -2$. Thử lại với $m = -2$: $h(x) = x^2 + 4x = 0$ có nghiệm $x = 0$ và $x = -4$ (không có nghiệm dương, loại).",
+        "Với $m \\in [-5; 5]$ và $m \\in \\mathbb{Z}$, ta được $m \\in \\{-5; -4; -3\\}$, có $3$ giá trị thỏa mãn. Chọn phương án thứ hai."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho hàm số $y = |x^3 - 3x + m + 3|$ với $m$ là tham số thực. Biết rằng giá trị lớn nhất của hàm số trên đoạn $[0; 2]$ đạt giá trị nhỏ nhất khi $m =$ [[0]], và giá trị nhỏ nhất đó bằng [[1]].",
+      "a": [-3, 2],
+      "solved": true,
+      "sol": [
+        "Xét hàm số $g(x) = x^3 - 3x + m + 3$ liên tục trên đoạn $[0; 2]$.",
+        "Ta có $g'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = 1 \\in [0; 2]$ (loại $x = -1$).",
+        "Tính các giá trị: $g(0) = m + 3$, $g(1) = m + 1$, $g(2) = m + 5$.",
+        "Suy ra trên đoạn $[0; 2]$, $M = \\max_{[0;2]} g(x) = m + 5$ và $n = \\min_{[0;2]} g(x) = m + 1$.",
+        "Giá trị lớn nhất của hàm số $y = |g(x)|$ trên $[0; 2]$ là $A = \\max\\{|m + 5|; |m + 1|\\}$.",
+        "Ta có $A \\ge \\frac{|m + 5| + |-(m + 1)|}{2} \\ge \\frac{|(m + 5) - (m + 1)|}{2} = \\frac{4}{2} = 2$.",
+        "Dấu bằng xảy ra khi và chỉ khi $m + 5 = -(m + 1) \\Leftrightarrow 2m = -6 \\Leftrightarrow m = -3$. Vậy $m = -3$ và giá trị nhỏ nhất của GTLN bằng $2$."
+      ]
+    }
+  ]
+}

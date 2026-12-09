@@ -1,0 +1,219 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Nguyên Hàm, Tích Phân & Ứng Dụng",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Cho hàm số $f(x)$ có đạo hàm cấp hai liên tục trên đoạn $[2;5]$ thỏa mãn $f'(2)=3$ và $f'(5)=-4$. Giá trị của tích phân $\\int_{2}^{5} f''(t)\\,dt$ bằng",
+      "o": [
+        "$7$",
+        "$-7$",
+        "$-1$",
+        "$1$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Ta có $f'(t)$ là một nguyên hàm của hàm số $f''(t)$.",
+        "Áp dụng định nghĩa tích phân: $\\int_{2}^{5} f''(t)\\,dt = \\left. f'(t) \\right|_{2}^{5} = f'(5) - f'(2)$.",
+        "Thay số: $f'(5) - f'(2) = -4 - 3 = -7$.",
+        "Chọn đáp án B."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $\\int_{1}^{10} f(x)\\,dx = 12$, $\\int_{1}^{4} f(x)\\,dx = 5$ và $\\int_{6}^{10} f(x)\\,dx = -2$. Tính tích phân $I = \\int_{4}^{6} f(x)\\,dx$.",
+      "o": [
+        "$9$",
+        "$5$",
+        "$15$",
+        "$19$"
+      ],
+      "a": 0,
+      "solved": true,
+      "sol": [
+        "Áp dụng tính chất chèn cận của tích phân trên đoạn $[1;10]$:",
+        "$\\int_{1}^{10} f(x)\\,dx = \\int_{1}^{4} f(x)\\,dx + \\int_{4}^{6} f(x)\\,dx + \\int_{6}^{10} f(x)\\,dx$.",
+        "Thay các giá trị đã cho vào phương trình: $12 = 5 + I + (-2) \\Leftrightarrow 12 = 3 + I$.",
+        "Suy ra $I = 12 - 3 = 9$. Chọn đáp án A."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Họ nguyên hàm của hàm số $f(x) = \\frac{1}{2x-5}$ trên khoảng $\\left(-\\infty; \\frac{5}{2}\\right)$ là",
+      "o": [
+        "$\\frac{1}{2}\\ln(2x-5) + C$",
+        "$\\ln(5-2x) + C$",
+        "$\\frac{1}{2}\\ln(5-2x) + C$",
+        "$-\\frac{1}{2}\\ln(5-2x) + C$"
+      ],
+      "a": 2,
+      "solved": true,
+      "sol": [
+        "Áp dụng công thức bảng nguyên hàm: $\\int \\frac{dx}{ax+b} = \\frac{1}{a}\\ln|ax+b| + C$.",
+        "Ta có $\\int \\frac{1}{2x-5}\\,dx = \\frac{1}{2}\\ln|2x-5| + C$.",
+        "Vì $x \\in \\left(-\\infty; \\frac{5}{2}\\right)$ nên $2x - 5 < 0$, suy ra $|2x-5| = 5 - 2x$.",
+        "Vậy họ nguyên hàm cần tìm là $\\frac{1}{2}\\ln(5-2x) + C$. Chọn đáp án C."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Tìm họ nguyên hàm $F(x)$ của hàm số $f(x) = \\cos^2\\frac{x}{2}$.",
+      "o": [
+        "$F(x) = \\frac{x - \\sin x}{2} + C$",
+        "$F(x) = \\frac{x + \\sin x}{2} + C$",
+        "$F(x) = \\frac{1}{2}x + \\frac{1}{4}\\sin x + C$",
+        "$F(x) = \\frac{\\cos^3\\frac{x}{2}}{3} + C$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Áp dụng công thức hạ bậc lượng giác: $\\cos^2\\frac{x}{2} = \\frac{1 + \\cos x}{2} = \\frac{1}{2} + \\frac{1}{2}\\cos x$.",
+        "Lấy nguyên hàm hai vế: $F(x) = \\int \\left(\\frac{1}{2} + \\frac{1}{2}\\cos x\\right)\\,dx = \\frac{1}{2}x + \\frac{1}{2}\\sin x + C = \\frac{x + \\sin x}{2} + C$.",
+        "Chọn đáp án B."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho hàm số $f(x) = \\begin{cases} 4x+1 & \\text{khi } x \\ge 1 \\\\ 3x^2+2 & \\text{khi } x < 1 \\end{cases}$. Giả sử $F(x)$ là một nguyên hàm của $f(x)$ trên $\\mathbb{R}$ thỏa mãn $F(0)=3$. Giá trị của biểu thức $F(-1) + F(2)$ bằng [[0]].",
+      "a": [
+        13
+      ],
+      "solved": true,
+      "sol": [
+        "Tìm nguyên hàm trên từng nhánh: $F(x) = \\begin{cases} 2x^2 + x + C_2 & \\text{khi } x \\ge 1 \\\\ x^3 + 2x + C_1 & \\text{khi } x < 1 \\end{cases}$.",
+        "Vì $F(0) = 3$ và $0 < 1$ nên $0^3 + 2(0) + C_1 = 3 \\Rightarrow C_1 = 3$.",
+        "Suy ra với $x < 1$, $F(x) = x^3 + 2x + 3$, do đó $F(-1) = (-1)^3 + 2(-1) + 3 = 0$.",
+        "Vì $F(x)$ là nguyên hàm trên $\\mathbb{R}$ nên $F(x)$ liên tục tại $x=1$: $\\lim_{x \\to 1^-} F(x) = F(1) \\Leftrightarrow 1^3 + 2(1) + 3 = 2(1)^2 + 1 + C_2 \\Leftrightarrow 6 = 3 + C_2 \\Rightarrow C_2 = 3$.",
+        "Suy ra với $x \\ge 1$, $F(x) = 2x^2 + x + 3$, do đó $F(2) = 2(2^2) + 2 + 3 = 13$.",
+        "Vậy $F(-1) + F(2) = 0 + 13 = 13$."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Cho $\\int f(x)\\,dx = 2x + C_1$ và $\\int g(x)\\,dx = x^2 + C_2$. Biết $F(x)$ là một nguyên hàm của hàm số $f(x)\\cdot g(x)$ và $h(x) = \\frac{f(x)}{g(x)}$ (với $x \\neq 0$). Xét tính đúng sai của các mệnh đề sau:",
+      "s": [
+        "$f(x) = 2$.",
+        "$g'(x) = 2x$.",
+        "Nếu $F(1) = 5$ thì $F(x) = 2x^2 + 3$.",
+        "Nếu $l(x)$ là một nguyên hàm của $h(x)$ trên $(0; +\\infty)$ thỏa mãn $l(e) = 2$ thì giá trị lớn nhất của $l(x)$ trên đoạn $[1; e^2]$ bằng $3$."
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "solved": true,
+      "sol": [
+        "Ý 1 (Đúng): Từ $\\int f(x)\\,dx = 2x + C_1$ suy ra $f(x) = (2x + C_1)' = 2$.",
+        "Ý 2 (Sai): Từ $\\int g(x)\\,dx = x^2 + C_2$ suy ra $g(x) = (x^2 + C_2)' = 2x$, do đó $g'(x) = (2x)' = 2 \\neq 2x$.",
+        "Ý 3 (Đúng): Ta có $f(x)\\cdot g(x) = 2 \\cdot 2x = 4x \\Rightarrow F(x) = \\int 4x\\,dx = 2x^2 + C$. Vì $F(1) = 5 \\Rightarrow 2(1)^2 + C = 5 \\Rightarrow C = 3$, vậy $F(x) = 2x^2 + 3$.",
+        "Ý 4 (Đúng): Ta có $h(x) = \\frac{2}{2x} = \\frac{1}{x}$. Trên $(0; +\\infty)$, $l(x) = \\ln x + C$. Do $l(e) = 2 \\Rightarrow \\ln e + C = 2 \\Rightarrow C = 1 \\Rightarrow l(x) = \\ln x + 1$. Vì $l'(x) = \\frac{1}{x} > 0$ trên $[1; e^2]$ nên hàm số đồng biến, suy ra $\\max_{[1; e^2]} l(x) = l(e^2) = \\ln(e^2) + 1 = 3$."
+      ]
+    },
+    {
+      "t": "drag",
+      "q": "Cho hàm số $y=f(x)$ có đạo hàm liên tục trên $[-1;2]$ và đồ thị của $y=f'(x)$ như hình vẽ. Biết diện tích phần hình phẳng giới hạn bởi đồ thị $y=f'(x)$ và trục hoành trên $[-1;0]$ là $\\frac{5}{12}$, trên $[0;2]$ là $\\frac{8}{3}$, đồng thời $f(-1)=\\frac{17}{12}$. Khi đó $f(0)$ bằng [[0]] và $f(2)$ bằng [[1]].",
+      "graph": {
+        "fn": [
+          "-x*(x+1)*(x-2)"
+        ],
+        "x": [
+          -1.5,
+          2.5
+        ],
+        "y": [
+          -1.5,
+          3
+        ],
+        "xstep": 1,
+        "ystep": 1,
+        "pts": [
+          {
+            "x": -1,
+            "y": 0,
+            "t": "-1"
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "t": "0"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "t": "2"
+          }
+        ]
+      },
+      "c": [
+        "$1$",
+        "$\\frac{11}{3}$",
+        "$\\frac{11}{6}$",
+        "$-\\frac{5}{3}$",
+        "$\\frac{9}{2}$"
+      ],
+      "a": [
+        0,
+        1
+      ],
+      "solved": true,
+      "sol": [
+        "Trên đoạn $[-1;0]$, đồ thị $y=f'(x)$ nằm phía dưới trục hoành nên $\\int_{-1}^{0} f'(x)\\,dx = -\\frac{5}{12}$.",
+        "Suy ra $f(0) - f(-1) = -\\frac{5}{12} \\Rightarrow f(0) = \\frac{17}{12} - \\frac{5}{12} = 1$.",
+        "Trên đoạn $[0;2]$, đồ thị $y=f'(x)$ nằm phía trên trục hoành nên $\\int_{0}^{2} f'(x)\\,dx = \\frac{8}{3}$.",
+        "Suy ra $f(2) - f(0) = \\frac{8}{3} \\Rightarrow f(2) = 1 + \\frac{8}{3} = \\frac{11}{3}$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^3 - 2x$ và đồ thị hàm số $y = x^2$.",
+      "o": [
+        "$\\frac{37}{12}$",
+        "$\\frac{9}{4}$",
+        "$\\frac{31}{12}$",
+        "$\\frac{11}{3}$"
+      ],
+      "a": 0,
+      "solved": true,
+      "sol": [
+        "Phương trình hoành độ giao điểm: $x^3 - 2x = x^2 \\Leftrightarrow x^3 - x^2 - 2x = 0 \\Leftrightarrow x(x+1)(x-2) = 0 \\Leftrightarrow x \\in \\{-1; 0; 2\\}$.",
+        "Diện tích hình phẳng là $S = \\int_{-1}^{2} |x^3 - x^2 - 2x|\\,dx = \\left|\\int_{-1}^{0} (x^3 - x^2 - 2x)\\,dx\\right| + \\left|\\int_{0}^{2} (x^3 - x^2 - 2x)\\,dx\\right|$.",
+        "Tính từng tích phân với nguyên hàm $G(x) = \\frac{x^4}{4} - \\frac{x^3}{3} - x^2$: $\\int_{-1}^{0} (x^3 - x^2 - 2x)\\,dx = 0 - \\left(\\frac{1}{4} + \\frac{1}{3} - 1\\right) = \\frac{5}{12}$ và $\\int_{0}^{2} (x^3 - x^2 - 2x)\\,dx = \\left(4 - \\frac{8}{3} - 4\\right) - 0 = -\\frac{8}{3}$.",
+        "Vậy $S = \\frac{5}{12} + \\frac{8}{3} = \\frac{37}{12}$. Chọn đáp án A."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Cho phần vật thể $(T)$ giới hạn bởi hai mặt phẳng $x=0$ và $x=3$. Cắt phần vật thể $(T)$ bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x$ ($0 \\le x \\le 3$) ta được thiết diện là một hình vuông có độ dài cạnh bằng $\\sqrt{2x(3-x)}$. Thể tích của phần vật thể $(T)$ bằng [[0]].",
+      "a": [
+        9
+      ],
+      "solved": true,
+      "sol": [
+        "Diện tích thiết diện hình vuông tại hoành độ $x$ là: $S(x) = \\left(\\sqrt{2x(3-x)}\\right)^2 = 6x - 2x^2$.",
+        "Áp dụng công thức tính thể tích vật thể theo thiết diện: $V = \\int_{0}^{3} S(x)\\,dx = \\int_{0}^{3} (6x - 2x^2)\\,dx$.",
+        "Tính tích phân: $V = \\left. \\left(3x^2 - \\frac{2}{3}x^3\\right) \\right|_{0}^{3} = \\left(3 \\cdot 9 - \\frac{2}{3} \\cdot 27\\right) - 0 = 27 - 18 = 9$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Tính thể tích $V$ của khối tròn xoay tạo thành khi quay hình phẳng giới hạn bởi đồ thị hai hàm số $y = x^2$ và $y = 2x$ quanh trục $Ox$.",
+      "o": [
+        "$\\frac{64\\pi}{15}$",
+        "$\\frac{16\\pi}{15}$",
+        "$\\frac{32\\pi}{15}$",
+        "$\\frac{64}{15}$"
+      ],
+      "a": 0,
+      "solved": true,
+      "sol": [
+        "Phương trình hoành độ giao điểm: $x^2 = 2x \\Leftrightarrow x = 0$ hoặc $x = 2$.",
+        "Trên đoạn $[0;2]$, hai đồ thị cùng nằm phía trên trục $Ox$ và $2x \\ge x^2 \\ge 0$.",
+        "Thể tích khối tròn xoay là: $V = \\pi \\int_{0}^{2} \\left[(2x)^2 - (x^2)^2\\right]\\,dx = \\pi \\int_{0}^{2} (4x^2 - x^4)\\,dx$.",
+        "Tính tích phân: $V = \\pi \\left. \\left(\\frac{4x^3}{3} - \\frac{x^5}{5}\\right) \\right|_{0}^{2} = \\pi \\left(\\frac{32}{3} - \\frac{32}{5}\\right) = \\frac{64\\pi}{15}$. Chọn đáp án A."
+      ]
+    }
+  ]
+}

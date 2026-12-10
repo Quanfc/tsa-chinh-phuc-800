@@ -1,0 +1,262 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Ứng Dụng Tích Phân Thực Tế",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Một chất điểm chuyển động trên đường thẳng với vận tốc thay đổi theo thời gian $v(t) = 4 - 2t$ ($\\text{m/s}$). Quãng đường chất điểm đi được từ thời điểm $t_1 = 0\\text{ (s)}$ đến $t_2 = 5\\text{ (s)}$ bằng",
+      "o": [
+        "$5\\text{ m}$",
+        "$13\\text{ m}$",
+        "$9\\text{ m}$",
+        "$17\\text{ m}$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Quãng đường chất điểm đi được từ $t_1 = 0$ đến $t_2 = 5$ là $S = \\int_0^5 |v(t)|\\,dt = \\int_0^5 |4 - 2t|\\,dt$.",
+        "Xét $v(t) = 0 \\Leftrightarrow 4 - 2t = 0 \\Leftrightarrow t = 2 \\in [0; 5]$.",
+        "Ta tách tích phân: $S = \\int_0^2 (4 - 2t)\\,dt + \\int_2^5 (2t - 4)\\,dt$.",
+        "Tính từng phần: $\\int_0^2 (4 - 2t)\\,dt = \\left.(4t - t^2)\\right|_0^2 = 8 - 4 = 4$ và $\\int_2^5 (2t - 4)\\,dt = \\left.(t^2 - 4t)\\right|_2^5 = (25 - 20) - (4 - 8) = 9$.",
+        "Vậy tổng quãng đường là $S = 4 + 9 = 13\\text{ m}$. Chọn phương án $13\\text{ m}$."
+      ]
+    },
+    {
+      "t": "drag",
+      "q": "Một chất điểm chuyển động trong $4$ giây với vận tốc $v(t) = m\\cos\\left(\\frac{\\pi}{2}t\\right) + n$ (đơn vị: $\\text{m/s}$), trong đó $t$ (giây) là biến thời gian và $m, n$ là các hằng số, có đồ thị như hình vẽ.<br>Gia tốc của chất điểm tại thời điểm $t = 3$ giây bằng [[0]] $\\text{m/s}^2$.<br>Tổng quãng đường chất điểm đi được sau $4$ giây bằng [[1]] $\\text{m}$.",
+      "c": [
+        "$2\\pi$",
+        "$-2\\pi$",
+        "$16$",
+        "$32$",
+        "$4\\pi$"
+      ],
+      "a": [
+        0,
+        2
+      ],
+      "graph": {
+        "fn": [
+          "4*cos(pi*x/2)+4"
+        ],
+        "x": [
+          0,
+          4
+        ],
+        "y": [
+          0,
+          9
+        ],
+        "xstep": 1,
+        "ystep": 2,
+        "pts": [
+          {
+            "x": 0,
+            "y": 8,
+            "t": "(0;8)"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "t": "(2;0)"
+          },
+          {
+            "x": 4,
+            "y": 8,
+            "t": "(4;8)"
+          }
+        ]
+      },
+      "solved": true,
+      "sol": [
+        "Từ đồ thị, ta có $v(0) = 8$ và $v(2) = 0$.",
+        "Thay vào công thức $v(t) = m\\cos\\left(\\frac{\\pi}{2}t\\right) + n$: $\\begin{cases} m + n = 8 \\\\ -m + n = 0 \\end{cases} \\Leftrightarrow \\begin{cases} m = 4 \\\\ n = 4 \\end{cases}$.",
+        "Suy ra $v(t) = 4\\cos\\left(\\frac{\\pi}{2}t\\right) + 4 \\ge 0$ với mọi $t \\in [0; 4]$.",
+        "Ô [[0]]: Gia tốc là $a(t) = v'(t) = -4 \\cdot \\frac{\\pi}{2}\\sin\\left(\\frac{\\pi}{2}t\\right) = -2\\pi\\sin\\left(\\frac{\\pi}{2}t\\right)$. Tại $t = 3$: $a(3) = -2\\pi\\sin\\left(\\frac{3\\pi}{2}\\right) = -2\\pi(-1) = 2\\pi\\text{ (m/s}^2\\text{)}$.",
+        "Ô [[1]]: Quãng đường đi được sau $4$ giây là $S = \\int_0^4 \\left[4\\cos\\left(\\frac{\\pi}{2}t\\right) + 4\\right]\\,dt = \\left.\\left(\\frac{8}{\\pi}\\sin\\left(\\frac{\\pi}{2}t\\right) + 4t\\right)\\right|_0^4 = 16\\text{ m}$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Trong một trò chơi điện tử, hai nhân vật An và Bình cùng xuất phát từ một vị trí để thi xem ai hoàn thành $12\\text{ km}$ trước. Vận tốc của An là $v_A(t) = 6\\sqrt{t}\\text{ (km/h)}$, còn quãng đường Bình chạy được cho bởi $s_B(t) = 6t - \\frac{3}{\\pi}\\sin(2\\pi t)\\text{ (km)}$ (với $t \\ge 0$ là thời gian tính theo giờ). Nếu cuộc đua kết thúc ngay khi An hoặc Bình chạy được $12\\text{ km}$ đầu tiên thì khoảng cách giữa hai nhân vật lúc đó là [[0]] $\\text{km}$ (làm tròn kết quả đến hàng phần trăm).",
+      "a": [
+        0.69
+      ],
+      "e": 0.006,
+      "solved": true,
+      "sol": [
+        "Quãng đường An chạy được sau $t$ giờ là $s_A(t) = \\int_0^t 6\\sqrt{u}\\,du = \\left.4u\\sqrt{u}\\right|_0^t = 4t\\sqrt{t}\\text{ (km)}$.",
+        "An đạt $12\\text{ km}$ khi $4t\\sqrt{t} = 12 \\Leftrightarrow t^{3/2} = 3 \\Leftrightarrow t_A = \\sqrt[3]{9} \\approx 2,08\\text{ (giờ)}$.",
+        "Xét Bình: $s_B'(t) = 6 - 6\\cos(2\\pi t) \\ge 0$ với mọi $t \\ge 0$ nên $s_B(t)$ đồng biến trên $[0; +\\infty)$. Ta thấy $s_B(2) = 6\\cdot 2 - \\frac{3}{\\pi}\\sin(4\\pi) = 12\\text{ km}$, suy ra thời gian Bình đạt $12\\text{ km}$ là $t_B = 2\\text{ (giờ)}$.",
+        "Vì $t_B = 2 < t_A \\approx 2,08$ nên Bình về đích trước và cuộc đua kết thúc tại $t = 2\\text{ giờ}$.",
+        "Tại $t = 2$, quãng đường An đi được là $s_A(2) = 4 \\cdot 2\\sqrt{2} = 8\\sqrt{2} \\approx 11,3137\\text{ km}$.",
+        "Khoảng cách giữa hai nhân vật lúc đó là $12 - 8\\sqrt{2} \\approx 0,6863 \\approx 0,69\\text{ km}$."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Một vườn ươm bán một cây cảnh sau $8$ năm trồng và chăm sóc. Tốc độ tăng trưởng chiều cao của cây trong suốt $8$ năm được tính xấp xỉ bởi công thức $h'(t) = 2t + 4$ ($\\text{cm/năm}$), trong đó $h(t)$ ($\\text{cm}$) là chiều cao của cây sau $t$ năm trồng. Biết khi mới trồng, cây con cao $15\\text{ cm}$. Khi được bán, cây cao bao nhiêu centimét?",
+      "o": [
+        "$96\\text{ cm}$",
+        "$105\\text{ cm}$",
+        "$111\\text{ cm}$",
+        "$121\\text{ cm}$"
+      ],
+      "a": 2,
+      "solved": true,
+      "sol": [
+        "Ta có $h(8) - h(0) = \\int_0^8 h'(t)\\,dt = \\int_0^8 (2t + 4)\\,dt$.",
+        "Tính tích phân: $\\int_0^8 (2t + 4)\\,dt = \\left.(t^2 + 4t)\\right|_0^8 = 64 + 32 = 96\\text{ (cm)}$.",
+        "Do khi mới trồng $h(0) = 15\\text{ cm}$ nên chiều cao của cây khi bán là $h(8) = 15 + 96 = 111\\text{ cm}$.",
+        "Chọn phương án $111\\text{ cm}$."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Khi nghiên cứu xử lý nước trong nuôi trồng thủy sản, người ta theo dõi nồng độ một chất tồn dư $y(t)$ (đơn vị: $\\text{mg/lít}$) tại thời điểm $t$ ngày ($t \\ge 0$) kể từ lúc sử dụng. Biết $y(t) > 0$ và thỏa mãn $y'(t) = k \\cdot y(t)$ ($t \\ge 0$) với $k$ là hằng số khác $0$. Kết quả đo nồng độ tại thời điểm $t = 4$ ngày và $t = 8$ ngày lần lượt là $4\\text{ mg/lít}$ và $2\\text{ mg/lít}$. Cho biết $y(t) = e^{g(t)}$ ($t \\ge 0$). Xét tính đúng sai của các mệnh đề sau:",
+      "s": [
+        "$g(t) = kt + C$ ($t \\ge 0$) với $C$ là một hằng số xác định.",
+        "$k = -\\frac{\\ln 2}{2}$.",
+        "$C = 3\\ln 2$.",
+        "Nồng độ chất tồn dư trong nước tại thời điểm $t = 20$ ngày nhỏ hơn $0,2\\text{ mg/lít}$."
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "solved": true,
+      "sol": [
+        "Ý 1 (Đúng): Từ $y(t) = e^{g(t)}$ suy ra $y'(t) = g'(t)e^{g(t)} = g'(t)y(t)$. Kết hợp $y'(t) = ky(t)$ và $y(t) > 0$, ta được $g'(t) = k \\Rightarrow g(t) = kt + C$ ($t \\ge 0$).",
+        "Ý 2 (Sai): Ta có $y(4) = 4 \\Rightarrow 4k + C = \\ln 4 = 2\\ln 2$ và $y(8) = 2 \\Rightarrow 8k + C = \\ln 2$. Trừ hai phương trình được $4k = -\\ln 2 \\Rightarrow k = -\\frac{\\ln 2}{4}$.",
+        "Ý 3 (Đúng): Thay $k = -\\frac{\\ln 2}{4}$ vào $4k + C = 2\\ln 2$, ta được $-\\ln 2 + C = 2\\ln 2 \\Rightarrow C = 3\\ln 2$.",
+        "Ý 4 (Sai): Ta có $y(t) = e^{-\\frac{\\ln 2}{4}t + 3\\ln 2} = 8 \\cdot 2^{-t/4}$. Tại $t = 20$: $y(20) = 8 \\cdot 2^{-5} = \\frac{8}{32} = 0,25\\text{ mg/lít} > 0,2\\text{ mg/lít}$."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Một khuôn viên hình chữ nhật có chiều dài $40\\text{ m}$, chiều rộng $16\\text{ m}$. Người ta trồng cỏ ở hai đầu khuôn viên là hai hình phẳng bằng nhau giới hạn bởi hai đường parabol có hai đỉnh hướng vào nhau và cách nhau $20\\text{ m}$ (như hình vẽ). Phần diện tích còn lại ở giữa được lát đá với chi phí $250\\,000\\text{ đồng/m}^2$. Tổng chi phí lát đá là [[0]] triệu đồng (làm tròn kết quả đến hàng đơn vị).",
+      "a": [
+        107
+      ],
+      "svg": "<svg viewBox='0 0 340 160' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='20' width='300' height='110' fill='#e8f0fe' stroke='#1a73e8' stroke-width='2'/><path d='M 20 20 Q 170 75 20 130 Z' fill='#81c995' stroke='#137333' stroke-width='2'/><path d='M 320 20 Q 170 75 320 130 Z' fill='#81c995' stroke='#137333' stroke-width='2'/><line x1='95' y1='75' x2='245' y2='75' stroke='#d93025' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='95' cy='75' r='3' fill='#d93025'/><circle cx='245' cy='75' r='3' fill='#d93025'/><text x='170' y='68' font-size='12' text-anchor='middle' fill='#d93025'>20 m</text><text x='170' y='150' font-size='12' text-anchor='middle' fill='#202124'>40 m</text><text x='12' y='78' font-size='12' text-anchor='middle' fill='#202124' transform='rotate(-90 12 78)'>16 m</text></svg>",
+      "solved": true,
+      "sol": [
+        "Diện tích toàn bộ khuôn viên hình chữ nhật là $S_{\\text{HCN}} = 40 \\times 16 = 640\\text{ m}^2$.",
+        "Chiều cao mỗi hình parabol là $h = \\frac{40 - 20}{2} = 10\\text{ m}$, độ dài cạnh đáy (dây cung) là $d = 16\\text{ m}$.",
+        "Áp dụng công thức diện tích hình phẳng giới hạn bởi parabol: $S_P = \\frac{2}{3}hd = \\frac{2}{3} \\cdot 10 \\cdot 16 = \\frac{320}{3}\\text{ m}^2$.",
+        "Tổng diện tích hai phần trồng cỏ là $2S_P = \\frac{640}{3}\\text{ m}^2$.",
+        "Diện tích phần lát đá là $S_{\\text{đá}} = 640 - \\frac{640}{3} = \\frac{1280}{3}\\text{ m}^2$.",
+        "Tổng chi phí lát đá là $\\frac{1280}{3} \\times 0,25 = \\frac{320}{3} \\approx 106,67 \\approx 107$ triệu đồng."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Một mảnh vườn hình elip có độ dài trục lớn $A_1A_2 = 10\\text{ m}$ và trục nhỏ $B_1B_2 = 6\\text{ m}$. Chủ vườn dùng hai đường parabol có đỉnh tại tâm đối xứng của elip, nhận trục nhỏ làm trục đối xứng, cắt elip tại $4$ điểm $M, N, P, Q$ tạo thành hình chữ nhật $MNPQ$ có $MN = 6\\text{ m}$ (như hình vẽ). Phần tô đậm được dùng để trồng hoa với chi phí $500\\,000\\text{ đồng/m}^2$, phần còn lại trồng cỏ với chi phí $100\\,000\\text{ đồng/m}^2$. Tổng số tiền chủ vườn cần chi là [[0]] triệu đồng (làm tròn kết quả đến hàng phần chục).",
+      "a": [
+        14.4
+      ],
+      "e": 0.06,
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><ellipse cx='160' cy='100' rx='125' ry='75' fill='#e6f4ea' stroke='#137333' stroke-width='2'/><path d='M 85 40 A 125 75 0 0 1 235 40 Q 160 160 85 40 Z' fill='#f28b82' fill-opacity='0.65' stroke='#c5221f' stroke-width='1.5'/><path d='M 85 160 A 125 75 0 0 0 235 160 Q 160 40 85 160 Z' fill='#f28b82' fill-opacity='0.65' stroke='#c5221f' stroke-width='1.5'/><rect x='85' y='40' width='150' height='120' fill='none' stroke='#5f6368' stroke-width='1' stroke-dasharray='4,3'/><line x1='20' y1='100' x2='300' y2='100' stroke='#202124' stroke-width='1'/><line x1='160' y1='15' x2='160' y2='185' stroke='#202124' stroke-width='1'/><text x='74' y='36' font-size='11'>M</text><text x='239' y='36' font-size='11'>N</text><text x='239' y='172' font-size='11'>P</text><text x='74' y='172' font-size='11'>Q</text><text x='164' y='96' font-size='11'>O</text></svg>",
+      "solved": true,
+      "sol": [
+        "Gắn hệ trục tọa độ $Oxy$ với $O$ là tâm elip, $Ox$ trùng $A_1A_2$, $Oy$ trùng $B_1B_2$. Phương trình elip là $\\frac{x^2}{25} + \\frac{y^2}{9} = 1 \\Rightarrow y = \\pm 3\\sqrt{1 - \\frac{x^2}{25}}$.",
+        "Vì $MN = 6$ nên hoành độ của $N$ là $x_N = 3$. Thay vào phương trình elip được $y_N = 3\\sqrt{1 - \\frac{9}{25}} = 2,4$.",
+        "Parabol phía trên có dạng $y = kx^2$ đi qua $N(3; 2,4) \\Rightarrow 9k = 2,4 \\Rightarrow k = \\frac{4}{15}$, suy ra $y = \\frac{4}{15}x^2$.",
+        "Do tính đối xứng, diện tích phần trồng hoa là $S_{\\text{hoa}} = 4\\int_0^3 \\left(3\\sqrt{1 - \\frac{x^2}{25}} - \\frac{4}{15}x^2\\right)\\,dx$.",
+        "Ta tính $I_1 = 12\\int_0^3 \\sqrt{1 - \\frac{x^2}{25}}\\,dx$. Đặt $x = 5\\sin t \\Rightarrow dx = 5\\cos t\\,dt$; với $x = 3 \\Rightarrow \\sin t = 0,6$. Suy ra $I_1 = 60\\int_0^{\\arcsin(0,6)} \\cos^2 t\\,dt = 30\\left(\\arcsin(0,6) + 0,6 \\cdot 0,8\\right) \\approx 33,705\\text{ m}^2$.",
+        "Và $I_2 = 4\\int_0^3 \\frac{4}{15}x^2\\,dx = \\left.\\frac{16x^3}{45}\\right|_0^3 = 9,6\\text{ m}^2$. Suy ra $S_{\\text{hoa}} = I_1 - I_2 \\approx 24,105\\text{ m}^2$.",
+        "Diện tích toàn elip là $S = \\pi \\cdot 5 \\cdot 3 = 15\\pi \\approx 47,124\\text{ m}^2$, suy ra diện tích trồng cỏ là $S_{\\text{cỏ}} = 15\\pi - S_{\\text{hoa}} \\approx 23,019\\text{ m}^2$.",
+        "Tổng chi phí là $24,105 \\times 0,5 + 23,019 \\times 0,1 \\approx 14,354 \\approx 14,4$ triệu đồng."
+      ]
+    },
+    {
+      "t": "fill",
+      "q": "Một bức tường hình chữ nhật $ABCD$ có kích thước $6\\text{ m} \\times 4\\text{ m}$ được đặt trong hệ trục tọa độ $Oxy$ ứng với $-2 \\le x \\le 4$ và $-2 \\le y \\le 2$ (đơn vị trên mỗi trục là $1\\text{ m}$). Người ta vẽ hai đồ thị $f(x) = a^x$ ($0 < a \\ne 1$) đi qua điểm $(1; 2)$ và $g(x) = \\log_b x$ ($0 < b \\ne 1$) đối xứng với đồ thị $f(x)$ qua đường thẳng $y = x$, chia bức tường thành ba phần: $H_1$ (phía trên đồ thị $y = f(x)$), $H_3$ (phía dưới đồ thị $y = g(x)$) và $H_2$ (phần ở giữa hai đồ thị). Biết mỗi hộp sơn chỉ sơn được tối đa $4\\text{ m}^2$ và cửa hàng chỉ bán nguyên hộp; giá một hộp sơn cho $H_1, H_2, H_3$ lần lượt là $100\\,000$ đồng, $150\\,000$ đồng và $120\\,000$ đồng. Tổng số tiền cần mua sơn là [[0]] triệu đồng.",
+      "a": [
+        0.91
+      ],
+      "e": 0.006,
+      "graph": {
+        "fn": [
+          "2^x",
+          "log2(x)"
+        ],
+        "x": [
+          -2,
+          4
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "xstep": 1,
+        "ystep": 1,
+        "pts": [
+          {
+            "x": 1,
+            "y": 2,
+            "t": "(1;2)"
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "t": "(4;2)"
+          }
+        ]
+      },
+      "solved": true,
+      "sol": [
+        "Vì đồ thị $f(x) = a^x$ đi qua $(1; 2)$ nên $a = 2 \\Rightarrow f(x) = 2^x$. Do $g(x) = \\log_b x$ đối xứng với $f(x)$ qua $y = x$ nên $b = 2 \\Rightarrow g(x) = \\log_2 x$.",
+        "Diện tích toàn bức tường là $S = 6 \\times 4 = 24\\text{ m}^2$.",
+        "Đồ thị $y = 2^x$ cắt cạnh trên $y = 2$ tại $x = 1$. Diện tích phần $H_1$ là $S_{H_1} = \\int_{-2}^1 (2 - 2^x)\\,dx = \\left.\\left(2x - \\frac{2^x}{\\ln 2}\\right)\\right|_{-2}^1 = 6 - \\frac{7}{4\\ln 2} \\approx 3,48\\text{ m}^2$. Cần $1$ hộp sơn cho $H_1$.",
+        "Đồ thị $y = \\log_2 x \\Leftrightarrow x = 2^y$ đi từ $(\\frac{1}{4}; -2)$ đến $(4; 2)$. Diện tích phần $H_3$ là $S_{H_3} = \\int_{-2}^2 (4 - 2^y)\\,dy = \\left.\\left(4y - \\frac{2^y}{\\ln 2}\\right)\\right|_{-2}^2 = 16 - \\frac{15}{4\\ln 2} \\approx 10,59\\text{ m}^2$. Vì $8 < 10,59 \\le 12$ nên cần $3$ hộp sơn cho $H_3$.",
+        "Diện tích phần $H_2$ là $S_{H_2} = 24 - S_{H_1} - S_{H_3} \\approx 9,93\\text{ m}^2$. Vì $8 < 9,93 \\le 12$ nên cần $3$ hộp sơn cho $H_2$.",
+        "Tổng số tiền mua sơn là $1 \\times 0,1 + 3 \\times 0,15 + 3 \\times 0,12 = 0,91$ triệu đồng."
+      ]
+    },
+    {
+      "t": "mc",
+      "q": "Một chiếc lều mái vòm có chiều cao $4\\text{ m}$. Nếu cắt lều bằng một mặt phẳng song song với mặt đáy và cách mặt đáy một khoảng $x\\text{ (m)}$ ($0 \\le x \\le 4$) thì thiết diện thu được là một hình vuông có cạnh bằng $\\sqrt{16 - x^2}\\text{ (m)}$. Thể tích của chiếc lều bằng",
+      "o": [
+        "$\\frac{64}{3}\\text{ m}^3$",
+        "$\\frac{128}{3}\\text{ m}^3$",
+        "$\\frac{128\\pi}{3}\\text{ m}^3$",
+        "$64\\text{ m}^3$"
+      ],
+      "a": 1,
+      "solved": true,
+      "sol": [
+        "Diện tích thiết diện hình vuông tại độ cao $x$ là $S(x) = \\left(\\sqrt{16 - x^2}\\right)^2 = 16 - x^2\\text{ (m}^2\\text{)}$.",
+        "Áp dụng công thức thể tích vật thể theo thiết diện: $V = \\int_0^4 S(x)\\,dx = \\int_0^4 (16 - x^2)\\,dx$.",
+        "Ta có $V = \\left.\\left(16x - \\frac{x^3}{3}\\right)\\right|_0^4 = 64 - \\frac{64}{3} = \\frac{128}{3}\\text{ (m}^3\\text{)}$.",
+        "Chọn phương án $\\frac{128}{3}\\text{ m}^3$."
+      ]
+    },
+    {
+      "t": "tf",
+      "q": "Một vật phẩm lưu niệm bằng thủy tinh đặc có tổng chiều cao $17\\text{ cm}$, gồm hai phần ghép liền nhau: phần dưới là một khối lập phương cạnh $10\\text{ cm}$ và phần trên là một chỏm cầu thuộc khối cầu có đường kính $10\\text{ cm}$ (tham khảo hình vẽ). Biết khối lượng riêng của thủy tinh là $2,5\\text{ g/cm}^3$. Xét tính đúng sai của các mệnh đề sau:",
+      "s": [
+        "Thể tích phần khối lập phương bằng $1000\\text{ cm}^3$.",
+        "Phần chỏm cầu có bán kính $R = 5\\text{ cm}$ và chiều cao $h = 7\\text{ cm}$.",
+        "Thể tích của vật phẩm lưu niệm (làm tròn đến hàng đơn vị) bằng $1410\\text{ cm}^3$.",
+        "Khối lượng của vật phẩm lưu niệm lớn hơn $3,5\\text{ kg}$."
+      ],
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "svg": "<svg viewBox='0 0 240 220' xmlns='http://www.w3.org/2000/svg'><path d='M 85 110 A 45 45 0 1 1 155 110 Z' fill='#d2e3fc' stroke='#1a73e8' stroke-width='2'/><rect x='75' y='110' width='90' height='90' fill='#e8f0fe' stroke='#1a73e8' stroke-width='2'/><line x1='185' y1='25' x2='185' y2='200' stroke='#d93025' stroke-width='1.5'/><line x1='180' y1='25' x2='190' y2='25' stroke='#d93025' stroke-width='1.5'/><line x1='180' y1='200' x2='190' y2='200' stroke='#d93025' stroke-width='1.5'/><text x='208' y='115' font-size='12' text-anchor='middle' fill='#d93025'>17 cm</text><text x='120' y='215' font-size='12' text-anchor='middle' fill='#202124'>10 cm</text><text x='52' y='158' font-size='12' text-anchor='middle' fill='#202124'>10 cm</text></svg>",
+      "solved": true,
+      "sol": [
+        "Ý 1 (Đúng): Thể tích khối lập phương cạnh $10\\text{ cm}$ là $V_1 = 10^3 = 1000\\text{ cm}^3$.",
+        "Ý 2 (Đúng): Khối cầu đường kính $10\\text{ cm}$ có bán kính $R = 5\\text{ cm}$. Chiều cao chỏm cầu là $h = 17 - 10 = 7\\text{ cm}$.",
+        "Ý 3 (Sai): Thể tích chỏm cầu là $V_2 = \\pi h^2\\left(R - \\frac{h}{3}\\right) = \\pi \\cdot 7^2\\left(5 - \\frac{7}{3}\\right) = \\frac{392\\pi}{3} \\approx 410,501\\text{ cm}^3$. Tổng thể tích vật phẩm là $V = V_1 + V_2 \\approx 1410,501\\text{ cm}^3$, làm tròn đến hàng đơn vị là $1411\\text{ cm}^3$.",
+        "Ý 4 (Đúng): Khối lượng vật phẩm là $m = V \\cdot D \\approx 1410,501 \\times 2,5 \\approx 3526,25\\text{ g} \\approx 3,53\\text{ kg} > 3,5\\text{ kg}$."
+      ]
+    }
+  ]
+}

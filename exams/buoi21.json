@@ -1,0 +1,186 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 21: Hình không gian 1 (Góc, Khoảng cách trong không gian)",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy $AB = a\\sqrt{3}$ và cạnh bên $AA' = a$. Góc giữa hai đường thẳng $AB'$ và $CC'$ bằng",
+      "o": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$90^{\\circ}$"
+      ],
+      "a": 2,
+      "sol": [
+        "Vì $CC' \\parallel BB'$ nên góc giữa hai đường thẳng $AB'$ và $CC'$ bằng góc giữa $AB'$ và $BB'$, chính là $\\widehat{AB'B}$ (do tam giác $ABB'$ vuông tại $B$ nên $\\widehat{AB'B}$ nhọn).",
+        "Xét tam giác $ABB'$ vuông tại $B$ có $AB = a\\sqrt{3}$ và $BB' = AA' = a$: $\\tan\\widehat{AB'B} = \\frac{AB}{BB'} = \\frac{a\\sqrt{3}}{a} = \\sqrt{3}$.",
+        "Suy ra $\\widehat{AB'B} = 60^{\\circ}$. Vậy góc giữa $AB'$ và $CC'$ bằng $60^{\\circ}$. Chọn đáp án $60^{\\circ}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho tứ diện $ABCD$ có $AB = CD = 2a$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $BC$ và $AD$. Biết $MN = a$, góc giữa hai đường thẳng $AB$ và $CD$ bằng",
+      "o": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$90^{\\circ}$"
+      ],
+      "a": 2,
+      "sol": [
+        "Gọi $P$ là trung điểm của cạnh $AC$. Khi đó $PM$ là đường trung bình của tam giác $ABC$ nên $PM \\parallel AB$ và $PM = \\frac{1}{2}AB = a$.",
+        "Tương tự, $PN$ là đường trung bình của tam giác $ACD$ nên $PN \\parallel CD$ và $PN = \\frac{1}{2}CD = a$.",
+        "Do $PM \\parallel AB$ và $PN \\parallel CD$ nên góc giữa $AB$ và $CD$ bằng góc giữa $PM$ và $PN$.",
+        "Xét tam giác $PMN$ có $PM = PN = MN = a$ nên tam giác $PMN$ đều, suy ra $\\widehat{MPN} = 60^{\\circ}$. Vậy góc giữa $AB$ và $CD$ bằng $60^{\\circ}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$ và $SA = 5$. Tam giác $ABC$ vuông tại $B$ với $AB = 3$, $BC = 4$. Số đo góc giữa đường thẳng $SC$ và mặt phẳng $(ABC)$ bằng",
+      "o": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$90^{\\circ}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Vì $SA \\perp (ABC)$ nên hình chiếu vuông góc của $SC$ trên mặt phẳng $(ABC)$ là $AC$. Do đó góc giữa $SC$ và $(ABC)$ là $\\widehat{SCA}$.",
+        "Trong tam giác $ABC$ vuông tại $B$: $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{3^2 + 4^2} = 5$.",
+        "Trong tam giác $SAC$ vuông tại $A$ có $SA = AC = 5$ nên tam giác $SAC$ vuông cân tại $A$, suy ra $\\widehat{SCA} = 45^{\\circ}$. Chọn đáp án $45^{\\circ}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $2$, cạnh bên $SA$ vuông góc với mặt phẳng đáy và $SA = 2\\sqrt{3}$ (như hình vẽ). Khi đó góc giữa đường thẳng $SB$ và mặt phẳng $(ABCD)$ bằng [[0]], góc giữa đường thẳng $SD$ và mặt phẳng $(SAB)$ bằng [[1]], và khoảng cách từ điểm $A$ đến mặt phẳng $(SBC)$ bằng [[2]].",
+      "svg": "<svg viewBox='0 0 260 205' xmlns='http://www.w3.org/2000/svg'><polygon points='85,140 215,140 175,180 45,180' fill='#f8fafc' stroke='none'/><line x1='85' y1='30' x2='85' y2='140' stroke='#1e293b' stroke-width='1.8' stroke-dasharray='4,3'/><line x1='85' y1='140' x2='215' y2='140' stroke='#1e293b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='85' y1='140' x2='45' y2='180' stroke='#1e293b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='45' y1='180' x2='175' y2='180' stroke='#1e293b' stroke-width='2'/><line x1='175' y1='180' x2='215' y2='140' stroke='#1e293b' stroke-width='2'/><line x1='85' y1='30' x2='45' y2='180' stroke='#1e293b' stroke-width='2'/><line x1='85' y1='30' x2='175' y2='180' stroke='#1e293b' stroke-width='2'/><line x1='85' y1='30' x2='215' y2='140' stroke='#1e293b' stroke-width='2'/><text x='81' y='21' font-size='13' font-style='italic' fill='#0f172a'>S</text><text x='72' y='136' font-size='13' font-style='italic' fill='#0f172a'>A</text><text x='30' y='188' font-size='13' font-style='italic' fill='#0f172a'>B</text><text x='178' y='193' font-size='13' font-style='italic' fill='#0f172a'>C</text><text x='220' y='143' font-size='13' font-style='italic' fill='#0f172a'>D</text></svg>",
+      "c": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$\\sqrt{3}$",
+        "$2$",
+        "$\\sqrt{2}$"
+      ],
+      "a": [
+        2,
+        0,
+        3
+      ],
+      "sol": [
+        "Ô [[0]]: Do $SA \\perp (ABCD)$ nên góc giữa $SB$ và $(ABCD)$ là $\\widehat{SBA}$. Trong tam giác $SAB$ vuông tại $A$: $\\tan\\widehat{SBA} = \\frac{SA}{AB} = \\frac{2\\sqrt{3}}{2} = \\sqrt{3} \\Rightarrow \\widehat{SBA} = 60^{\\circ}$.",
+        "Ô [[1]]: Ta có $DA \\perp AB$ và $DA \\perp SA$ nên $DA \\perp (SAB)$ tại $A$. Hình chiếu của $SD$ trên $(SAB)$ là $SA$, nên góc giữa $SD$ và $(SAB)$ là $\\widehat{DSA}$. Trong tam giác $SAD$ vuông tại $A$: $\\tan\\widehat{DSA} = \\frac{DA}{SA} = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\Rightarrow \\widehat{DSA} = 30^{\\circ}$.",
+        "Ô [[2]]: Vì $BC \\perp AB$ và $BC \\perp SA$ nên $BC \\perp (SAB)$. Kẻ $AH \\perp SB$ ($H \\in SB$) thì $AH \\perp BC \\Rightarrow AH \\perp (SBC)$, nên $d(A,(SBC)) = AH = \\frac{SA \\cdot AB}{\\sqrt{SA^2 + AB^2}} = \\frac{2\\sqrt{3} \\cdot 2}{\\sqrt{12 + 4}} = \\sqrt{3}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $2$, tâm đáy là $O$ và chiều cao $SO = \\sqrt{3}$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Góc giữa mặt phẳng $(SCD)$ và mặt phẳng $(ABCD)$ bằng $60^{\\circ}$.",
+        "Khoảng cách từ $O$ đến mặt phẳng $(SCD)$ bằng $\\frac{\\sqrt{3}}{2}$.",
+        "Khoảng cách từ $A$ đến mặt phẳng $(SCD)$ bằng $\\sqrt{3}$.",
+        "Số đo góc phẳng nhị diện $[S, AB, C]$ bằng $30^{\\circ}$."
+      ],
+      "a": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Gọi $M$ là trung điểm $CD$. Do đáy là hình vuông và tam giác $SCD$ cân tại $S$ nên $OM \\perp CD, SM \\perp CD$. Góc giữa $(SCD)$ và $(ABCD)$ là $\\widehat{SMO}$. Ta có $OM = 1$, $\\tan\\widehat{SMO} = \\frac{SO}{OM} = \\frac{\\sqrt{3}}{1} = \\sqrt{3} \\Rightarrow \\widehat{SMO} = 60^{\\circ}$.",
+        "Ý 2 (Đúng): Vì $CD \\perp (SOM)$, kẻ $OH \\perp SM$ ($H \\in SM$) thì $OH \\perp (SCD)$. Trong tam giác vuông $SOM$: $SM = \\sqrt{SO^2 + OM^2} = 2$, nên $d(O,(SCD)) = OH = \\frac{SO \\cdot OM}{SM} = \\frac{\\sqrt{3} \\cdot 1}{2} = \\frac{\\sqrt{3}}{2}$.",
+        "Ý 3 (Đúng): Vì $O$ là trung điểm $AC$ và $AC$ cắt $(SCD)$ tại $C$ nên $d(A,(SCD)) = 2d(O,(SCD)) = \\sqrt{3}$.",
+        "Ý 4 (Sai): Tương tự ý 1, góc phẳng nhị diện $[S, AB, C]$ bằng góc giữa mặt bên $(SAB)$ và mặt đáy $(ABCD)$ và bằng $60^{\\circ} \\neq 30^{\\circ}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $2$. Giá trị $\\sin$ của góc phẳng nhị diện $[D, AC, D']$ bằng",
+      "o": [
+        "$\\frac{\\sqrt{3}}{3}$",
+        "$\\frac{\\sqrt{6}}{3}$",
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{6}}{2}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Gọi $O$ là tâm hình vuông $ABCD$. Vì $DO \\perp AC$ và $DD' \\perp AC$ nên $AC \\perp (D'DO)$, suy ra $D'O \\perp AC$.",
+        "Do đó góc phẳng nhị diện $[D, AC, D']$ là góc $\\widehat{D'OD}$ trong tam giác $D'DO$ vuông tại $D$.",
+        "Ta có $DD' = 2$, $DO = \\frac{BD}{2} = \\frac{2\\sqrt{2}}{2} = \\sqrt{2}$, và $D'O = \\sqrt{DD'^2 + DO^2} = \\sqrt{4 + 2} = \\sqrt{6}$.",
+        "Suy ra $\\sin\\widehat{D'OD} = \\frac{DD'}{D'O} = \\frac{2}{\\sqrt{6}} = \\frac{\\sqrt{6}}{3}$. Chọn đáp án $\\frac{\\sqrt{6}}{3}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Cho tứ diện $OABC$ có ba cạnh $OA, OB, OC$ đôi một vuông góc với nhau, biết $OA = 7$, $OB = 14$ và $OC = 21$. Khoảng cách từ điểm $O$ đến mặt phẳng $(ABC)$ bằng [[0]].",
+      "a": [
+        6
+      ],
+      "sol": [
+        "Áp dụng hệ thức tính khoảng cách trong tứ diện vuông $OABC$ (có $OA, OB, OC$ đôi một vuông góc), gọi $d = d(O, (ABC))$:",
+        "$\\frac{1}{d^2} = \\frac{1}{OA^2} + \\frac{1}{OB^2} + \\frac{1}{OC^2} = \\frac{1}{7^2} + \\frac{1}{14^2} + \\frac{1}{21^2} = \\frac{1}{49} + \\frac{1}{196} + \\frac{1}{441}$.",
+        "Quy đồng mẫu số $1764$: $\\frac{1}{d^2} = \\frac{36 + 9 + 4}{1764} = \\frac{49}{1764} = \\frac{1}{36}$.",
+        "Suy ra $d^2 = 36 \\Rightarrow d = 6$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác đều cạnh $4\\sqrt{3}$, cạnh bên $SA$ vuông góc với đáy và $SA = 8$. Gọi $G$ là trọng tâm tam giác $ABC$. Khi đó khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng [[0]] và khoảng cách từ $G$ đến mặt phẳng $(SBC)$ bằng [[1]].",
+      "a": [
+        4.8,
+        1.6
+      ],
+      "sol": [
+        "Ô [[0]]: Gọi $M$ là trung điểm $BC$. Vì $\\triangle ABC$ đều cạnh $4\\sqrt{3}$ nên $AM \\perp BC$ và $AM = 4\\sqrt{3} \\cdot \\frac{\\sqrt{3}}{2} = 6$.",
+        "Do $BC \\perp AM$ và $BC \\perp SA$ nên $BC \\perp (SAM)$. Kẻ $AH \\perp SM$ ($H \\in SM$) thì $AH \\perp (SBC)$.",
+        "Trong tam giác $SAM$ vuông tại $A$: $SM = \\sqrt{SA^2 + AM^2} = \\sqrt{8^2 + 6^2} = 10$, suy ra $d(A,(SBC)) = AH = \\frac{SA \\cdot AM}{SM} = \\frac{8 \\cdot 6}{10} = 4{,}8$.",
+        "Ô [[1]]: Vì $G$ là trọng tâm $\\triangle ABC$ nên $G$ thuộc đoạn $AM$ với $GM = \\frac{1}{3}AM$, và $AM$ cắt $(SBC)$ tại $M$.",
+        "Do đó $\\frac{d(G,(SBC))}{d(A,(SBC))} = \\frac{GM}{AM} = \\frac{1}{3} \\Rightarrow d(G,(SBC)) = \\frac{1}{3} \\cdot 4{,}8 = 1{,}6$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $6$, $SA \\perp (ABCD)$ và $SA = 6$. Khoảng cách giữa hai đường thẳng chéo nhau $BD$ và $SC$ bằng",
+      "o": [
+        "$\\sqrt{3}$",
+        "$\\sqrt{6}$",
+        "$2\\sqrt{3}$",
+        "$2\\sqrt{6}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Gọi $O$ là tâm hình vuông $ABCD$. Ta có $BD \\perp AC$ và $BD \\perp SA$ nên $BD \\perp (SAC)$ tại $O$.",
+        "Trong mặt phẳng $(SAC)$, kẻ $OH \\perp SC$ ($H \\in SC$). Vì $OH \\subset (SAC)$ nên $OH \\perp BD$ và $OH \\perp SC$, tức $OH$ là đoạn vuông góc chung của $BD$ và $SC$.",
+        "Trong tam giác $SAC$ vuông tại $A$: $SA = 6$, $AC = 6\\sqrt{2}$, $SC = \\sqrt{6^2 + (6\\sqrt{2})^2} = 6\\sqrt{3}$ và $OC = \\frac{AC}{2} = 3\\sqrt{2}$.",
+        "Hai tam giác vuông $OHC$ và $SAC$ đồng dạng nên $\\frac{OH}{SA} = \\frac{OC}{SC} \\Rightarrow OH = \\frac{6 \\cdot 3\\sqrt{2}}{6\\sqrt{3}} = \\sqrt{6}$. Chọn đáp án $\\sqrt{6}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 3$, $BC = 3$ và $AA' = 6$. Khoảng cách giữa hai đường thẳng chéo nhau $AD'$ và $DC'$ bằng [[0]].",
+      "a": [
+        2
+      ],
+      "sol": [
+        "Vì $AD' \\parallel BC'$ nên $AD' \\parallel (BDC')$. Suy ra $d(AD', DC') = d(AD', (BDC')) = d(A, (BDC'))$.",
+        "Vì $O = AC \\cap BD$ là trung điểm $AC$ và $O \\in (BDC')$ nên $d(A, (BDC')) = d(C, (BDC'))$.",
+        "Xét tứ diện $C.BDC'$ có ba cạnh $CB, CD, CC'$ đôi một vuông góc tại $C$ với $CB = 3$, $CD = 3$ và $CC' = 6$.",
+        "Áp dụng công thức tứ diện vuông cho $d = d(C, (BDC'))$: $\\frac{1}{d^2} = \\frac{1}{CB^2} + \\frac{1}{CD^2} + \\frac{1}{CC'^2} = \\frac{1}{9} + \\frac{1}{9} + \\frac{1}{36} = \\frac{4 + 4 + 1}{36} = \\frac{9}{36} = \\frac{1}{4}$.",
+        "Suy ra $d = 2$. Vậy khoảng cách giữa $AD'$ và $DC'$ bằng $2$."
+      ],
+      "solved": true
+    }
+  ]
+}

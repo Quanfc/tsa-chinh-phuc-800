@@ -1,0 +1,184 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 25: Hình học Oxyz 2 (Bài toán Min-Max, tiếp xúc, vị trí tương đối)",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, giá trị của tham số $m$ để hai mặt phẳng $(P): 2x - (m - 1)y + (m + 1)z + 3 = 0$ và $(Q): x + 2y - z - 5 = 0$ vuông góc với nhau là",
+      "o": [
+        "$m = -1$",
+        "$m = 1$",
+        "$m = 2$",
+        "$m = 3$"
+      ],
+      "a": 1,
+      "sol": [
+        "Vectơ pháp tuyến của $(P)$ và $(Q)$ lần lượt là $\\vec{n}_P = (2; 1 - m; m + 1)$ và $\\vec{n}_Q = (1; 2; -1)$.",
+        "Hai mặt phẳng vuông góc khi $\\vec{n}_P \\cdot \\vec{n}_Q = 0 \\Leftrightarrow 2\\cdot 1 + (1 - m)\\cdot 2 + (m + 1)\\cdot(-1) = 0$.",
+        "Giải phương trình: $2 + 2 - 2m - m - 1 = 0 \\Leftrightarrow 3 - 3m = 0 \\Leftrightarrow m = 1$. Chọn đáp án $m = 1$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho các số thực $x, y, z$ thỏa mãn $(x - 2)^2 + (y + 1)^2 + (z - 1)^2 = 16$. Giá trị lớn nhất của biểu thức $T = 2x - y + 2z$ bằng",
+      "o": [
+        "$12$",
+        "$16$",
+        "$19$",
+        "$21$"
+      ],
+      "a": 2,
+      "sol": [
+        "Điểm $M(x; y; z)$ nằm trên mặt cầu $(S)$ tâm $I(2; -1; 1)$, bán kính $R = 4$.",
+        "Đặt $T = k$, tức $M$ nằm trên mặt phẳng $(P): 2x - y + 2z - k = 0$.",
+        "Để tồn tại điểm chung giữa $(P)$ và $(S)$ thì $d(I, (P)) \\le R \\Leftrightarrow \\frac{|2\\cdot 2 - (-1) + 2\\cdot 1 - k|}{\\sqrt{2^2 + (-1)^2 + 2^2}} \\le 4 \\Leftrightarrow \\frac{|7 - k|}{3} \\le 4$.",
+        "Suy ra $|7 - k| \\le 12 \\Leftrightarrow -5 \\le k \\le 19$. Vậy giá trị lớn nhất của $T$ bằng $19$. Chọn đáp án $19$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, phương trình mặt phẳng $(P)$ đi qua điểm $A(1; 2; 3)$ sao cho khoảng cách từ điểm $B(3; 0; 5)$ đến $(P)$ đạt giá trị lớn nhất là",
+      "o": [
+        "$x - y + z - 2 = 0$",
+        "$x + y + z - 6 = 0$",
+        "$x - y - z + 4 = 0$",
+        "$2x - y + z - 3 = 0$"
+      ],
+      "a": 0,
+      "sol": [
+        "Vì $A \\in (P)$ nên $d(B, (P)) \\le AB$ với mọi mặt phẳng $(P)$ qua $A$.",
+        "Khoảng cách $d(B, (P))$ đạt giá trị lớn nhất bằng $AB$ khi và chỉ khi $AB \\perp (P)$, tức $(P)$ nhận $\\overrightarrow{AB} = (2; -2; 2)$ hay $\\vec{n} = (1; -1; 1)$ làm vectơ pháp tuyến.",
+        "Phương trình mặt phẳng $(P)$ đi qua $A(1; 2; 3)$ là $1(x - 1) - 1(y - 2) + 1(z - 3) = 0 \\Leftrightarrow x - y + z - 2 = 0$. Chọn đáp án đầu tiên."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua hai điểm $A(3; 1; 1)$, $B(1; 3; 1)$ và cắt mặt cầu $(S): x^2 + y^2 + z^2 = 25$ theo một đường tròn giao tuyến có bán kính nhỏ nhất. Bán kính nhỏ nhất của đường tròn giao tuyến đó bằng [[0]].",
+      "a": [
+        4
+      ],
+      "sol": [
+        "Mặt cầu $(S)$ có tâm $O(0; 0; 0)$ và bán kính $R = 5$. Bán kính đường tròn giao tuyến là $r = \\sqrt{R^2 - d(O, (P))^2}$, nên $r$ nhỏ nhất khi và chỉ khi $d(O, (P))$ lớn nhất.",
+        "Do $(P)$ luôn chứa đường thẳng $AB$ nên gọi $H$ là hình chiếu của $O$ lên $AB$, ta luôn có $d(O, (P)) \\le OH = d(O, AB)$.",
+        "Ta có $OA = OB = \\sqrt{3^2 + 1^2 + 1^2} = \\sqrt{11}$, nên tam giác $OAB$ cân tại $O$; suy ra $H$ là trung điểm $AB$, tức $H(2; 2; 1)$.",
+        "Khi đó $d(O, (P))_{\\max} = OH = \\sqrt{2^2 + 2^2 + 1^2} = 3$. Vậy bán kính nhỏ nhất là $r_{\\min} = \\sqrt{5^2 - 3^2} = 4$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z + 1)^2 = 25$ có tâm $I$ và mặt phẳng $(P): 2x - y + 2z + 11 = 0$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Khoảng cách từ tâm $I$ đến mặt phẳng $(P)$ bằng $3$.",
+        "Mặt phẳng $(P)$ cắt mặt cầu $(S)$ theo giao tuyến là một đường tròn có bán kính $r = 4$.",
+        "Đường thẳng đi qua điểm $A(1; 2; 4)$ và tâm $I$ cắt mặt cầu $(S)$ theo một dây cung có độ dài bằng $10$.",
+        "Mặt phẳng $(Q)$ song song với $(P)$ và tiếp xúc với mặt cầu $(S)$ có phương trình $2x - y + 2z + 15 = 0$ hoặc $2x - y + 2z - 15 = 0$."
+      ],
+      "a": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Tâm $I(1; 2; -1)$, bán kính $R = 5$. Khoảng cách $d(I,(P)) = \\frac{|2\\cdot 1 - 2 + 2(-1) + 11|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{9}{3} = 3$.",
+        "Ý 2 (Đúng): Vì $d(I,(P)) = 3 < R = 5$ nên $(P)$ cắt $(S)$ theo đường tròn bán kính $r = \\sqrt{5^2 - 3^2} = 4$.",
+        "Ý 3 (Đúng): Đường thẳng đi qua tâm $I$ cắt mặt cầu theo đường kính có độ dài $2R = 10$.",
+        "Ý 4 (Sai): Mặt phẳng $(Q) \\parallel (P)$ có dạng $2x - y + 2z + c = 0$ ($c \\neq 11$). Điều kiện tiếp xúc $d(I,(Q)) = 5 \\Leftrightarrow \\frac{|-2 + c|}{3} = 5 \\Leftrightarrow |-2 + c| = 15 \\Leftrightarrow c = 17$ hoặc $c = -13$ (không phải $15$ và $-15$)."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, cho hai điểm $A(1; 1; 2)$ và $B(4; 5; 10)$. Điểm $M$ di động trên mặt phẳng $(Oxy)$. Giá trị nhỏ nhất của tổng $MA + MB$ bằng",
+      "o": [
+        "$5\\sqrt{3}$",
+        "$\\sqrt{89}$",
+        "$12$",
+        "$13$"
+      ],
+      "a": 3,
+      "sol": [
+        "Hai điểm $A(1;1;2)$ và $B(4;5;10)$ đều có cao độ dương ($z_A = 2 > 0, z_B = 10 > 0$) nên nằm cùng phía đối với mặt phẳng $(Oxy)$ ($z = 0$).",
+        "Gọi $B'$ là điểm đối xứng của $B$ qua $(Oxy)$, suy ra $B'(4; 5; -10)$.",
+        "Với mọi $M \\in (Oxy)$ ta có $MB = MB'$, nên $MA + MB = MA + MB' \\ge AB'$.",
+        "Tính $AB' = \\sqrt{(4 - 1)^2 + (5 - 1)^2 + (-10 - 2)^2} = \\sqrt{3^2 + 4^2 + (-12)^2} = \\sqrt{169} = 13$. Chọn đáp án $13$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 4)$ và $B(4; -1; 1)$. Biết điểm $M(a; b; 0)$ thuộc mặt phẳng $(Oxy)$ làm cho biểu thức $P = MA^2 + 2MB^2$ đạt giá trị nhỏ nhất. Giá trị của $a + b$ bằng [[0]].",
+      "a": [
+        3
+      ],
+      "sol": [
+        "Gọi $I$ là tâm tỉ cự thỏa mãn $\\overrightarrow{IA} + 2\\overrightarrow{IB} = \\overrightarrow{0}$. Tọa độ $I$ là $x_I = \\frac{1 + 2\\cdot 4}{3} = 3$, $y_I = \\frac{2 + 2(-1)}{3} = 0$, $z_I = \\frac{4 + 2\\cdot 1}{3} = 2$, tức $I(3; 0; 2)$.",
+        "Chèn điểm $I$: $MA^2 + 2MB^2 = (\\overrightarrow{MI} + \\overrightarrow{IA})^2 + 2(\\overrightarrow{MI} + \\overrightarrow{IB})^2 = 3MI^2 + IA^2 + 2IB^2$.",
+        "Vì $IA^2 + 2IB^2$ không đổi nên $P$ nhỏ nhất khi $MI$ nhỏ nhất, tức $M$ là hình chiếu vuông góc của $I(3; 0; 2)$ lên $(Oxy)$.",
+        "Suy ra $M(3; 0; 0)$, do đó $a = 3, b = 0$ và $a + b = 3$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z - 2)^2 = 9$ và điểm $A(5; 6; 4)$. Khi điểm $M$ di động trên mặt cầu $(S)$, độ dài nhỏ nhất của đoạn $AM$ bằng [[0]], độ dài lớn nhất của đoạn $AM$ bằng [[1]], và tọa độ điểm $M$ làm $AM$ đạt giá trị nhỏ nhất là [[2]].",
+      "c": [
+        "$3$",
+        "$6$",
+        "$9$",
+        "$(3; 4; 3)$",
+        "$(-1; 0; 1)$",
+        "$(2; 3; 3)$"
+      ],
+      "a": [
+        0,
+        2,
+        3
+      ],
+      "sol": [
+        "Ô [[0]] và Ô [[1]]: Mặt cầu $(S)$ có tâm $I(1; 2; 2)$ và bán kính $R = 3$. Ta có $IA = \\sqrt{(5 - 1)^2 + (6 - 2)^2 + (4 - 2)^2} = \\sqrt{16 + 16 + 4} = 6 > R$.",
+        "Do đó $AM_{\\min} = IA - R = 6 - 3 = 3$ và $AM_{\\max} = IA + R = 6 + 3 = 9$.",
+        "Ô [[2]]: Điểm $M$ làm $AM$ nhỏ nhất nằm trên đoạn thẳng $IA$ và thỏa mãn $\\overrightarrow{IM} = \\frac{R}{IA}\\overrightarrow{IA} = \\frac{3}{6}\\overrightarrow{IA} = \\frac{1}{2}\\overrightarrow{IA}$, tức $M$ là trung điểm của đoạn $IA$.",
+        "Vậy $M\\left(\\frac{1+5}{2}; \\frac{2+6}{2}; \\frac{2+4}{2}\\right) = (3; 4; 3)$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, họ mặt cầu $(S_m): x^2 + y^2 + z^2 + 2mx - 2my + mz - 9m - 25 = 0$ luôn chứa một đường tròn cố định với mọi giá trị thực của tham số $m$. Bán kính của đường tròn cố định đó bằng",
+      "o": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$\\sqrt{7}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Nhóm phương trình mặt cầu $(S_m)$ theo tham số $m$: $(x^2 + y^2 + z^2 - 25) + m(2x - 2y + z - 9) = 0$.",
+        "Điểm $M(x; y; z)$ thuộc tất cả các mặt cầu $(S_m)$ với mọi $m \\in \\mathbb{R}$ khi và chỉ khi tọa độ $M$ thỏa mãn đồng thời $x^2 + y^2 + z^2 = 25$ và $2x - 2y + z - 9 = 0$.",
+        "Đó chính là đường tròn giao tuyến của mặt cầu $(S_0): x^2 + y^2 + z^2 = 25$ (tâm $O(0;0;0)$, bán kính $R = 5$) và mặt phẳng $(P): 2x - 2y + z - 9 = 0$.",
+        "Khoảng cách từ $O$ đến $(P)$ là $d = \\frac{|-9|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{9}{3} = 3$. Bán kính đường tròn cố định là $r = \\sqrt{5^2 - 3^2} = 4$. Chọn đáp án $4$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian $Oxyz$, xét mặt cầu $(S)$ đi qua điểm $A(1; -1; 0)$ và tiếp xúc đồng thời với hai mặt phẳng song song $(P): 2x - y + 2z + 3 = 0$ và $(Q): 2x - y + 2z - 27 = 0$. Tập hợp tâm $I$ của mặt cầu $(S)$ là một đường tròn cố định có bán kính bằng [[0]].",
+      "a": [
+        4
+      ],
+      "sol": [
+        "Vì mặt cầu $(S)$ tiếp xúc đồng thời với hai mặt phẳng song song $(P)$ và $(Q)$ nên đường kính mặt cầu bằng khoảng cách giữa $(P)$ và $(Q)$: $2R = d((P),(Q)) = \\frac{|-27 - 3|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{30}{3} = 10 \\Rightarrow R = 5$.",
+        "Hơn nữa tâm $I$ phải nằm trên mặt phẳng trung bình $(R)$ song song và cách đều $(P), (Q)$ một khoảng $R = 5$, nên phương trình $(R)$ là $2x - y + 2z - 12 = 0$.",
+        "Do mặt cầu đi qua $A(1; -1; 0)$ nên $IA = R = 5$. Vậy tâm $I$ là giao của mặt cầu tâm $A$ bán kính $5$ với mặt phẳng $(R)$.",
+        "Khoảng cách từ $A(1;-1;0)$ đến $(R)$ là $h = d(A,(R)) = \\frac{|2\\cdot 1 - (-1) + 2\\cdot 0 - 12|}{3} = \\frac{9}{3} = 3$.",
+        "Suy ra bán kính đường tròn quỹ tích của tâm $I$ là $r = \\sqrt{5^2 - 3^2} = 4$."
+      ],
+      "solved": true
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 18: Hình học phẳng 2 (Ứng dụng vào bài toán thực tế)",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Một đường hầm dự kiến xây dựng xuyên qua một ngọn núi nối hai điểm $A$ và $B$ (như hình vẽ). Một kĩ sư đứng tại vị trí $C$ đo được $CA = 300\\text{ m}$, $CB = 800\\text{ m}$ và góc $\\widehat{ACB} = 60^{\\circ}$. Chiều dài đường hầm $AB$ bằng bao nhiêu mét?",
+      "svg": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg'><path d='M 40 90 Q 95 25 145 35 Q 200 20 260 90 Z' fill='#e2e8f0' stroke='#94a3b8' stroke-width='1.5'/><line x1='55' y1='90' x2='245' y2='90' stroke='#dc2626' stroke-width='2' stroke-dasharray='5,4'/><line x1='55' y1='90' x2='110' y2='160' stroke='#1e293b' stroke-width='2'/><line x1='245' y1='90' x2='110' y2='160' stroke='#1e293b' stroke-width='2'/><path d='M 97.5 144.2 A 20 20 0 0 1 124.9 146.7' fill='none' stroke='#2563eb' stroke-width='1.5'/><circle cx='55' cy='90' r='3.5' fill='#dc2626'/><circle cx='245' cy='90' r='3.5' fill='#dc2626'/><circle cx='110' cy='160' r='3.5' fill='#1e293b'/><text x='38' y='94' font-size='13' font-style='italic' fill='#0f172a'>A</text><text x='253' y='94' font-size='13' font-style='italic' fill='#0f172a'>B</text><text x='105' y='178' font-size='13' font-style='italic' fill='#0f172a'>C</text><text x='48' y='136' font-size='12' fill='#0f172a'>300 m</text><text x='186' y='136' font-size='12' fill='#0f172a'>800 m</text><text x='103' y='135' font-size='11' fill='#2563eb'>60°</text></svg>",
+      "o": [
+        "$600\\text{ m}$",
+        "$700\\text{ m}$",
+        "$100\\sqrt{73}\\text{ m}$",
+        "$500\\sqrt{3}\\text{ m}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Áp dụng Định lí Côsin cho tam giác $ABC$ ta có: $AB^2 = CA^2 + CB^2 - 2CA \\cdot CB \\cdot \\cos\\widehat{ACB}$.",
+        "Thay số: $AB^2 = 300^2 + 800^2 - 2 \\cdot 300 \\cdot 800 \\cdot \\cos 60^{\\circ} = 90000 + 640000 - 480000 \\cdot \\frac{1}{2} = 490000$.",
+        "Suy ra $AB = \\sqrt{490000} = 700\\text{ m}$. Chọn đáp án $700\\text{ m}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Các nhà khảo cổ học tìm được một mảnh chiếc đĩa cổ hình tròn bị vỡ. Họ lấy ba điểm $A, B, C$ trên vành đĩa và đo được $BC = 24\\text{ cm}$, $\\widehat{BAC} = 120^{\\circ}$. Đường kính của chiếc đĩa cổ đó (làm tròn kết quả đến hàng phần trăm theo đơn vị cm) là [[0]].",
+      "a": [
+        27.71
+      ],
+      "e": 0.006,
+      "sol": [
+        "Đường tròn vành đĩa chính là đường tròn ngoại tiếp tam giác $ABC$. Gọi $R$ là bán kính và $d = 2R$ là đường kính của chiếc đĩa.",
+        "Áp dụng Định lí Sin trong tam giác $ABC$: $2R = \\frac{BC}{\\sin\\widehat{BAC}}$.",
+        "Thay số: $d = 2R = \\frac{24}{\\sin 120^{\\circ}} = \\frac{24}{\\frac{\\sqrt{3}}{2}} = \\frac{48}{\\sqrt{3}} = 16\\sqrt{3} \\approx 27{,}7128\\text{ cm}$.",
+        "Làm tròn đến hàng phần trăm ta được đường kính chiếc đĩa là $27{,}71\\text{ cm}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Hai chiếc tàu thủy cùng xuất phát từ một cảng $A$, đi thẳng theo hai hướng hợp với nhau một góc $120^{\\circ}$. Tàu thứ nhất chạy với tốc độ $15$ hải lí/giờ, tàu thứ hai chạy với tốc độ $25$ hải lí/giờ. Sau $2$ giờ kể từ lúc xuất phát, hai tàu cách nhau bao nhiêu hải lí?",
+      "o": [
+        "$35$",
+        "$70$",
+        "$10\\sqrt{19}$",
+        "$10\\sqrt{34}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Sau $2$ giờ, quãng đường tàu thứ nhất đi được là $AB = 15 \\cdot 2 = 30$ (hải lí), tàu thứ hai đi được là $AC = 25 \\cdot 2 = 50$ (hải lí).",
+        "Áp dụng Định lí Côsin cho tam giác $ABC$ với $\\widehat{BAC} = 120^{\\circ}$: $BC^2 = AB^2 + AC^2 - 2AB \\cdot AC \\cdot \\cos 120^{\\circ}$.",
+        "Thay số: $BC^2 = 30^2 + 50^2 - 2 \\cdot 30 \\cdot 50 \\cdot \\left(-\\frac{1}{2}\\right) = 900 + 2500 + 1500 = 4900$.",
+        "Suy ra $BC = \\sqrt{4900} = 70$ (hải lí). Chọn đáp án $70$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Hai chiếc tàu thủy $P$ và $Q$ cách nhau $100\\text{ m}$ và thẳng hàng với chân $B$ của tháp hải đăng $AB$ trên bờ biển ($Q$ nằm giữa $P$ và $B$, như hình vẽ). Từ $P$ và $Q$, người ta nhìn thấy đỉnh $A$ của tháp dưới các góc nâng $\\widehat{BPA} = 30^{\\circ}$ và $\\widehat{BQA} = 60^{\\circ}$. Chiều cao $AB$ của tháp hải đăng (làm tròn đến hàng phần trăm theo đơn vị mét) là [[0]].",
+      "svg": "<svg viewBox='0 0 300 185' xmlns='http://www.w3.org/2000/svg'><line x1='25' y1='155' x2='275' y2='155' stroke='#334155' stroke-width='2'/><line x1='240' y1='35' x2='240' y2='155' stroke='#dc2626' stroke-width='3'/><polyline points='230,155 230,145 240,145' fill='none' stroke='#334155' stroke-width='1.2'/><line x1='40' y1='155' x2='240' y2='35' stroke='#2563eb' stroke-width='1.6'/><line x1='140' y1='155' x2='240' y2='35' stroke='#2563eb' stroke-width='1.6'/><circle cx='240' cy='35' r='3' fill='#dc2626'/><circle cx='240' cy='155' r='3' fill='#0f172a'/><circle cx='40' cy='155' r='3' fill='#0f172a'/><circle cx='140' cy='155' r='3' fill='#0f172a'/><text x='246' y='38' font-size='13' font-style='italic' fill='#0f172a'>A</text><text x='246' y='168' font-size='13' font-style='italic' fill='#0f172a'>B</text><text x='35' y='173' font-size='13' font-style='italic' fill='#0f172a'>P</text><text x='135' y='173' font-size='13' font-style='italic' fill='#0f172a'>Q</text><text x='72' y='172' font-size='12' fill='#0f172a'>100 m</text><text x='72' y='148' font-size='11' fill='#2563eb'>30°</text><text x='158' y='148' font-size='11' fill='#2563eb'>60°</text></svg>",
+      "a": [
+        86.6
+      ],
+      "e": 0.006,
+      "sol": [
+        "Xét tam giác vuông $ABP$ tại $B$: $BP = AB \\cdot \\cot 30^{\\circ} = AB\\sqrt{3}$.",
+        "Xét tam giác vuông $ABQ$ tại $B$: $BQ = AB \\cdot \\cot 60^{\\circ} = \\frac{AB}{\\sqrt{3}}$.",
+        "Vì $Q$ nằm giữa $P$ và $B$ nên $PQ = BP - BQ = AB\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = \\frac{2AB}{\\sqrt{3}}$.",
+        "Theo giả thiết $PQ = 100\\text{ m}$ nên $AB = \\frac{100\\sqrt{3}}{2} = 50\\sqrt{3} \\approx 86{,}6025\\text{ m}$.",
+        "Làm tròn đến hàng phần trăm ta được $AB \\approx 86{,}60\\text{ m}$ (nhập `86.6`)."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Từ một tấm bìa hình tròn, người ta cắt ra một tam giác $ABC$ có ba đỉnh nằm trên đường tròn biên của tấm bìa, biết $AB = 5\\text{ cm}$, $AC = 8\\text{ cm}$ và $\\widehat{BAC} = 60^{\\circ}$ (lấy $\\pi \\approx 3{,}14$). Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Độ dài cạnh $BC$ bằng $7\\text{ cm}$.",
+        "Diện tích tam giác $ABC$ bằng $10\\sqrt{3}\\text{ cm}^2$.",
+        "Bán kính của tấm bìa hình tròn bằng $\\frac{7\\sqrt{3}}{2}\\text{ cm}$.",
+        "Diện tích phần bìa cắt bỏ lớn hơn $33\\text{ cm}^2$."
+      ],
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Áp dụng Định lí Côsin cho tam giác $ABC$: $BC^2 = 5^2 + 8^2 - 2 \\cdot 5 \\cdot 8 \\cdot \\cos 60^{\\circ} = 25 + 64 - 40 = 49 \\Rightarrow BC = 7\\text{ cm}$.",
+        "Ý 2 (Đúng): Diện tích tam giác $ABC$ là $S_{ABC} = \\frac{1}{2} \\cdot 5 \\cdot 8 \\cdot \\sin 60^{\\circ} = 20 \\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{ cm}^2$.",
+        "Ý 3 (Sai): Bán kính đường tròn ngoại tiếp tam giác $ABC$ là $R = \\frac{BC}{2\\sin A} = \\frac{7}{2 \\cdot \\frac{\\sqrt{3}}{2}} = \\frac{7}{\\sqrt{3}} = \\frac{7\\sqrt{3}}{3}\\text{ cm} \\neq \\frac{7\\sqrt{3}}{2}\\text{ cm}$.",
+        "Ý 4 (Đúng): Diện tích tấm bìa hình tròn là $S_{\\text{tròn}} = \\pi R^2 = \\frac{49\\pi}{3} \\approx 51{,}287\\text{ cm}^2$. Diện tích phần cắt bỏ là $S_{\\text{bỏ}} = S_{\\text{tròn}} - S_{ABC} \\approx 51{,}287 - 17{,}321 = 33{,}966\\text{ cm}^2 > 33\\text{ cm}^2$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Hai người quan sát khinh khí cầu $K$ tại hai địa điểm $P$ và $Q$ nằm trên sườn đồi nghiêng $30^{\\circ}$ so với phương ngang, cách nhau $PQ = 80\\text{ m}$ ($Q$ ở cao hơn $P$, như hình vẽ). Tại $P$ đo được góc nâng của khinh khí cầu là $60^{\\circ}$, tại $Q$ đo được góc nâng là $75^{\\circ}$ (so với phương ngang). Khi đó số đo góc $\\widehat{PKQ}$ bằng [[0]] và khoảng cách $QK$ (làm tròn đến hàng đơn vị) bằng [[1]].",
+      "svg": "<svg viewBox='0 0 280 215' xmlns='http://www.w3.org/2000/svg'><line x1='20' y1='195' x2='250' y2='195' stroke='#64748b' stroke-width='1.5'/><line x1='20' y1='195' x2='240' y2='68' stroke='#0f766e' stroke-width='2.5'/><line x1='65' y1='169' x2='175' y2='169' stroke='#94a3b8' stroke-width='1' stroke-dasharray='4,3'/><line x1='134' y1='129' x2='220' y2='129' stroke='#94a3b8' stroke-width='1' stroke-dasharray='4,3'/><line x1='65' y1='169' x2='160' y2='28' stroke='#2563eb' stroke-width='1.8'/><line x1='134' y1='129' x2='160' y2='28' stroke='#dc2626' stroke-width='1.8'/><circle cx='160' cy='28' r='6' fill='#f59e0b' stroke='#b45309' stroke-width='1.5'/><circle cx='65' cy='169' r='3' fill='#0f172a'/><circle cx='134' cy='129' r='3' fill='#0f172a'/><text x='170' y='32' font-size='13' font-style='italic' fill='#0f172a'>K</text><text x='52' y='162' font-size='13' font-style='italic' fill='#0f172a'>P</text><text x='120' y='122' font-size='13' font-style='italic' fill='#0f172a'>Q</text><text x='50' y='191' font-size='11' fill='#0f766e'>30°</text><text x='100' y='160' font-size='11' fill='#0f172a'>80 m</text></svg>",
+      "c": [
+        "$10^{\\circ}$",
+        "$15^{\\circ}$",
+        "$30^{\\circ}$",
+        "$155\\text{ m}$",
+        "$160\\text{ m}$",
+        "$148\\text{ m}$"
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "sol": [
+        "Ô [[0]]: Gọi $Qy$ là tia kéo dài của $PQ$ lên phía đỉnh đồi. Vì sườn đồi nghiêng $30^{\\circ}$ so với phương ngang nên tia $PQ$ hợp với phương ngang góc $30^{\\circ}$, suy ra $\\widehat{KPQ} = 60^{\\circ} - 30^{\\circ} = 30^{\\circ}$.",
+        "Tại $Q$, tia $QK$ hợp với phương ngang góc $75^{\\circ}$ nên góc giữa tia $QK$ và tia sườn đồi $Qy$ là $\\widehat{yQK} = 75^{\\circ} - 30^{\\circ} = 45^{\\circ}$, suy ra $\\widehat{PQK} = 180^{\\circ} - 45^{\\circ} = 135^{\\circ}$.",
+        "Trong tam giác $PKQ$: $\\widehat{PKQ} = 180^{\\circ} - (\\widehat{KPQ} + \\widehat{PQK}) = 180^{\\circ} - (30^{\\circ} + 135^{\\circ}) = 15^{\\circ}$.",
+        "Ô [[1]]: Áp dụng Định lí Sin trong tam giác $PKQ$: $\\frac{QK}{\\sin\\widehat{KPQ}} = \\frac{PQ}{\\sin\\widehat{PKQ}} \\Rightarrow QK = \\frac{80 \\cdot \\sin 30^{\\circ}}{\\sin 15^{\\circ}} = \\frac{40}{\\sin 15^{\\circ}} \\approx 154{,}55\\text{ m} \\approx 155\\text{ m}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Một người đứng ở vị trí $A$ trên nóc ngôi nhà cao $AH = 5\\text{ m}$ quan sát một cây cao $BC$ mọc thẳng đứng cách chân ngôi nhà $HB = 15\\text{ m}$ ($AH \\perp HB$, $BC \\perp HB$, như hình vẽ) và đo được $\\widehat{BAC} = 45^{\\circ}$. Chiều cao $BC$ của cây bằng bao nhiêu mét?",
+      "svg": "<svg viewBox='0 0 280 185' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='155' x2='255' y2='155' stroke='#334155' stroke-width='2'/><line x1='55' y1='115' x2='55' y2='155' stroke='#0f172a' stroke-width='2.5'/><line x1='225' y1='35' x2='225' y2='155' stroke='#16a34a' stroke-width='3'/><line x1='55' y1='115' x2='225' y2='155' stroke='#2563eb' stroke-width='1.6'/><line x1='55' y1='115' x2='225' y2='35' stroke='#2563eb' stroke-width='1.6'/><polyline points='55,147 63,147 63,155' fill='none' stroke='#334155' stroke-width='1.2'/><polyline points='217,155 217,147 225,147' fill='none' stroke='#334155' stroke-width='1.2'/><text x='38' y='118' font-size='13' font-style='italic' fill='#0f172a'>A</text><text x='38' y='162' font-size='13' font-style='italic' fill='#0f172a'>H</text><text x='232' y='162' font-size='13' font-style='italic' fill='#0f172a'>B</text><text x='232' y='40' font-size='13' font-style='italic' fill='#16a34a'>C</text><text x='60' y='139' font-size='11' fill='#0f172a'>5 m</text><text x='132' y='172' font-size='12' fill='#0f172a'>15 m</text><text x='86' y='117' font-size='12' fill='#2563eb'>45°</text></svg>",
+      "o": [
+        "$12{,}5\\text{ m}$",
+        "$15\\text{ m}$",
+        "$10{,}5\\text{ m}$",
+        "$20\\text{ m}$"
+      ],
+      "a": 0,
+      "sol": [
+        "Kẻ $AD \\perp BC$ ($D \\in BC$). Khi đó tứ giác $AHBD$ là hình chữ nhật nên $BD = AH = 5\\text{ m}$ và $AD = HB = 15\\text{ m}$.",
+        "Trong tam giác vuông $ABD$: $\\tan\\widehat{BAD} = \\frac{BD}{AD} = \\frac{5}{15} = \\frac{1}{3}$.",
+        "Do tia $AD$ nằm giữa hai tia $AB$ và $AC$ nên $\\widehat{CAD} = \\widehat{BAC} - \\widehat{BAD} = 45^{\\circ} - \\widehat{BAD}$.",
+        "Áp dụng công thức cộng lượng giác: $\\tan\\widehat{CAD} = \\tan(45^{\\circ} - \\widehat{BAD}) = \\frac{\\tan 45^{\\circ} - \\tan\\widehat{BAD}}{1 + \\tan 45^{\\circ}\\tan\\widehat{BAD}} = \\frac{1 - \\frac{1}{3}}{1 + \\frac{1}{3}} = \\frac{1}{2}$.",
+        "Trong tam giác vuông $ACD$: $CD = AD \\cdot \\tan\\widehat{CAD} = 15 \\cdot \\frac{1}{2} = 7{,}5\\text{ m}$.",
+        "Vậy chiều cao của cây là $BC = BD + CD = 5 + 7{,}5 = 12{,}5\\text{ m}$. Chọn đáp án $12{,}5\\text{ m}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho ba lực $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3$ cùng tác động vào một chất điểm tại $M$ và giữ vật đứng yên. Biết cường độ $|\\vec{F}_1| = 20\\text{ N}$, $|\\vec{F}_2| = 40\\text{ N}$ và góc giữa hai vectơ $\\vec{F}_1, \\vec{F}_2$ bằng $60^{\\circ}$. Cường độ của lực $\\vec{F}_3$ bằng bao nhiêu?",
+      "o": [
+        "$20\\sqrt{3}\\text{ N}$",
+        "$20\\sqrt{5}\\text{ N}$",
+        "$20\\sqrt{7}\\text{ N}$",
+        "$60\\text{ N}$"
+      ],
+      "a": 2,
+      "sol": [
+        "Vì vật đứng yên nên tổng hợp ba lực bằng vectơ không: $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0} \\Rightarrow \\vec{F}_3 = -(\\vec{F}_1 + \\vec{F}_2)$.",
+        "Suy ra $|\\vec{F}_3|^2 = |\\vec{F}_1 + \\vec{F}_2|^2 = |\\vec{F}_1|^2 + |\\vec{F}_2|^2 + 2|\\vec{F}_1|\\cdot|\\vec{F}_2|\\cdot\\cos 60^{\\circ}$.",
+        "Thay số: $|\\vec{F}_3|^2 = 20^2 + 40^2 + 2 \\cdot 20 \\cdot 40 \\cdot \\frac{1}{2} = 400 + 1600 + 800 = 2800$.",
+        "Do đó $|\\vec{F}_3| = \\sqrt{2800} = 20\\sqrt{7}\\text{ N}$. Chọn đáp án $20\\sqrt{7}\\text{ N}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Để tránh núi, con đường nối hai địa điểm $A$ và $D$ đi theo đường gấp khúc $ABCD$ (như mô hình tứ giác lồi $ABCD$) với $AB = 6\\text{ km}$, $BC = 10\\text{ km}$, $CD = 8\\text{ km}$ và $\\widehat{ABC} = 120^{\\circ}$, $\\widehat{BCD} = 120^{\\circ}$. Khoảng cách đường chim bay giữa hai vị trí $A$ và $D$ (làm tròn đến hàng phần trăm theo đơn vị km) là [[0]].",
+      "a": [
+        17.09
+      ],
+      "e": 0.006,
+      "sol": [
+        "Xét tam giác $ABC$, áp dụng Định lí Côsin: $AC^2 = AB^2 + BC^2 - 2AB \\cdot BC \\cdot \\cos 120^{\\circ} = 6^2 + 10^2 - 2 \\cdot 6 \\cdot 10 \\cdot \\left(-\\frac{1}{2}\\right) = 196 \\Rightarrow AC = 14\\text{ km}$.",
+        "Tính góc $\\widehat{BCA}$ trong tam giác $ABC$: $\\cos\\widehat{BCA} = \\frac{BC^2 + AC^2 - AB^2}{2 \\cdot BC \\cdot AC} = \\frac{100 + 196 - 36}{2 \\cdot 10 \\cdot 14} = \\frac{260}{280} = \\frac{13}{14}$.",
+        "Suy ra $\\sin\\widehat{BCA} = \\sqrt{1 - \\left(\\frac{13}{14}\\right)^2} = \\frac{\\sqrt{27}}{14} = \\frac{3\\sqrt{3}}{14}$.",
+        "Vì tia $CA$ nằm giữa hai tia $CB$ và $CD$ nên $\\widehat{ACD} = 120^{\\circ} - \\widehat{BCA}$, suy ra $\\cos\\widehat{ACD} = \\cos 120^{\\circ}\\cos\\widehat{BCA} + \\sin 120^{\\circ}\\sin\\widehat{BCA} = -\\frac{1}{2}\\cdot\\frac{13}{14} + \\frac{\\sqrt{3}}{2}\\cdot\\frac{3\\sqrt{3}}{14} = \\frac{-13 + 9}{28} = -\\frac{1}{7}$.",
+        "Áp dụng Định lí Côsin trong tam giác $ACD$: $AD^2 = AC^2 + CD^2 - 2AC \\cdot CD \\cdot \\cos\\widehat{ACD} = 14^2 + 8^2 - 2 \\cdot 14 \\cdot 8 \\cdot \\left(-\\frac{1}{7}\\right) = 196 + 64 + 32 = 292$.",
+        "Vậy $AD = \\sqrt{292} = 2\\sqrt{73} \\approx 17{,}088\\text{ km} \\approx 17{,}09\\text{ km}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Gia đình An và Bình ở hai khách sạn $A$ và $B$ thẳng hàng và nằm về hai phía của bến tàu $H$, cách bến tàu lần lượt $HA = 2\\text{ km}$ và $HB = 3\\text{ km}$. Một tàu du lịch $T$ di chuyển thẳng tiến về bến $H$ theo hướng vuông góc với đường thẳng $AB$. Tại thời điểm tàu $T$ nhìn đoạn thẳng $AB$ dưới góc $\\widehat{ATB} = 45^{\\circ}$, xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Khoảng cách từ tàu du lịch $T$ đến bến $H$ tại thời điểm đó bằng $6\\text{ km}$.",
+        "Khoảng cách từ tàu du lịch $T$ đến khách sạn của gia đình An bằng $2\\sqrt{10}\\text{ km}$.",
+        "Nếu gia đình An đi từ khách sạn ra bến với vận tốc $4\\text{ km/h}$ thì tàu cần đi với vận tốc $12\\text{ km/h}$ để gặp nhau khi tàu vừa cập bến.",
+        "Nếu gia đình Bình xuất phát sớm hơn gia đình An $15$ phút để đến bến cùng lúc với nhà An thì gia đình Bình cần đi với vận tốc $6\\text{ km/h}$."
+      ],
+      "a": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Đặt $HT = x$ ($x > 0$). Trong hai tam giác vuông $AHT$ và $BHT$ tại $H$, ta có $\\tan\\widehat{ATH} = \\frac{2}{x}$ và $\\tan\\widehat{BTH} = \\frac{3}{x}$. Vì $\\widehat{ATH} + \\widehat{BTH} = 45^{\\circ}$ nên $\\tan(\\widehat{ATH} + \\widehat{BTH}) = \\frac{\\frac{2}{x} + \\frac{3}{x}}{1 - \\frac{6}{x^2}} = 1 \\Leftrightarrow x^2 - 5x - 6 = 0 \\Leftrightarrow x = 6\\text{ km}$ (do $x > 0$).",
+        "Ý 2 (Đúng): Áp dụng định lí Pi-ta-go trong tam giác vuông $AHT$: $TA = \\sqrt{HT^2 + HA^2} = \\sqrt{6^2 + 2^2} = \\sqrt{40} = 2\\sqrt{10}\\text{ km}$.",
+        "Ý 3 (Đúng): Thời gian gia đình An di chuyển đến bến là $t = \\frac{HA}{v_A} = \\frac{2}{4} = 0{,}5\\text{ h}$. Để tàu cập bến cùng lúc, vận tốc của tàu là $v_T = \\frac{HT}{t} = \\frac{6}{0{,}5} = 12\\text{ km/h}$.",
+        "Ý 4 (Sai): Gia đình Bình xuất phát sớm hơn $15$ phút ($0{,}25\\text{ h}$) nên tổng thời gian đi của nhà Bình là $0{,}5 + 0{,}25 = 0{,}75\\text{ h}$. Vận tốc nhà Bình cần đi là $v_B = \\frac{3}{0{,}75} = 4\\text{ km/h} \\neq 6\\text{ km/h}$."
+      ],
+      "solved": true
+    }
+  ]
+}

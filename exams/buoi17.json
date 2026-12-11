@@ -1,0 +1,217 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 17: Hình học phẳng 1 (Hệ thức lượng trong tam giác, Vectơ)",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Cho tam giác $ABC$ có cạnh $AC = 8$, $\\widehat{B} = 45^{\\circ}$ và $\\widehat{C} = 75^{\\circ}$ (như hình vẽ). Độ dài cạnh $BC$ bằng bao nhiêu?",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><polygon points='195,35 65,165 230,165' fill='#f8fafc' stroke='#1e293b' stroke-width='2' stroke-linejoin='round'/><path d='M 91 165 A 26 26 0 0 0 83.4 146.6' fill='none' stroke='#2563eb' stroke-width='1.5'/><path d='M 223.2 139.9 A 26 26 0 0 0 204 165' fill='none' stroke='#dc2626' stroke-width='1.5'/><text x='197' y='26' font-size='14' font-style='italic' fill='#0f172a'>A</text><text x='48' y='173' font-size='14' font-style='italic' fill='#0f172a'>B</text><text x='236' y='173' font-size='14' font-style='italic' fill='#0f172a'>C</text><text x='95' y='157' font-size='12' fill='#2563eb'>45°</text><text x='184' y='157' font-size='12' fill='#dc2626'>75°</text><text x='220' y='100' font-size='13' font-weight='600' fill='#0f172a'>8</text><text x='145' y='184' font-size='13' font-weight='600' fill='#2563eb'>?</text></svg>",
+      "o": [
+        "$4\\sqrt{3}$",
+        "$8\\sqrt{3}$",
+        "$8\\sqrt{6}$",
+        "$4\\sqrt{6}$"
+      ],
+      "a": 3,
+      "sol": [
+        "Tổng ba góc trong tam giác $ABC$ bằng $180^{\\circ}$ nên $\\widehat{A} = 180^{\\circ} - (\\widehat{B} + \\widehat{C}) = 180^{\\circ} - (45^{\\circ} + 75^{\\circ}) = 60^{\\circ}$.",
+        "Áp dụng Định lí Sin trong tam giác $ABC$: $\\frac{BC}{\\sin A} = \\frac{AC}{\\sin B}$.",
+        "Thay số: $BC = \\frac{AC \\cdot \\sin A}{\\sin B} = \\frac{8 \\cdot \\sin 60^{\\circ}}{\\sin 45^{\\circ}} = \\frac{8 \\cdot \\frac{\\sqrt{3}}{2}}{\\frac{\\sqrt{2}}{2}} = \\frac{8\\sqrt{3}}{\\sqrt{2}} = 4\\sqrt{6}$.",
+        "Vậy độ dài cạnh $BC$ bằng $4\\sqrt{6}$, chọn đáp án thứ tư ($4\\sqrt{6}$)."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mcm",
+      "q": "Cho tam giác $ABC$ có $AB = 4$, $AC = 6$ và diện tích $S_{ABC} = 6\\sqrt{3}$. Độ dài cạnh $BC$ có thể nhận những giá trị nào sau đây?",
+      "o": [
+        "$2\\sqrt{7}$",
+        "$2\\sqrt{13}$",
+        "$2\\sqrt{19}$",
+        "$4\\sqrt{3}$"
+      ],
+      "a": [
+        0,
+        2
+      ],
+      "sol": [
+        "Áp dụng công thức diện tích tam giác: $S_{ABC} = \\frac{1}{2} AB \\cdot AC \\cdot \\sin A$.",
+        "Thay số: $6\\sqrt{3} = \\frac{1}{2} \\cdot 4 \\cdot 6 \\cdot \\sin A = 12\\sin A \\Rightarrow \\sin A = \\frac{\\sqrt{3}}{2}$.",
+        "Vì $0^{\\circ} < \\widehat{A} < 180^{\\circ}$ nên có hai trường hợp: $\\widehat{A} = 60^{\\circ}$ (khi đó $\\cos A = \\frac{1}{2}$) hoặc $\\widehat{A} = 120^{\\circ}$ (khi đó $\\cos A = -\\frac{1}{2}$).",
+        "Trường hợp 1 ($\\widehat{A} = 60^{\\circ}$): Áp dụng Định lí Côsin, $BC^2 = AB^2 + AC^2 - 2AB \\cdot AC \\cdot \\cos 60^{\\circ} = 4^2 + 6^2 - 2 \\cdot 4 \\cdot 6 \\cdot \\frac{1}{2} = 28 \\Rightarrow BC = 2\\sqrt{7}$.",
+        "Trường hợp 2 ($\\widehat{A} = 120^{\\circ}$): Áp dụng Định lí Côsin, $BC^2 = 4^2 + 6^2 - 2 \\cdot 4 \\cdot 6 \\cdot \\left(-\\frac{1}{2}\\right) = 76 \\Rightarrow BC = 2\\sqrt{19}$.",
+        "Vậy độ dài cạnh $BC$ có thể bằng $2\\sqrt{7}$ hoặc $2\\sqrt{19}$, chọn hai đáp án $2\\sqrt{7}$ và $2\\sqrt{19}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Cho tam giác $ABC$ có độ dài ba cạnh $a = BC = 10$, $b = AC = 17$, $c = AB = 21$. Gọi $R, r$ lần lượt là bán kính đường tròn ngoại tiếp và đường tròn nội tiếp tam giác $ABC$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Diện tích tam giác $ABC$ bằng $84$.",
+        "Tam giác $ABC$ là tam giác có ba góc nhọn.",
+        "Độ dài đường cao kẻ từ đỉnh $C$ của tam giác $ABC$ bằng $8$.",
+        "Tỉ số $\\frac{R}{r}$ bằng $\\frac{85}{14}$."
+      ],
+      "a": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Nửa chu vi tam giác $ABC$ là $p = \\frac{10 + 17 + 21}{2} = 24$. Áp dụng công thức Hê-rông: $S = \\sqrt{p(p-a)(p-b)(p-c)} = \\sqrt{24 \\cdot 14 \\cdot 7 \\cdot 3} = \\sqrt{7056} = 84$.",
+        "Ý 2 (Sai): Cạnh lớn nhất là $c = 21$. Áp dụng Định lí Côsin: $\\cos C = \\frac{a^2 + b^2 - c^2}{2ab} = \\frac{10^2 + 17^2 - 21^2}{2 \\cdot 10 \\cdot 17} = \\frac{-52}{340} = -\\frac{13}{85} < 0$, suy ra $\\widehat{C}$ là góc tù.",
+        "Ý 3 (Đúng): Từ công thức $S = \\frac{1}{2} c \\cdot h_c$, ta có $h_c = \\frac{2S}{c} = \\frac{2 \\cdot 84}{21} = 8$.",
+        "Ý 4 (Sai): Bán kính đường tròn ngoại tiếp là $R = \\frac{abc}{4S} = \\frac{10 \\cdot 17 \\cdot 21}{4 \\cdot 84} = \\frac{85}{8}$. Bán kính đường tròn nội tiếp là $r = \\frac{S}{p} = \\frac{84}{24} = \\frac{7}{2}$. Do đó $\\frac{R}{r} = \\frac{85/8}{7/2} = \\frac{85}{28} \\neq \\frac{85}{14}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Cho tam giác $ABC$ có $BC = 7$, $AC = 5$, $AB = 3$ và $AD$ là đường phân giác trong của góc $\\widehat{BAC}$ ($D \\in BC$). Khi đó số đo góc $\\widehat{BAC}$ bằng [[0]], diện tích tam giác $ABC$ bằng [[1]] và độ dài đoạn thẳng $AD$ bằng [[2]].",
+      "c": [
+        "$60^{\\circ}$",
+        "$120^{\\circ}$",
+        "$\\frac{15\\sqrt{3}}{4}$",
+        "$\\frac{15\\sqrt{3}}{2}$",
+        "$\\frac{15}{8}$",
+        "$\\frac{15\\sqrt{3}}{8}$"
+      ],
+      "a": [
+        1,
+        2,
+        4
+      ],
+      "sol": [
+        "Ô [[0]]: Áp dụng Định lí Côsin cho tam giác $ABC$: $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{5^2 + 3^2 - 7^2}{2 \\cdot 5 \\cdot 3} = \\frac{-15}{30} = -\\frac{1}{2} \\Rightarrow \\widehat{BAC} = 120^{\\circ}$.",
+        "Ô [[1]]: Diện tích tam giác $ABC$ là $S_{ABC} = \\frac{1}{2} AB \\cdot AC \\cdot \\sin 120^{\\circ} = \\frac{1}{2} \\cdot 3 \\cdot 5 \\cdot \\frac{\\sqrt{3}}{2} = \\frac{15\\sqrt{3}}{4}$.",
+        "Ô [[2]]: Vì $AD$ là phân giác trong của góc $\\widehat{BAC} = 120^{\\circ}$ nên $\\widehat{BAD} = \\widehat{CAD} = 60^{\\circ}$. Ta có $S_{ABC} = S_{ABD} + S_{ACD} \\Leftrightarrow \\frac{15\\sqrt{3}}{4} = \\frac{1}{2} \\cdot 3 \\cdot AD \\cdot \\sin 60^{\\circ} + \\frac{1}{2} \\cdot 5 \\cdot AD \\cdot \\sin 60^{\\circ} = 4 \\cdot AD \\cdot \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}\\,AD$.",
+        "Suy ra $AD = \\frac{15\\sqrt{3}}{4 \\cdot 2\\sqrt{3}} = \\frac{15}{8}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Cho tam giác đều $ABC$, gọi $D$ là điểm thỏa mãn $\\overrightarrow{DC} = 3\\overrightarrow{BD}$ (như hình vẽ). Gọi $R$ và $r$ lần lượt là bán kính đường tròn ngoại tiếp và nội tiếp của tam giác $ADC$. Tỉ số $\\frac{R}{r}$ (làm tròn đến hàng phần trăm) là [[0]].",
+      "svg": "<svg viewBox='0 0 280 210' xmlns='http://www.w3.org/2000/svg'><polygon points='140,24.1 95,180 230,180' fill='#eff6ff' stroke='none'/><polygon points='140,24.1 50,180 230,180' fill='none' stroke='#1e293b' stroke-width='2' stroke-linejoin='round'/><line x1='140' y1='24.1' x2='95' y2='180' stroke='#2563eb' stroke-width='2'/><line x1='140' y1='176' x2='140' y2='184' stroke='#64748b' stroke-width='1.4'/><line x1='185' y1='176' x2='185' y2='184' stroke='#64748b' stroke-width='1.4'/><circle cx='95' cy='180' r='3.2' fill='#2563eb'/><text x='136' y='17' font-size='14' font-style='italic' fill='#0f172a'>A</text><text x='35' y='188' font-size='14' font-style='italic' fill='#0f172a'>B</text><text x='236' y='188' font-size='14' font-style='italic' fill='#0f172a'>C</text><text x='90' y='198' font-size='14' font-style='italic' fill='#2563eb'>D</text></svg>",
+      "a": [
+        2.12
+      ],
+      "e": 0.006,
+      "sol": [
+        "Vì tỉ số $\\frac{R}{r}$ không phụ thuộc vào độ dài cạnh tam giác đều $ABC$, chuẩn hóa cạnh tam giác đều $AB = BC = CA = 4$.",
+        "Từ $\\overrightarrow{DC} = 3\\overrightarrow{BD}$ suy ra $D$ nằm trên đoạn $BC$ với $BD = 1$ và $DC = 3$.",
+        "Áp dụng Định lí Côsin trong tam giác $ADC$ (có $\\widehat{C} = 60^{\\circ}$): $AD^2 = AC^2 + DC^2 - 2AC \\cdot DC \\cdot \\cos 60^{\\circ} = 4^2 + 3^2 - 2 \\cdot 4 \\cdot 3 \\cdot \\frac{1}{2} = 13 \\Rightarrow AD = \\sqrt{13}$.",
+        "Áp dụng Định lí Sin trong tam giác $ADC$: $R = \\frac{AD}{2\\sin 60^{\\circ}} = \\frac{\\sqrt{13}}{\\sqrt{3}}$.",
+        "Diện tích tam giác $ADC$ là $S = \\frac{1}{2} AC \\cdot DC \\cdot \\sin 60^{\\circ} = \\frac{1}{2} \\cdot 4 \\cdot 3 \\cdot \\frac{\\sqrt{3}}{2} = 3\\sqrt{3}$, nửa chu vi $p = \\frac{4 + 3 + \\sqrt{13}}{2} = \\frac{7 + \\sqrt{13}}{2}$, nên $r = \\frac{S}{p} = \\frac{6\\sqrt{3}}{7 + \\sqrt{13}}$.",
+        "Suy ra $\\frac{R}{r} = \\frac{\\sqrt{13}/\\sqrt{3}}{6\\sqrt{3}/(7 + \\sqrt{13})} = \\frac{\\sqrt{13}(7 + \\sqrt{13})}{18} = \\frac{13 + 7\\sqrt{13}}{18} \\approx 2{,}124 \\approx 2{,}12$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho tam giác $ABC$ có trọng tâm $G$. Gọi $M$ và $N$ là các điểm lần lượt thỏa mãn $\\overrightarrow{MA} + 4\\overrightarrow{MB} = \\overrightarrow{0}$ và $\\overrightarrow{AN} = k\\overrightarrow{AC}$ ($k \\in \\mathbb{R}$). Giá trị của $k$ để ba điểm $M, N, G$ thẳng hàng là",
+      "o": [
+        "$\\frac{4}{5}$",
+        "$\\frac{4}{7}$",
+        "$\\frac{3}{7}$",
+        "$\\frac{5}{7}$"
+      ],
+      "a": 1,
+      "sol": [
+        "Từ $\\overrightarrow{MA} + 4\\overrightarrow{MB} = \\overrightarrow{0}$, chèn điểm $A$ ta được $-\\overrightarrow{AM} + 4(\\overrightarrow{AB} - \\overrightarrow{AM}) = \\overrightarrow{0} \\Leftrightarrow 5\\overrightarrow{AM} = 4\\overrightarrow{AB} \\Leftrightarrow \\overrightarrow{AM} = \\frac{4}{5}\\overrightarrow{AB}$.",
+        "Vì $G$ là trọng tâm tam giác $ABC$ nên $\\overrightarrow{AG} = \\frac{1}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$.",
+        "Biểu diễn hai vectơ $\\overrightarrow{MG}$ và $\\overrightarrow{MN}$ theo hai vectơ không cùng phương $\\overrightarrow{AB}, \\overrightarrow{AC}$:",
+        "$\\overrightarrow{MG} = \\overrightarrow{AG} - \\overrightarrow{AM} = \\left(\\frac{1}{3} - \\frac{4}{5}\\right)\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC} = -\\frac{7}{15}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$.",
+        "$\\overrightarrow{MN} = \\overrightarrow{AN} - \\overrightarrow{AM} = -\\frac{4}{5}\\overrightarrow{AB} + k\\overrightarrow{AC}$.",
+        "Ba điểm $M, N, G$ thẳng hàng khi và chỉ khi $\\overrightarrow{MN}$ và $\\overrightarrow{MG}$ cùng phương, tức là $\\frac{-4/5}{-7/15} = \\frac{k}{1/3} \\Leftrightarrow \\frac{12}{7} = 3k \\Leftrightarrow k = \\frac{4}{7}$. Vậy chọn đáp án $\\frac{4}{7}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Cho tam giác $ABC$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Nếu điểm $M$ thỏa mãn $\\overrightarrow{BM} = 2\\overrightarrow{MC}$ thì $\\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC}$.",
+        "Nếu tam giác $ABC$ vuông cân tại $A$ với $AB = AC = 2$ thì $|3\\overrightarrow{AB} + 4\\overrightarrow{AC}| = 10$.",
+        "Nếu tam giác $ABC$ đều cạnh bằng $4$ thì $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 8$.",
+        "Nếu tam giác $ABC$ đều cạnh bằng $4$ và $I$ là trung điểm của $BC$ thì $\\overrightarrow{AB} \\cdot \\overrightarrow{IA} = -12$."
+      ],
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Từ $\\overrightarrow{BM} = 2\\overrightarrow{MC} \\Leftrightarrow \\overrightarrow{AM} - \\overrightarrow{AB} = 2(\\overrightarrow{AC} - \\overrightarrow{AM}) \\Leftrightarrow 3\\overrightarrow{AM} = \\overrightarrow{AB} + 2\\overrightarrow{AC} \\Leftrightarrow \\overrightarrow{AM} = \\frac{1}{3}\\overrightarrow{AB} + \\frac{2}{3}\\overrightarrow{AC}$.",
+        "Ý 2 (Đúng): Vì $\\overrightarrow{AB} \\perp \\overrightarrow{AC}$ nên $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 0$. Bình phương vô hướng: $|3\\overrightarrow{AB} + 4\\overrightarrow{AC}|^2 = 9AB^2 + 16AC^2 = 9 \\cdot 4 + 16 \\cdot 4 = 100 \\Rightarrow |3\\overrightarrow{AB} + 4\\overrightarrow{AC}| = 10$.",
+        "Ý 3 (Sai): Góc giữa hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ là $180^{\\circ} - \\widehat{B} = 120^{\\circ}$, nên $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 4 \\cdot 4 \\cdot \\cos 120^{\\circ} = 16 \\cdot \\left(-\\frac{1}{2}\\right) = -8 \\neq 8$.",
+        "Ý 4 (Đúng): Vì $I$ là trung điểm $BC$ nên $\\overrightarrow{IA} = -\\overrightarrow{AI} = -\\frac{1}{2}(\\overrightarrow{AB} + \\overrightarrow{AC})$. Do đó $\\overrightarrow{AB} \\cdot \\overrightarrow{IA} = -\\frac{1}{2}(AB^2 + \\overrightarrow{AB} \\cdot \\overrightarrow{AC}) = -\\frac{1}{2}\\left(4^2 + 4 \\cdot 4 \\cdot \\cos 60^{\\circ}\\right) = -\\frac{1}{2}(16 + 8) = -12$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Cho hai vectơ $\\vec{a}, \\vec{b}$ thỏa mãn $|\\vec{a}| = 2$ và $|\\vec{b}| = 2\\sqrt{2}$. Nếu hai vectơ $\\vec{x} = \\vec{a} + \\vec{b}$ và $\\vec{y} = 3\\vec{a} - 2\\vec{b}$ vuông góc với nhau thì góc giữa hai vectơ $\\vec{a}, \\vec{b}$ bằng [[0]]. Nếu $|\\vec{a} - \\vec{b}| = 4$ và $\\alpha$ là góc giữa hai vectơ $\\vec{a}, \\vec{b}$ thì $\\cos\\alpha$ bằng [[1]].",
+      "c": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$135^{\\circ}$",
+        "$-\\frac{\\sqrt{2}}{4}$",
+        "$\\frac{\\sqrt{2}}{4}$",
+        "$-\\frac{1}{2}$"
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "sol": [
+        "Ô [[0]]: Hai vectơ $\\vec{x} \\perp \\vec{y} \\Leftrightarrow \\vec{x} \\cdot \\vec{y} = 0 \\Leftrightarrow (\\vec{a} + \\vec{b})(3\\vec{a} - 2\\vec{b}) = 0 \\Leftrightarrow 3|\\vec{a}|^2 + \\vec{a} \\cdot \\vec{b} - 2|\\vec{b}|^2 = 0$.",
+        "Thay $|\\vec{a}|^2 = 4$ và $|\\vec{b}|^2 = 8$: $3 \\cdot 4 + \\vec{a} \\cdot \\vec{b} - 2 \\cdot 8 = 0 \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 4$.",
+        "Khi đó $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\frac{4}{2 \\cdot 2\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$, suy ra $(\\vec{a}, \\vec{b}) = 45^{\\circ}$.",
+        "Ô [[1]]: Bình phương hai vế của $|\\vec{a} - \\vec{b}| = 4$: $|\\vec{a}|^2 - 2\\vec{a} \\cdot \\vec{b} + |\\vec{b}|^2 = 16 \\Leftrightarrow 4 - 2\\vec{a} \\cdot \\vec{b} + 8 = 16 \\Leftrightarrow 2\\vec{a} \\cdot \\vec{b} = -4 \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = -2$.",
+        "Suy ra $\\cos\\alpha = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\frac{-2}{2 \\cdot 2\\sqrt{2}} = -\\frac{\\sqrt{2}}{4}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Cho tam giác $ABC$ đều cạnh bằng $10$. Lấy các điểm $M, N, P$ lần lượt nằm trên ba cạnh $BC, CA, AB$ sao cho $BM = \\frac{1}{3}BC$, $CN = \\frac{1}{4}CA$ và $AP = x$ ($0 < x < 10$) (như hình vẽ). Để $AM \\perp NP$ thì giá trị của $x$ bằng [[0]].",
+      "svg": "<svg viewBox='0 0 280 210' xmlns='http://www.w3.org/2000/svg'><polygon points='140,24.1 50,180 230,180' fill='#f8fafc' stroke='#1e293b' stroke-width='2' stroke-linejoin='round'/><line x1='140' y1='24.1' x2='110' y2='180' stroke='#2563eb' stroke-width='1.8'/><line x1='207.5' y1='141' x2='86' y2='117.6' stroke='#dc2626' stroke-width='1.8'/><polyline points='122.4,115.5 113.6,113.8 111.9,122.6' fill='none' stroke='#0f172a' stroke-width='1.4'/><circle cx='110' cy='180' r='3' fill='#2563eb'/><circle cx='207.5' cy='141' r='3' fill='#dc2626'/><circle cx='86' cy='117.6' r='3' fill='#dc2626'/><text x='136' y='17' font-size='14' font-style='italic' fill='#0f172a'>A</text><text x='35' y='188' font-size='14' font-style='italic' fill='#0f172a'>B</text><text x='236' y='188' font-size='14' font-style='italic' fill='#0f172a'>C</text><text x='105' y='198' font-size='14' font-style='italic' fill='#2563eb'>M</text><text x='215' y='142' font-size='14' font-style='italic' fill='#dc2626'>N</text><text x='69' y='118' font-size='14' font-style='italic' fill='#dc2626'>P</text><text x='98' y='70' font-size='12' font-style='italic' fill='#dc2626'>x</text></svg>",
+      "a": [
+        6
+      ],
+      "sol": [
+        "Ta có $AB = AC = 10$, $\\widehat{BAC} = 60^{\\circ}$ nên $\\overrightarrow{AB}^2 = \\overrightarrow{AC}^2 = 100$ và $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = 10 \\cdot 10 \\cdot \\cos 60^{\\circ} = 50$.",
+        "Biểu diễn $\\overrightarrow{AM}$ và $\\overrightarrow{NP}$ theo hai vectơ $\\overrightarrow{AB}, \\overrightarrow{AC}$:",
+        "Vì $BM = \\frac{1}{3}BC$ nên $\\overrightarrow{AM} = \\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{BC} = \\overrightarrow{AB} + \\frac{1}{3}(\\overrightarrow{AC} - \\overrightarrow{AB}) = \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}$.",
+        "Vì $CN = \\frac{1}{4}CA$ nên $AN = \\frac{3}{4}AC \\Rightarrow \\overrightarrow{AN} = \\frac{3}{4}\\overrightarrow{AC}$; và $AP = x \\Rightarrow \\overrightarrow{AP} = \\frac{x}{10}\\overrightarrow{AB}$. Suy ra $\\overrightarrow{NP} = \\overrightarrow{AP} - \\overrightarrow{AN} = \\frac{x}{10}\\overrightarrow{AB} - \\frac{3}{4}\\overrightarrow{AC}$.",
+        "Điều kiện $AM \\perp NP \\Leftrightarrow \\overrightarrow{AM} \\cdot \\overrightarrow{NP} = 0 \\Leftrightarrow \\left(\\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC}\\right)\\left(\\frac{x}{10}\\overrightarrow{AB} - \\frac{3}{4}\\overrightarrow{AC}\\right) = 0$.",
+        "Khai triển: $\\frac{x}{15}\\overrightarrow{AB}^2 + \\left(\\frac{x}{30} - \\frac{1}{2}\\right)\\overrightarrow{AB} \\cdot \\overrightarrow{AC} - \\frac{1}{4}\\overrightarrow{AC}^2 = 0 \\Leftrightarrow \\frac{100x}{15} + \\frac{50x}{30} - 25 - 25 = 0 \\Leftrightarrow \\frac{25x}{3} = 50 \\Leftrightarrow x = 6$ (thỏa mãn $0 < x < 10$)."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho đoạn thẳng $AB = 15$. Biết tập hợp các điểm $M$ trong mặt phẳng thỏa mãn $2MA^2 + 3MB^2 = 350$ là một đường tròn. Bán kính của đường tròn đó bằng bao nhiêu?",
+      "o": [
+        "$2$",
+        "$2\\sqrt{2}$",
+        "$4$",
+        "$8$"
+      ],
+      "a": 2,
+      "sol": [
+        "Gọi $I$ là điểm cố định thỏa mãn $2\\overrightarrow{IA} + 3\\overrightarrow{IB} = \\overrightarrow{0} \\Leftrightarrow 2\\overrightarrow{IA} = -3\\overrightarrow{IB}$.",
+        "Suy ra $I$ nằm trên đoạn thẳng $AB$ với $IA = \\frac{3}{2 + 3}AB = \\frac{3}{5} \\cdot 15 = 9$ và $IB = \\frac{2}{5} \\cdot 15 = 6$.",
+        "Chèn điểm $I$ vào biểu thức $2MA^2 + 3MB^2$: $2(\\overrightarrow{MI} + \\overrightarrow{IA})^2 + 3(\\overrightarrow{MI} + \\overrightarrow{IB})^2 = 5MI^2 + 2\\overrightarrow{MI}\\cdot(2\\overrightarrow{IA} + 3\\overrightarrow{IB}) + 2IA^2 + 3IB^2$.",
+        "Vì $2\\overrightarrow{IA} + 3\\overrightarrow{IB} = \\overrightarrow{0}$ nên $2MA^2 + 3MB^2 = 5MI^2 + 2 \\cdot 9^2 + 3 \\cdot 6^2 = 5MI^2 + 162 + 108 = 5MI^2 + 270$.",
+        "Theo giả thiết: $5MI^2 + 270 = 350 \\Leftrightarrow 5MI^2 = 80 \\Leftrightarrow MI^2 = 16 \\Leftrightarrow MI = 4$.",
+        "Vì $I$ cố định nên tập hợp điểm $M$ là đường tròn tâm $I$, bán kính $R = 4$. Vậy chọn đáp án $4$."
+      ],
+      "solved": true
+    }
+  ]
+}

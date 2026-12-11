@@ -1,0 +1,179 @@
+{
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 24: Hình học Oxyz 1 (Hệ trục, Phương trình mặt phẳng, đường thẳng, mặt cầu)",
+  "minutes": 15,
+  "questions": [
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, cho điểm $M$ thỏa mãn $\\overrightarrow{OM} = (2;-1;3)$ và điểm $N$ thỏa mãn $\\overrightarrow{ON} = 3\\vec{i} + 2\\vec{j} - \\vec{k}$. Tọa độ điểm $P$ đối xứng với $M$ qua $N$ là",
+      "o": [
+        "$P(1; 3; -4)$",
+        "$P(4; 5; -5)$",
+        "$P(5; 1; 2)$",
+        "$P(-4; -5; 5)$"
+      ],
+      "a": 1,
+      "sol": [
+        "Từ giả thiết ta có tọa độ các điểm $M(2; -1; 3)$ và $N(3; 2; -1)$.",
+        "Vì $P$ đối xứng với $M$ qua $N$ nên $N$ là trung điểm của đoạn $MP$, suy ra $x_P = 2x_N - x_M = 6 - 2 = 4$, $y_P = 2y_N - y_M = 4 - (-1) = 5$, $z_P = 2z_N - z_M = -2 - 3 = -5$.",
+        "Vậy $P(4; 5; -5)$. Chọn đáp án $P(4; 5; -5)$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2; m - 1; 4)$ và $\\vec{b} = (1; 3; -2n)$ cùng phương với nhau. Giá trị của $m + n$ bằng [[0]].",
+      "a": [
+        6
+      ],
+      "sol": [
+        "Vì $\\vec{a}$ và $\\vec{b}$ cùng phương nên tồn tại số thực $k$ sao cho $\\vec{a} = k\\vec{b}$.",
+        "Từ hoành độ: $2 = k \\cdot 1 \\Rightarrow k = 2$.",
+        "Thay $k = 2$ vào tung độ và cao độ: $m - 1 = 2 \\cdot 3 = 6 \\Rightarrow m = 7$, và $4 = 2(-2n) = -4n \\Rightarrow n = -1$.",
+        "Vậy $m + n = 7 + (-1) = 6$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, cho ba điểm $A(2;0;1)$, $B(1;-2;0)$ và $C(0;2;5)$. Thể tích của khối tứ diện $OABC$ bằng",
+      "o": [
+        "$3$",
+        "$6$",
+        "$9$",
+        "$18$"
+      ],
+      "a": 0,
+      "sol": [
+        "Ta có $\\overrightarrow{OA} = (2;0;1)$, $\\overrightarrow{OB} = (1;-2;0)$, $\\overrightarrow{OC} = (0;2;5)$.",
+        "Tích có hướng $[\\overrightarrow{OA}, \\overrightarrow{OB}] = (0\\cdot 0 - 1\\cdot(-2); 1\\cdot 1 - 2\\cdot 0; 2\\cdot(-2) - 0\\cdot 1) = (2; 1; -4)$.",
+        "Thể tích khối tứ diện $OABC$ là $V = \\frac{1}{6}|[\\overrightarrow{OA}, \\overrightarrow{OB}] \\cdot \\overrightarrow{OC}| = \\frac{1}{6}|2\\cdot 0 + 1\\cdot 2 + (-4)\\cdot 5| = \\frac{|-18|}{6} = 3$. Chọn đáp án $3$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, tâm $I$ và bán kính $R$ của mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 6y - 2z - 11 = 0$ là",
+      "o": [
+        "$I(2; -3; 1)$, $R = 5$",
+        "$I(-2; 3; -1)$, $R = 5$",
+        "$I(2; -3; 1)$, $R = \\sqrt{3}$",
+        "$I(4; -6; 2)$, $R = 5$"
+      ],
+      "a": 0,
+      "sol": [
+        "Mặt cầu có dạng $x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$ với $a = 2, b = -3, c = 1$ và $d = -11$.",
+        "Do đó tâm mặt cầu là $I(2; -3; 1)$ và bán kính là $R = \\sqrt{a^2 + b^2 + c^2 - d} = \\sqrt{2^2 + (-3)^2 + 1^2 - (-11)} = \\sqrt{25} = 5$. Chọn đáp án đầu tiên."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian $Oxyz$, có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $x^2 + y^2 + z^2 - 2mx + 4y - 2z + 2m^2 - 4m = 0$ là phương trình của một mặt cầu? Đáp án: [[0]].",
+      "a": [
+        5
+      ],
+      "sol": [
+        "Phương trình có hệ số $a = m$, $b = -2$, $c = 1$ và $d = 2m^2 - 4m$.",
+        "Điều kiện để phương trình là phương trình mặt cầu là $a^2 + b^2 + c^2 - d > 0$.",
+        "Thay số: $m^2 + (-2)^2 + 1^2 - (2m^2 - 4m) > 0 \\Leftrightarrow -m^2 + 4m + 5 > 0 \\Leftrightarrow m^2 - 4m - 5 < 0 \\Leftrightarrow -1 < m < 5$.",
+        "Vì $m \\in \\mathbb{Z}$ nên $m \\in \\{0; 1; 2; 3; 4\\}$. Vậy có $5$ giá trị nguyên của $m$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Trong không gian $Oxyz$, cho điểm $M(1;-2;3)$, mặt phẳng $(P): 2x - y + 2z - 1 = 0$ và đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 2}{-1} = \\frac{z - 3}{2}$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Đường thẳng $d$ đi qua điểm $M$ và vuông góc với mặt phẳng $(P)$.",
+        "Khoảng cách từ điểm $M$ đến mặt phẳng $(P)$ bằng $3$.",
+        "Mặt cầu tâm $M$ và tiếp xúc với mặt phẳng $(P)$ có phương trình $(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 3$.",
+        "Hình chiếu vuông góc của điểm $M$ lên mặt phẳng $(P)$ là điểm $H(-1; -1; 1)$."
+      ],
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Thay tọa độ $M(1;-2;3)$ vào $d$ thấy thỏa mãn; vectơ chỉ phương $\\vec{u}_d = (2;-1;2)$ trùng với vectơ pháp tuyến $\\vec{n}_P = (2;-1;2)$ nên $d \\perp (P)$.",
+        "Ý 2 (Đúng): $d(M,(P)) = \\frac{|2\\cdot 1 - (-2) + 2\\cdot 3 - 1|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{9}{3} = 3$.",
+        "Ý 3 (Sai): Mặt cầu tâm $M(1;-2;3)$ tiếp xúc $(P)$ có bán kính $R = d(M,(P)) = 3$, nên vế phải phải là $R^2 = 9 \\neq 3$.",
+        "Ý 4 (Đúng): Điểm $H$ là giao điểm của $d$ và $(P)$. Tham số hóa $H(1+2t; -2-t; 3+2t)$ thay vào $(P)$: $2(1+2t) - (-2-t) + 2(3+2t) - 1 = 0 \\Leftrightarrow 9t + 9 = 0 \\Leftrightarrow t = -1 \\Rightarrow H(-1; -1; 1)$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): x - 2y + 2z - 5 = 0$, $(Q): x - 2y + 2z + 7 = 0$ và điểm $A(1; 0; -1)$. Khi đó khoảng cách giữa hai mặt phẳng song song $(P)$ và $(Q)$ bằng [[0]], khoảng cách từ điểm $A$ đến mặt phẳng $(Q)$ bằng [[1]], và tọa độ hình chiếu vuông góc của $A$ lên trục $Oz$ là [[2]].",
+      "c": [
+        "$2$",
+        "$4$",
+        "$6$",
+        "$(0; 0; -1)$",
+        "$(1; 0; 0)$",
+        "$(0; 0; 1)$"
+      ],
+      "a": [
+        1,
+        0,
+        3
+      ],
+      "sol": [
+        "Ô [[0]]: Hai mặt phẳng $(P)$ và $(Q)$ song song cùng vectơ pháp tuyến $\\vec{n} = (1; -2; 2)$, nên khoảng cách giữa chúng là $d((P),(Q)) = \\frac{|7 - (-5)|}{\\sqrt{1^2 + (-2)^2 + 2^2}} = \\frac{12}{3} = 4$.",
+        "Ô [[1]]: $d(A,(Q)) = \\frac{|1 - 2\\cdot 0 + 2\\cdot(-1) + 7|}{3} = \\frac{6}{3} = 2$.",
+        "Ô [[2]]: Hình chiếu vuông góc của điểm $A(x_0; y_0; z_0)$ lên trục $Oz$ là điểm $(0; 0; z_0)$, tức là $(0; 0; -1)$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, góc giữa đường thẳng $d: \\frac{x - 1}{1} = \\frac{y + 2}{2} = \\frac{z}{-1}$ và mặt phẳng $(\\alpha): 2x + y + z - 5 = 0$ bằng",
+      "o": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$90^{\\circ}$"
+      ],
+      "a": 0,
+      "sol": [
+        "Đường thẳng $d$ có vectơ chỉ phương $\\vec{u} = (1; 2; -1)$, mặt phẳng $(\\alpha)$ có vectơ pháp tuyến $\\vec{n} = (2; 1; 1)$.",
+        "Gọi $\\varphi$ là góc giữa $d$ và $(\\alpha)$ ($0^{\\circ} \\le \\varphi \\le 90^{\\circ}$): $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|} = \\frac{|1\\cdot 2 + 2\\cdot 1 + (-1)\\cdot 1|}{\\sqrt{1 + 4 + 1}\\cdot\\sqrt{4 + 1 + 1}} = \\frac{3}{6} = \\frac{1}{2}$.",
+        "Suy ra $\\varphi = 30^{\\circ}$. Chọn đáp án $30^{\\circ}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua ba điểm $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ cắt đường thẳng $d: \\begin{cases} x = 1 + t \\\\ y = 2 - 2t \\\\ z = 3t \\end{cases}$ tại điểm $M(a;b;c)$. Giá trị của tổng $a + b + c$ bằng",
+      "o": [
+        "$0$",
+        "$1$",
+        "$3$",
+        "$-1$"
+      ],
+      "a": 1,
+      "sol": [
+        "Phương trình mặt phẳng $(P)$ theo đoạn chắn là $\\frac{x}{1} + \\frac{y}{2} + \\frac{z}{3} = 1 \\Leftrightarrow 6x + 3y + 2z - 6 = 0$.",
+        "Thay phương trình tham số của $d$ vào phương trình $(P)$: $6(1 + t) + 3(2 - 2t) + 2(3t) - 6 = 0 \\Leftrightarrow 6t + 6 = 0 \\Leftrightarrow t = -1$.",
+        "Thay $t = -1$ tìm được $M(0; 4; -3)$. Khi đó $a + b + c = 0 + 4 + (-3) = 1$. Chọn đáp án $1$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 25$ có tâm $I$ và mặt phẳng $(P): 2x - 2y + z - 18 = 0$. Đường tròn giao tuyến của mặt phẳng $(P)$ và mặt cầu $(S)$ có bán kính bằng [[0]]; thể tích của khối nón có đỉnh là tâm $I$ và đáy là đường tròn giao tuyến đó có dạng $V = k\\pi$, khi đó giá trị $k$ bằng [[1]].",
+      "a": [
+        4,
+        16
+      ],
+      "sol": [
+        "Ô [[0]]: Mặt cầu $(S)$ có tâm $I(2; -1; 3)$ và bán kính $R = 5$.",
+        "Khoảng cách từ tâm $I$ đến $(P)$ là chiều cao khối nón: $h = d(I,(P)) = \\frac{|2\\cdot 2 - 2(-1) + 3 - 18|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{|-9|}{3} = 3$.",
+        "Bán kính đường tròn giao tuyến là $r = \\sqrt{R^2 - h^2} = \\sqrt{5^2 - 3^2} = 4$.",
+        "Ô [[1]]: Thể tích khối nón đỉnh $I$, bán kính đáy $r = 4$, chiều cao $h = 3$ là $V = \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi \\cdot 4^2 \\cdot 3 = 16\\pi$. Vậy $k = 16$."
+      ],
+      "solved": true
+    }
+  ]
+}

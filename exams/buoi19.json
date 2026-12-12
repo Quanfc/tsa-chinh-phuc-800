@@ -1,5 +1,5 @@
 {
-  "title": "Đề Kiểm Tra 15 Phút - Buổi 19: Hình học Oxy 1 (Phương trình đường thẳng, Đường tròn, Ba đường conic)",
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 19: Hình học Oxy 1 - Tìm điểm & PT Đường thẳng, Đường tròn (Thư mục 5, 6, 7)",
   "minutes": 15,
   "questions": [
     {
@@ -31,20 +31,6 @@
       "sol": [
         "Bán kính của đường tròn $(C)$ là $R = IM = \\sqrt{(-1 - 3)^2 + (1 - (-2))^2} = \\sqrt{(-4)^2 + 3^2} = \\sqrt{25} = 5$.",
         "Phương trình đường tròn tâm $I(3;-2)$, bán kính $R = 5$ là $(x - 3)^2 + (y + 2)^2 = 25$. Chọn đáp án thứ ba."
-      ],
-      "solved": true
-    },
-    {
-      "t": "fill",
-      "q": "Trong mặt phẳng $Oxy$, có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $x^2 + y^2 - 2mx - 4y + 2m^2 - 2m - 4 = 0$ là phương trình của một đường tròn? Đáp án: [[0]].",
-      "a": [
-        5
-      ],
-      "sol": [
-        "Phương trình có dạng $x^2 + y^2 - 2ax - 2by + c = 0$ với $a = m$, $b = 2$ và $c = 2m^2 - 2m - 4$.",
-        "Điều kiện để phương trình là phương trình đường tròn là $a^2 + b^2 - c > 0$.",
-        "Thay số: $m^2 + 2^2 - (2m^2 - 2m - 4) > 0 \\Leftrightarrow -m^2 + 2m + 8 > 0 \\Leftrightarrow m^2 - 2m - 8 < 0 \\Leftrightarrow -2 < m < 4$.",
-        "Vì $m \\in \\mathbb{Z}$ nên $m \\in \\{-1; 0; 1; 2; 3\\}$. Vậy có $5$ giá trị nguyên của $m$ thỏa mãn."
       ],
       "solved": true
     },
@@ -88,31 +74,107 @@
       "solved": true
     },
     {
+      "t": "fill",
+      "q": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ có $A(1; 2)$, $B(1; 7)$ và $C(25; 9)$. Khoảng cách từ điểm $M(6; 2)$ đến đường phân giác trong của góc $\\widehat{BAC}$ bằng [[0]].",
+      "a": [
+        4
+      ],
+      "sol": [
+        "Ta có $\\overrightarrow{AB} = (0; 5) \\Rightarrow AB = 5$ và $\\overrightarrow{AC} = (24; 7) \\Rightarrow AC = \\sqrt{24^2 + 7^2} = \\sqrt{625} = 25$.",
+        "Hai vectơ đơn vị cùng hướng với $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ lần lượt là $\\vec{e}_1 = (0; 1)$ và $\\vec{e}_2 = \\left(\\frac{24}{25}; \\frac{7}{25}\\right)$.",
+        "Đường phân giác trong của góc $\\widehat{BAC}$ có vectơ chỉ phương là $\\vec{u} = \\vec{e}_1 + \\vec{e}_2 = \\left(\\frac{24}{25}; \\frac{32}{25}\\right) = \\frac{8}{25}(3; 4)$, chọn VTCP $(3; 4)$ nên VTPT là $\\vec{n} = (4; -3)$.",
+        "Phương trình đường phân giác trong qua $A(1; 2)$ là: $4(x - 1) - 3(y - 2) = 0 \\Leftrightarrow 4x - 3y + 2 = 0$.",
+        "Khoảng cách từ $M(6; 2)$ đến đường thẳng này là $d = \\frac{|4\\cdot 6 - 3\\cdot 2 + 2|}{\\sqrt{4^2 + (-3)^2}} = \\frac{20}{5} = 4$."
+      ],
+      "solved": true
+    },
+    {
       "t": "mc",
-      "q": "Cho elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$ có hai tiêu điểm là $F_1$ và $F_2$. Hai điểm $A, B$ nằm trên $(E)$ thỏa mãn $AF_1 + BF_2 = 18$. Giá trị của biểu thức $AF_2 + BF_1$ bằng",
+      "q": "Trong mặt phẳng $Oxy$, cho hai điểm $A(1;1)$, $B(5;3)$ và đường thẳng $\\Delta: x - y + 2 = 0$. Tọa độ điểm $M$ thuộc $\\Delta$ sao cho tam giác $MAB$ cân tại $M$ là",
       "o": [
-        "$34$",
-        "$26$",
-        "$30$",
-        "$8$"
+        "$M(2; 4)$",
+        "$M(1; 3)$",
+        "$M(3; 5)$",
+        "$M(0; 2)$"
       ],
       "a": 0,
       "sol": [
-        "Từ phương trình chính tắc của elip $(E)$: $a^2 = 169 \\Rightarrow a = 13$.",
-        "Theo định nghĩa elip, với mọi điểm $M \\in (E)$ ta luôn có $MF_1 + MF_2 = 2a = 26$.",
-        "Suy ra $(AF_1 + AF_2) + (BF_1 + BF_2) = 26 + 26 = 52$.",
-        "Do đó $AF_2 + BF_1 = 52 - (AF_1 + BF_2) = 52 - 18 = 34$. Chọn đáp án $34$."
+        "Vì $M \\in \\Delta: x - y + 2 = 0$ nên đặt $M(t; t + 2)$ ($t \\in \\mathbb{R}$).",
+        "Tam giác $MAB$ cân tại $M$ khi $MA = MB \\Leftrightarrow MA^2 = MB^2$ (và $M, A, B$ không thẳng hàng).",
+        "Ta có $(t - 1)^2 + (t + 2 - 1)^2 = (t - 5)^2 + (t + 2 - 3)^2 \\Leftrightarrow (t - 1)^2 + (t + 1)^2 = (t - 5)^2 + (t - 1)^2$.",
+        "Rút gọn: $(t + 1)^2 = (t - 5)^2 \\Leftrightarrow t^2 + 2t + 1 = t^2 - 10t + 25 \\Leftrightarrow 12t = 24 \\Leftrightarrow t = 2$.",
+        "Suy ra $M(2; 4)$. Thử lại $M(2;4)$ không thẳng hàng với $A(1;1), B(5;3)$ nên thỏa mãn. Chọn đáp án $M(2; 4)$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ có ba đỉnh $A(2;5)$, $B(-2;1)$ và $C(4;-1)$. Tọa độ trực tâm $H$ của tam giác $ABC$ là",
+      "o": [
+        "$H(1; 2)$",
+        "$H(2; 1)$",
+        "$H(1; 3)$",
+        "$H(0; 2)$"
+      ],
+      "a": 0,
+      "sol": [
+        "Gọi $H(x; y)$ là trực tâm tam giác $ABC$. Ta có $\\overrightarrow{BC} = (6; -2)$, $\\overrightarrow{AC} = (2; -6)$, $\\overrightarrow{AH} = (x - 2; y - 5)$, $\\overrightarrow{BH} = (x + 2; y - 1)$.",
+        "Vì $AH \\perp BC$ và $BH \\perp AC$ nên ta có hệ phương trình:",
+        "$6(x - 2) - 2(y - 5) = 0 \\Leftrightarrow 3x - y = 1$;",
+        "$2(x + 2) - 6(y - 1) = 0 \\Leftrightarrow x - 3y = -5$.",
+        "Giải hệ: từ $y = 3x - 1$ thay vào phương trình dưới được $x - 3(3x - 1) = -5 \\Leftrightarrow -8x = -8 \\Leftrightarrow x = 1 \\Rightarrow y = 2$.",
+        "Vậy $H(1; 2)$. Chọn đáp án $H(1; 2)$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong mặt phẳng $Oxy$, cho đường thẳng $\\Delta: x + y - 4 = 0$ và đường tròn $(C): (x - 1)^2 + (y + 1)^2 = 1$ có tâm $I$. Từ một điểm $M$ thuộc $\\Delta$ (với $x_M > 2$) kẻ hai tiếp tuyến $MA, MB$ đến đường tròn $(C)$ ($A, B$ là các tiếp điểm) sao cho diện tích tứ giác $MAIB$ bằng $5$. Giá trị của $x_M^2 + y_M^2$ bằng [[0]].",
+      "a": [
+        40
+      ],
+      "sol": [
+        "Đường tròn $(C)$ có tâm $I(1; -1)$ và bán kính $R = IA = IB = 1$.",
+        "Diện tích tứ giác $MAIB$ bằng $2S_{\\triangle MAI} = IA \\cdot MA = 1 \\cdot MA = 5 \\Rightarrow MA = 5$.",
+        "Áp dụng định lí Pi-ta-go trong tam giác vuông $MAI$: $MI^2 = MA^2 + IA^2 = 5^2 + 1^2 = 26$.",
+        "Vì $M \\in \\Delta: x + y - 4 = 0$ nên $M(t; 4 - t)$. Ta có $(t - 1)^2 + (5 - t)^2 = 26 \\Leftrightarrow 2t^2 - 12t = 0 \\Leftrightarrow t = 0$ hoặc $t = 6$.",
+        "Do giả thiết $x_M > 2$ nên $t = 6$, suy ra $M(6; -2)$. Khi đó $x_M^2 + y_M^2 = 6^2 + (-2)^2 = 40$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ có đỉnh $B(2;3)$, đường phân giác trong của góc $A$ có phương trình $AD: y = 0$ và đường trung tuyến kẻ từ $A$ có phương trình $AM: 3x + 2y - 3 = 0$. Khi đó tọa độ điểm $B'$ đối xứng với $B$ qua $AD$ là [[0]], tọa độ đỉnh $A$ là [[1]] và tọa độ đỉnh $C$ là [[2]].",
+      "c": [
+        "$(2; -3)$",
+        "$(-2; 3)$",
+        "$(1; 0)$",
+        "$(0; 1)$",
+        "$(4; -9)$",
+        "$(3; -6)$"
+      ],
+      "a": [
+        0,
+        2,
+        4
+      ],
+      "sol": [
+        "Ô [[0]]: Đường phân giác $AD: y = 0$ chính là trục hoành $Ox$. Điểm $B'$ đối xứng với $B(2; 3)$ qua $Ox$ có tọa độ $(2; -3)$.",
+        "Ô [[1]]: Đỉnh $A$ là giao điểm của $AD: y = 0$ và $AM: 3x + 2y - 3 = 0$. Thay $y = 0$ vào phương trình $AM$ được $3x - 3 = 0 \\Rightarrow x = 1$. Vậy $A(1; 0)$.",
+        "Ô [[2]]: Vì $AD$ là phân giác góc $A$ nên điểm đối xứng $B'(2; -3)$ nằm trên đường thẳng $AC$. Đường thẳng $AC$ đi qua $A(1; 0)$ và $B'(2; -3)$ có VTCP $\\overrightarrow{AB'} = (1; -3)$, nên $C$ có dạng $(1 + t; -3t)$.",
+        "Trung điểm $M$ của $BC$ có tọa độ $M\\left(\\frac{3 + t}{2}; \\frac{3 - 3t}{2}\\right)$. Vì $M \\in AM: 3x + 2y - 3 = 0$ nên $3\\cdot\\frac{3+t}{2} + 2\\cdot\\frac{3-3t}{2} - 3 = 0 \\Leftrightarrow 9 + 3t + 6 - 6t - 6 = 0 \\Leftrightarrow 3t = 9 \\Leftrightarrow t = 3$.",
+        "Thay $t = 3$ suy ra đỉnh $C(4; -9)$."
       ],
       "solved": true
     },
     {
       "t": "tf",
-      "q": "Trong mặt phẳng $Oxy$, cho các điểm $A(6;0)$, $B(5;0)$, $C(3;0)$. Xét tính đúng/sai của các mệnh đề về ba đường conic chính tắc sau:",
+      "q": "Trong mặt phẳng $Oxy$, cho hai điểm $A(1;3)$, $B(5;1)$ và đường thẳng $d: x + y - 2 = 0$. Điểm $M$ di động trên đường thẳng $d$. Xét tính đúng/sai của các mệnh đề sau:",
       "s": [
-        "Parabol $(P)$ có tiêu điểm là $A(6;0)$ có phương trình chính tắc là $y^2 = 24x$.",
-        "Hypebol $(H)$ có một tiêu điểm là $B(5;0)$ và đi qua điểm $C(3;0)$ có độ dài trục ảo bằng $8$.",
-        "Elip $(E)$ có một tiêu điểm là $C(3;0)$ và đi qua điểm $B(5;0)$ có phương trình chính tắc là $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$.",
-        "Tiêu cự của elip $(E)$ ở mệnh đề thứ ba bằng $3$."
+        "Hai điểm $A$ và $B$ nằm cùng phía đối với đường thẳng $d$.",
+        "Điểm đối xứng với $A$ qua đường thẳng $d$ là $A'(-1; 1)$.",
+        "Giá trị nhỏ nhất của tổng $MA + MB$ bằng $6$.",
+        "Tổng $MA + MB$ đạt giá trị nhỏ nhất khi $M$ có tọa độ là $(2; 0)$."
       ],
       "a": [
         1,
@@ -121,59 +183,10 @@
         0
       ],
       "sol": [
-        "Ý 1 (Đúng): Parabol chính tắc $y^2 = 2px$ có tiêu điểm $F\\left(\\frac{p}{2}; 0\\right) = (6;0) \\Rightarrow \\frac{p}{2} = 6 \\Rightarrow p = 12$. Phương trình là $y^2 = 24x$.",
-        "Ý 2 (Đúng): Hypebol $(H)$ đi qua $C(3;0)$ nên $a = 3$, tiêu điểm $B(5;0)$ nên $c = 5$. Khi đó $b = \\sqrt{c^2 - a^2} = \\sqrt{25 - 9} = 4$, nên độ dài trục ảo bằng $2b = 8$.",
-        "Ý 3 (Đúng): Elip $(E)$ đi qua $B(5;0)$ nên $a = 5$, tiêu điểm $C(3;0)$ nên $c = 3$. Khi đó $b^2 = a^2 - c^2 = 25 - 9 = 16$, phương trình là $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$.",
-        "Ý 4 (Sai): Tiêu cự của elip $(E)$ bằng $2c = 2 \\cdot 3 = 6 \\neq 3$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "mc",
-      "q": "Cho parabol $(P): y^2 = 12x$ có tiêu điểm $F$. Một đường thẳng $\\Delta$ bất kì đi qua $F$ (không trùng với trục hoành) cắt $(P)$ tại hai điểm phân biệt $A$ và $B$. Tích các khoảng cách từ $A$ và $B$ đến trục hoành bằng",
-      "o": [
-        "$6$",
-        "$12$",
-        "$36$",
-        "$144$"
-      ],
-      "a": 2,
-      "sol": [
-        "Parabol $(P): y^2 = 12x$ có $2p = 12 \\Rightarrow p = 6$, tiêu điểm $F(3; 0)$.",
-        "Đường thẳng $\\Delta$ đi qua $F(3; 0)$ và không trùng trục $Ox$ có phương trình dạng $x = my + 3$ ($m \\in \\mathbb{R}$).",
-        "Thay vào phương trình parabol $(P)$: $y^2 = 12(my + 3) \\Leftrightarrow y^2 - 12my - 36 = 0$.",
-        "Theo định lí Vi-ét, hai tung độ $y_A, y_B$ của giao điểm thỏa mãn $y_A \\cdot y_B = -36$.",
-        "Khoảng cách từ $A, B$ đến trục hoành lần lượt là $|y_A|$ và $|y_B|$, nên tích của chúng là $|y_A| \\cdot |y_B| = |y_A y_B| = 36$. Chọn đáp án $36$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "fill",
-      "q": "Trong mặt phẳng $Oxy$, cho hai đường tròn $(C_1): (x - 1)^2 + (y - 2)^2 = 4$ và $(C_2): (x - 7)^2 + (y - 10)^2 = 16$. Số tiếp tuyến chung của hai đường tròn $(C_1)$ và $(C_2)$ là [[0]].",
-      "a": [
-        4
-      ],
-      "sol": [
-        "Đường tròn $(C_1)$ có tâm $I_1(1; 2)$ và bán kính $R_1 = 2$; đường tròn $(C_2)$ có tâm $I_2(7; 10)$ và bán kính $R_2 = 4$.",
-        "Khoảng cách giữa hai tâm là $I_1I_2 = \\sqrt{(7 - 1)^2 + (10 - 2)^2} = \\sqrt{6^2 + 8^2} = 10$.",
-        "Vì $I_1I_2 = 10 > R_1 + R_2 = 2 + 4 = 6$ nên hai đường tròn nằm ngoài nhau.",
-        "Do đó hai đường tròn có đúng $4$ tiếp tuyến chung ($2$ tiếp tuyến chung ngoài và $2$ tiếp tuyến chung trong)."
-      ],
-      "solved": true
-    },
-    {
-      "t": "fill",
-      "q": "Một nhà vòm chứa máy bay có mặt cắt đứng là hình nửa elip rộng $24\\text{ m}$ và cao $9\\text{ m}$ (phía trên mặt nền nằm ngang). Chọn hệ trục tọa độ $Oxy$ sao cho gốc $O$ là trung điểm nền nhà vòm, trục $Ox$ nằm trên nền nhà và trục $Oy$ hướng thẳng đứng lên trên. Khoảng cách theo phương thẳng đứng từ một điểm trên nền cách tâm $O$ một đoạn $6\\text{ m}$ lên đến nóc nhà vòm (làm tròn đến hàng phần trăm theo đơn vị mét) bằng [[0]].",
-      "a": [
-        7.79
-      ],
-      "e": 0.006,
-      "sol": [
-        "Nửa elip mặt cắt có độ dài trục lớn $2a = 24 \\Rightarrow a = 12$ và nửa trục bé $b = 9$.",
-        "Phương trình chính tắc của elip là $\\frac{x^2}{144} + \\frac{y^2}{81} = 1$ (với $y \\ge 0$).",
-        "Điểm trên nền cách tâm $O$ một đoạn $6\\text{ m}$ có hoành độ $|x| = 6$. Thay $x^2 = 36$ vào phương trình elip:",
-        "$\\frac{36}{144} + \\frac{y^2}{81} = 1 \\Leftrightarrow \\frac{1}{4} + \\frac{y^2}{81} = 1 \\Leftrightarrow \\frac{y^2}{81} = \\frac{3}{4} \\Rightarrow y = \\frac{9\\sqrt{3}}{2} \\approx 7{,}794\\text{ m}$.",
-        "Làm tròn đến hàng phần trăm ta được chiều cao là $7{,}79\\text{ m}$."
+        "Ý 1 (Đúng): Đặt $f(x;y) = x + y - 2$. Ta có $f(A) = 1 + 3 - 2 = 2 > 0$ và $f(B) = 5 + 1 - 2 = 4 > 0$. Vì $f(A)\\cdot f(B) > 0$ nên $A, B$ nằm cùng phía đối với $d$.",
+        "Ý 2 (Đúng): Đường thẳng qua $A(1;3)$ vuông góc với $d$ là $x - y + 2 = 0$, giao điểm với $d$ là $H(0; 2)$. Vì $H$ là trung điểm $AA'$ nên $A' = 2H - A = (-1; 1)$.",
+        "Ý 3 (Đúng): Do $A, B$ cùng phía với $d$ nên $MA + MB = MA' + MB \\ge A'B = \\sqrt{(5 - (-1))^2 + (1 - 1)^2} = 6$.",
+        "Ý 4 (Sai): Dấu bằng xảy ra khi $M = A'B \\cap d$. Đường thẳng $A'B$ đi qua $A'(-1;1)$ và $B(5;1)$ có phương trình $y = 1$. Giao với $d: x + y - 2 = 0$ tại $M(1; 1) \\neq (2; 0)$."
       ],
       "solved": true
     }

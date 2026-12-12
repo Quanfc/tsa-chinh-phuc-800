@@ -1,24 +1,7 @@
 {
-  "title": "Đề Kiểm Tra 15 Phút - Buổi 25: Hình học Oxyz 2 (Bài toán Min-Max, tiếp xúc, vị trí tương đối)",
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 25: Hình học Oxyz 2 - Min-Max, Quỹ tích, HHKG kết hợp & Thực tế (Thư mục 9, 11, 13, 19, 20)",
   "minutes": 15,
   "questions": [
-    {
-      "t": "mc",
-      "q": "Trong không gian $Oxyz$, giá trị của tham số $m$ để hai mặt phẳng $(P): 2x - (m - 1)y + (m + 1)z + 3 = 0$ và $(Q): x + 2y - z - 5 = 0$ vuông góc với nhau là",
-      "o": [
-        "$m = -1$",
-        "$m = 1$",
-        "$m = 2$",
-        "$m = 3$"
-      ],
-      "a": 1,
-      "sol": [
-        "Vectơ pháp tuyến của $(P)$ và $(Q)$ lần lượt là $\\vec{n}_P = (2; 1 - m; m + 1)$ và $\\vec{n}_Q = (1; 2; -1)$.",
-        "Hai mặt phẳng vuông góc khi $\\vec{n}_P \\cdot \\vec{n}_Q = 0 \\Leftrightarrow 2\\cdot 1 + (1 - m)\\cdot 2 + (m + 1)\\cdot(-1) = 0$.",
-        "Giải phương trình: $2 + 2 - 2m - m - 1 = 0 \\Leftrightarrow 3 - 3m = 0 \\Leftrightarrow m = 1$. Chọn đáp án $m = 1$."
-      ],
-      "solved": true
-    },
     {
       "t": "mc",
       "q": "Cho các số thực $x, y, z$ thỏa mãn $(x - 2)^2 + (y + 1)^2 + (z - 1)^2 = 16$. Giá trị lớn nhất của biểu thức $T = 2x - y + 2z$ bằng",
@@ -65,29 +48,6 @@
         "Do $(P)$ luôn chứa đường thẳng $AB$ nên gọi $H$ là hình chiếu của $O$ lên $AB$, ta luôn có $d(O, (P)) \\le OH = d(O, AB)$.",
         "Ta có $OA = OB = \\sqrt{3^2 + 1^2 + 1^2} = \\sqrt{11}$, nên tam giác $OAB$ cân tại $O$; suy ra $H$ là trung điểm $AB$, tức $H(2; 2; 1)$.",
         "Khi đó $d(O, (P))_{\\max} = OH = \\sqrt{2^2 + 2^2 + 1^2} = 3$. Vậy bán kính nhỏ nhất là $r_{\\min} = \\sqrt{5^2 - 3^2} = 4$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "tf",
-      "q": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z + 1)^2 = 25$ có tâm $I$ và mặt phẳng $(P): 2x - y + 2z + 11 = 0$. Xét tính đúng/sai của các mệnh đề sau:",
-      "s": [
-        "Khoảng cách từ tâm $I$ đến mặt phẳng $(P)$ bằng $3$.",
-        "Mặt phẳng $(P)$ cắt mặt cầu $(S)$ theo giao tuyến là một đường tròn có bán kính $r = 4$.",
-        "Đường thẳng đi qua điểm $A(1; 2; 4)$ và tâm $I$ cắt mặt cầu $(S)$ theo một dây cung có độ dài bằng $10$.",
-        "Mặt phẳng $(Q)$ song song với $(P)$ và tiếp xúc với mặt cầu $(S)$ có phương trình $2x - y + 2z + 15 = 0$ hoặc $2x - y + 2z - 15 = 0$."
-      ],
-      "a": [
-        1,
-        1,
-        1,
-        0
-      ],
-      "sol": [
-        "Ý 1 (Đúng): Tâm $I(1; 2; -1)$, bán kính $R = 5$. Khoảng cách $d(I,(P)) = \\frac{|2\\cdot 1 - 2 + 2(-1) + 11|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{9}{3} = 3$.",
-        "Ý 2 (Đúng): Vì $d(I,(P)) = 3 < R = 5$ nên $(P)$ cắt $(S)$ theo đường tròn bán kính $r = \\sqrt{5^2 - 3^2} = 4$.",
-        "Ý 3 (Đúng): Đường thẳng đi qua tâm $I$ cắt mặt cầu theo đường kính có độ dài $2R = 10$.",
-        "Ý 4 (Sai): Mặt phẳng $(Q) \\parallel (P)$ có dạng $2x - y + 2z + c = 0$ ($c \\neq 11$). Điều kiện tiếp xúc $d(I,(Q)) = 5 \\Leftrightarrow \\frac{|-2 + c|}{3} = 5 \\Leftrightarrow |-2 + c| = 15 \\Leftrightarrow c = 17$ hoặc $c = -13$ (không phải $15$ và $-15$)."
       ],
       "solved": true
     },
@@ -177,6 +137,43 @@
         "Do mặt cầu đi qua $A(1; -1; 0)$ nên $IA = R = 5$. Vậy tâm $I$ là giao của mặt cầu tâm $A$ bán kính $5$ với mặt phẳng $(R)$.",
         "Khoảng cách từ $A(1;-1;0)$ đến $(R)$ là $h = d(A,(R)) = \\frac{|2\\cdot 1 - (-1) + 2\\cdot 0 - 12|}{3} = \\frac{9}{3} = 3$.",
         "Suy ra bán kính đường tròn quỹ tích của tâm $I$ là $r = \\sqrt{5^2 - 3^2} = 4$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $2$, cạnh bên $SA = 4$ và $SA \\perp (ABCD)$. Gọi $M$ là trung điểm của cạnh $SD$. Gắn hệ trục tọa độ $Oxyz$ sao cho $A \\equiv O(0;0;0)$, $B(2;0;0)$, $D(0;2;0)$ và $S(0;0;4)$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Tọa độ của điểm $C$ là $(2; 2; 0)$ và tọa độ của điểm $M$ là $(0; 1; 2)$.",
+        "Phương trình mặt phẳng $(SBD)$ là $2x + 2y + z - 4 = 0$.",
+        "Khoảng cách từ điểm $A$ đến mặt phẳng $(SBD)$ bằng $\\frac{4}{3}$.",
+        "Khoảng cách giữa hai đường thẳng chéo nhau $SB$ và $CM$ bằng $2$."
+      ],
+      "a": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Vì $ABCD$ là hình vuông trong $(Oxy)$ nên $C(2; 2; 0)$; $M$ là trung điểm $SD$ nên $M\\left(0; \\frac{0+2}{2}; \\frac{4+0}{2}\\right) = (0; 1; 2)$.",
+        "Ý 2 (Đúng): Mặt phẳng $(SBD)$ qua $B(2;0;0)$, $D(0;2;0)$, $S(0;0;4)$ có phương trình đoạn chắn $\\frac{x}{2} + \\frac{y}{2} + \\frac{z}{4} = 1 \\Leftrightarrow 2x + 2y + z - 4 = 0$.",
+        "Ý 3 (Đúng): Khoảng cách từ $A(0;0;0)$ đến $(SBD)$ là $d(A, (SBD)) = \\frac{|-4|}{\\sqrt{2^2 + 2^2 + 1^2}} = \\frac{4}{3}$.",
+        "Ý 4 (Sai): Ta có $\\overrightarrow{SB} = (2; 0; -4)$, $\\overrightarrow{CM} = (-2; -1; 2)$ và $\\overrightarrow{BC} = (0; 2; 0)$. Tính $\\left[\\overrightarrow{SB}, \\overrightarrow{CM}\\right] = (-4; 4; -2)$ có độ dài $\\sqrt{16+16+4} = 6$, suy ra $d(SB, CM) = \\frac{|\\left[\\overrightarrow{SB}, \\overrightarrow{CM}\\right] \\cdot \\overrightarrow{BC}|}{6} = \\frac{8}{6} = \\frac{4}{3} \\neq 2$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong không gian tọa độ $Oxyz$ (đơn vị trên mỗi trục là mét), bốn máy bay không người lái giao hàng đang ở các vị trí $A(1; 2; 5)$, $B(2; 0; 1)$, $C(6; 8; 9)$ và vị trí $D$ nằm trên đoạn thẳng $BC$ sao cho $DB = 3DC$. Khoảng cách giữa hai máy bay $A$ và $D$ bằng [[0]] mét.",
+      "a": [
+        6
+      ],
+      "sol": [
+        "Vì $D$ nằm trên đoạn thẳng $BC$ và $DB = 3DC$ nên $\\overrightarrow{BD} = 3\\overrightarrow{DC}$, suy ra tọa độ điểm $D$ là $D = \\frac{B + 3C}{4}$.",
+        "Tính cụ thể: $x_D = \\frac{2 + 3\\cdot 6}{4} = 5$, $y_D = \\frac{0 + 3\\cdot 8}{4} = 6$, $z_D = \\frac{1 + 3\\cdot 9}{4} = 7$, tức $D(5; 6; 7)$.",
+        "Khi đó $\\overrightarrow{AD} = (5 - 1; 6 - 2; 7 - 5) = (4; 4; 2)$.",
+        "Vậy khoảng cách giữa $A$ và $D$ là $AD = \\sqrt{4^2 + 4^2 + 2^2} = \\sqrt{16 + 16 + 4} = \\sqrt{36} = 6\\text{ m}$."
       ],
       "solved": true
     }

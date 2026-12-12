@@ -1,51 +1,129 @@
 {
-  "title": "Đề Kiểm Tra 15 Phút - Buổi 23: Hình không gian 3 (Bài toán thực tế tối ưu hình học)",
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 23: Hình không gian 3 - Khối tròn xoay, Mặt cầu ngoại tiếp & Thực tế (Thư mục 16, 17, 18, 19)",
   "minutes": 15,
   "questions": [
     {
-      "t": "mc",
-      "q": "Một chiếc máy tính xách tay đang mở màn hình sao cho phần màn hình và phần bàn phím có cùng chiều dài $AB = AC = 25\\text{ cm}$, khoảng cách giữa hai mép ngoài cùng là $BC = 25\\sqrt{3}\\text{ cm}$. Độ mở của màn hình (số đo góc phẳng nhị diện tạo bởi màn hình và bàn phím) bằng",
-      "o": [
-        "$90^{\\circ}$",
-        "$120^{\\circ}$",
-        "$135^{\\circ}$",
-        "$150^{\\circ}$"
+      "t": "tf",
+      "q": "Cho một hình nón có thiết diện qua trục là một tam giác vuông cân có cạnh huyền bằng $4\\sqrt{2}$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Bán kính đáy của hình nón bằng $2\\sqrt{2}$.",
+        "Độ dài đường sinh của hình nón bằng $4$.",
+        "Diện tích xung quanh của hình nón bằng $16\\pi\\sqrt{2}$.",
+        "Thể tích của khối nón bằng $\\frac{16\\pi\\sqrt{2}}{3}$."
       ],
-      "a": 1,
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
       "sol": [
-        "Góc mở màn hình chính là góc $\\widehat{BAC}$ trong tam giác $ABC$.",
-        "Áp dụng Định lí Côsin trong tam giác $ABC$: $\\cos\\widehat{BAC} = \\frac{AB^2 + AC^2 - BC^2}{2AB \\cdot AC} = \\frac{25^2 + 25^2 - (25\\sqrt{3})^2}{2 \\cdot 25 \\cdot 25} = \\frac{1 + 1 - 3}{2} = -\\frac{1}{2}$.",
-        "Suy ra $\\widehat{BAC} = 120^{\\circ}$. Chọn đáp án $120^{\\circ}$."
+        "Ý 1 (Đúng): Thiết diện qua trục là tam giác cân $SAB$ vuông tại đỉnh $S$ có cạnh huyền $AB = 2R = 4\\sqrt{2} \\Rightarrow R = 2\\sqrt{2}$.",
+        "Ý 2 (Đúng): Vì $\\triangle SAB$ vuông cân tại $S$ nên đường sinh $l = SA = \\frac{AB}{\\sqrt{2}} = \\frac{4\\sqrt{2}}{\\sqrt{2}} = 4$.",
+        "Ý 3 (Sai): Diện tích xung quanh hình nón là $S_{xq} = \\pi R l = \\pi \\cdot 2\\sqrt{2} \\cdot 4 = 8\\pi\\sqrt{2} \\neq 16\\pi\\sqrt{2}$.",
+        "Ý 4 (Đúng): Chiều cao của hình nón là $h = SO = \\frac{AB}{2} = 2\\sqrt{2}$. Thể tích khối nón là $V = \\frac{1}{3}\\pi R^2 h = \\frac{1}{3}\\pi (2\\sqrt{2})^2 \\cdot 2\\sqrt{2} = \\frac{16\\pi\\sqrt{2}}{3}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 3$, $AC = 4$. Khi quay tam giác $ABC$ một vòng quanh cạnh huyền $BC$, ta thu được một khối tròn xoay gồm hai hình nón có chung đáy. Khi đó bán kính đáy chung của hai hình nón bằng [[0]] và thể tích của khối tròn xoay thu được bằng [[1]].",
+      "c": [
+        "$\\frac{12}{5}$",
+        "$\\frac{5}{12}$",
+        "$\\frac{24\\pi}{5}$",
+        "$\\frac{48\\pi}{5}$",
+        "$\\frac{144\\pi}{5}$"
+      ],
+      "a": [
+        0,
+        3
+      ],
+      "sol": [
+        "Ô [[0]]: Cạnh huyền $BC = \\sqrt{AB^2 + AC^2} = \\sqrt{3^2 + 4^2} = 5$. Đường cao $AH$ ứng với cạnh huyền chính là bán kính đáy chung của hai hình nón: $r = AH = \\frac{AB \\cdot AC}{BC} = \\frac{3 \\cdot 4}{5} = \\frac{12}{5}$.",
+        "Ô [[1]]: Tổng chiều cao của hai hình nón là $BH + CH = BC = 5$. Do đó thể tích khối tròn xoay là $V = \\frac{1}{3}\\pi r^2 \\cdot BH + \\frac{1}{3}\\pi r^2 \\cdot CH = \\frac{1}{3}\\pi r^2 \\cdot BC = \\frac{1}{3}\\pi \\left(\\frac{12}{5}\\right)^2 \\cdot 5 = \\frac{48\\pi}{5}$."
       ],
       "solved": true
     },
     {
       "t": "fill",
-      "q": "Một bể bơi có mặt nước dạng hình chữ nhật rộng $12\\text{ m}$ và dài $25\\text{ m}$, đáy bể được thiết kế dốc đều từ độ sâu $1{,}0\\text{ m}$ ở đầu nông đến độ sâu $2{,}2\\text{ m}$ ở đầu sâu (hai thành bên bể thẳng đứng, mặt cắt dọc theo chiều dài là hình thang vuông). Người ta dùng máy bơm công suất $40\\text{ m}^3/\\text{giờ}$ để bơm nước vào bể cạn. Thời gian để bơm đầy bể là [[0]] giờ.",
+      "q": "Cho một khối nón đỉnh $S$, tâm đáy $O$, bán kính đáy $R = 5$ và chiều cao $h = 3$. Một mặt phẳng đi qua đỉnh $S$ cắt đường tròn đáy theo một dây cung $AB$ có độ dài $AB = 6$. Khi đó diện tích tam giác $SAB$ bằng [[0]] và khoảng cách từ tâm $O$ đến mặt phẳng $(SAB)$ bằng [[1]].",
       "a": [
-        12
+        15,
+        2.4
       ],
       "sol": [
-        "Bể bơi có dạng khối lăng trụ đứng có đáy là hình thang vuông (đáy nhỏ $1{,}0\\text{ m}$, đáy lớn $2{,}2\\text{ m}$, chiều cao hình thang $25\\text{ m}$) và chiều cao lăng trụ là bề rộng $12\\text{ m}$.",
-        "Diện tích mặt cắt dọc (hình thang vuông) là $S = \\frac{(1{,}0 + 2{,}2) \\cdot 25}{2} = 40\\text{ m}^2$.",
-        "Thể tích toàn bộ bể bơi là $V = S \\cdot 12 = 40 \\cdot 12 = 480\\text{ m}^3$.",
-        "Thời gian bơm đầy bể là $t = \\frac{480}{40} = 12$ giờ."
+        "Ô [[0]]: Gọi $I$ là trung điểm của dây cung $AB$. Ta có $OI \\perp AB$ và $IA = \\frac{AB}{2} = 3$. Trong tam giác vuông $OIA$: $OI = \\sqrt{R^2 - IA^2} = \\sqrt{5^2 - 3^2} = 4$.",
+        "Vì $SO \\perp (OAB)$ nên $SI \\perp AB$ và $SI = \\sqrt{SO^2 + OI^2} = \\sqrt{3^2 + 4^2} = 5$.",
+        "Diện tích tam giác $SAB$ là $S_{\\triangle SAB} = \\frac{1}{2} \\cdot AB \\cdot SI = \\frac{1}{2} \\cdot 6 \\cdot 5 = 15$.",
+        "Ô [[1]]: Do $AB \\perp (SOI)$, kẻ $OH \\perp SI$ ($H \\in SI$) thì $OH \\perp (SAB)$. Trong tam giác $SOI$ vuông tại $O$: $d(O,(SAB)) = OH = \\frac{SO \\cdot OI}{SI} = \\frac{3 \\cdot 4}{5} = 2{,}4$."
       ],
       "solved": true
     },
     {
       "t": "mc",
-      "q": "Một bồn chứa nước bằng inox có dạng khối chóp cụt tứ giác đều với cạnh đáy dưới bằng $3\\text{ m}$, cạnh đáy trên bằng $6\\text{ m}$ và chiều cao bằng $4\\text{ m}$. Dung tích của bồn chứa nước đó bằng",
+      "q": "Cho hình chóp $S.ABC$ có cạnh bên $SA$ vuông góc với đáy và $SA = 6$. Tam giác $ABC$ vuông tại $B$ có cạnh huyền $AC = 8$. Bán kính mặt cầu ngoại tiếp hình chóp $S.ABC$ bằng",
       "o": [
-        "$63\\text{ m}^3$",
-        "$72\\text{ m}^3$",
-        "$84\\text{ m}^3$",
-        "$108\\text{ m}^3$"
+        "$4$",
+        "$5$",
+        "$6$",
+        "$10$"
       ],
-      "a": 2,
+      "a": 1,
       "sol": [
-        "Diện tích đáy dưới là $B_1 = 3^2 = 9\\text{ m}^2$, diện tích đáy trên là $B_2 = 6^2 = 36\\text{ m}^2$, chiều cao $h = 4\\text{ m}$.",
-        "Dung tích bồn chứa là $V = \\frac{h}{3}(B_1 + B_2 + \\sqrt{B_1 B_2}) = \\frac{4}{3}(9 + 36 + \\sqrt{9 \\cdot 36}) = \\frac{4}{3}(45 + 18) = \\frac{4}{3} \\cdot 63 = 84\\text{ m}^3$. Chọn đáp án $84\\text{ m}^3$."
+        "Do $SA \\perp (ABC)$, bán kính mặt cầu ngoại tiếp hình chóp $S.ABC$ thỏa mãn công thức $R = \\sqrt{R_{\\text{đáy}}^2 + \\left(\\frac{SA}{2}\\right)^2}$.",
+        "Tam giác $ABC$ vuông tại $B$ nên bán kính đường tròn ngoại tiếp đáy là $R_{\\text{đáy}} = \\frac{AC}{2} = \\frac{8}{2} = 4$.",
+        "Thay $SA = 6$ vào công thức: $R = \\sqrt{4^2 + \\left(\\frac{6}{2}\\right)^2} = \\sqrt{16 + 9} = 5$. Chọn đáp án $5$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $4\\sqrt{2}$ và cạnh bên bằng $5$. Bán kính mặt cầu ngoại tiếp hình chóp $S.ABCD$ bằng",
+      "o": [
+        "$\\frac{25}{6}$",
+        "$\\frac{25}{3}$",
+        "$4$",
+        "$5$"
+      ],
+      "a": 0,
+      "sol": [
+        "Gọi $O$ là tâm hình vuông $ABCD$. Ta có $AC = 4\\sqrt{2}\\cdot\\sqrt{2} = 8 \\Rightarrow OA = \\frac{AC}{2} = 4$.",
+        "Chiều cao của hình chóp đều là $h = SO = \\sqrt{SA^2 - OA^2} = \\sqrt{5^2 - 4^2} = 3$.",
+        "Áp dụng công thức bán kính mặt cầu ngoại tiếp hình chóp có các cạnh bên bằng nhau: $R = \\frac{SA^2}{2SO} = \\frac{5^2}{2 \\cdot 3} = \\frac{25}{6}$. Chọn đáp án $\\frac{25}{6}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $2\\sqrt{3}$, mặt bên $(SAB)$ là tam giác đều và nằm trong mặt phẳng vuông góc với mặt phẳng đáy $(ABCD)$. Bán kính mặt cầu ngoại tiếp hình chóp $S.ABCD$ bằng",
+      "o": [
+        "$\\sqrt{7}$",
+        "$\\sqrt{10}$",
+        "$2\\sqrt{2}$",
+        "$\\sqrt{6}$"
+      ],
+      "a": 0,
+      "sol": [
+        "Áp dụng công thức bán kính mặt cầu ngoại tiếp hình chóp có mặt bên $(SAB) \\perp (ABCD)$ theo giao tuyến $AB$: $R = \\sqrt{R_{\\text{đáy}}^2 + R_{\\text{bên}}^2 - \\frac{AB^2}{4}}$.",
+        "Đáy $ABCD$ là hình vuông cạnh $2\\sqrt{3}$ nên bán kính đường tròn ngoại tiếp đáy là $R_{\\text{đáy}} = \\frac{2\\sqrt{3}\\cdot\\sqrt{2}}{2} = \\sqrt{6}$.",
+        "Mặt bên $(SAB)$ là tam giác đều cạnh $2\\sqrt{3}$ nên bán kính đường tròn ngoại tiếp mặt bên là $R_{\\text{bên}} = \\frac{2\\sqrt{3}}{\\sqrt{3}} = 2$.",
+        "Thay vào công thức: $R = \\sqrt{(\\sqrt{6})^2 + 2^2 - \\frac{(2\\sqrt{3})^2}{4}} = \\sqrt{6 + 4 - 3} = \\sqrt{7}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Cho hình chóp $S.ABC$ có cạnh bên $SA$ vuông góc với mặt phẳng đáy $(ABC)$, tam giác $ABC$ vuông tại $B$ với $AB = 6$ và $BC = 8$. Gọi $H$ và $K$ lần lượt là hình chiếu vuông góc của $A$ lên các cạnh $SB$ và $SC$. Bán kính của mặt cầu đi qua năm điểm $A, B, C, H, K$ bằng [[0]].",
+      "a": [
+        5
+      ],
+      "sol": [
+        "Ta có $BC \\perp AB$ và $BC \\perp SA$ (do $SA \\perp (ABC)$) $\\Rightarrow BC \\perp (SAB) \\Rightarrow BC \\perp AH$.",
+        "Kết hợp với $AH \\perp SB$ suy ra $AH \\perp (SBC) \\Rightarrow AH \\perp HC$, nên $\\widehat{AHC} = 90^{\\circ}$.",
+        "Theo giả thiết ta cũng có $\\widehat{ABC} = 90^{\\circ}$ và $\\widehat{AKC} = 90^{\\circ}$ (do $AK \\perp SC$).",
+        "Như vậy ba điểm $B, H, K$ cùng nhìn đoạn thẳng $AC$ dưới một góc vuông $90^{\\circ}$, nên mặt cầu đi qua năm điểm $A, B, C, H, K$ có đường kính là $AC$.",
+        "Ta tính $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{6^2 + 8^2} = 10$, suy ra bán kính mặt cầu là $R = \\frac{AC}{2} = 5$."
       ],
       "solved": true
     },
@@ -83,18 +161,6 @@
       "solved": true
     },
     {
-      "t": "fill",
-      "q": "Một thùng chứa nước dạng hình trụ đứng có bán kính đáy $6\\text{ dm}$ đang đựng nước đến độ cao $5\\text{ dm}$. Người ta thả chìm hoàn toàn một viên bi đá đặc hình cầu vào trong thùng thì thấy mực nước dâng lên đến độ cao $6\\text{ dm}$ (nước không bị tràn ra ngoài). Bán kính của viên bi đá hình cầu đó bằng [[0]] dm.",
-      "a": [
-        3
-      ],
-      "sol": [
-        "Thể tích phần nước dâng lên bằng chính thể tích khối cầu bị thả chìm: $\\Delta V = \\pi R_{\\text{trụ}}^2 \\cdot \\Delta h = \\pi \\cdot 6^2 \\cdot (6 - 5) = 36\\pi\\text{ dm}^3$.",
-        "Gọi $r$ là bán kính viên bi đá hình cầu, ta có $\\frac{4}{3}\\pi r^3 = 36\\pi \\Leftrightarrow r^3 = 27 \\Rightarrow r = 3\\text{ dm}$."
-      ],
-      "solved": true
-    },
-    {
       "t": "tf",
       "q": "Một khối thép đặc dạng hình lập phương cạnh $8\\text{ cm}$ được khoan xuyên tâm vuông góc qua hai mặt đối diện một lỗ tròn hình trụ có bán kính đáy $2\\text{ cm}$ (trục hình trụ trùng với đường nối tâm hai mặt đối diện). Xét tính đúng/sai của các mệnh đề sau:",
       "s": [
@@ -114,63 +180,6 @@
         "Ý 2 (Đúng): Lỗ khoan là hình trụ bán kính $r = 2\\text{ cm}$, chiều cao $h = 8\\text{ cm}$, nên thể tích phần bị khoan bỏ là $V_{\\text{trụ}} = \\pi r^2 h = \\pi \\cdot 2^2 \\cdot 8 = 32\\pi\\text{ cm}^3$.",
         "Ý 3 (Đúng): Diện tích xung quanh mặt trong lỗ khoan là $S_{xq} = 2\\pi r h = 2\\pi \\cdot 2 \\cdot 8 = 32\\pi\\text{ cm}^2$.",
         "Ý 4 (Sai): Khi khoan xuyên hai mặt, diện tích bề mặt mất đi $2$ hình tròn đáy trụ là $2\\pi r^2 = 8\\pi$ và tăng thêm $S_{xq} = 32\\pi$. Vậy tổng diện tích bề mặt mới là $6 \\cdot 8^2 - 8\\pi + 32\\pi = 384 + 24\\pi\\text{ cm}^2 \\neq 384 + 32\\pi\\text{ cm}^2$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "drag",
-      "q": "Cho khối chóp $S.ABC$ có đáy $ABC$ là tam giác vuông cân tại $A$, cạnh bên $SA$ vuông góc với mặt phẳng đáy và khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng $2$. Khi thể tích khối chóp $S.ABC$ đạt giá trị nhỏ nhất thì giá trị nhỏ nhất đó bằng [[0]] và giá trị $\\cos\\alpha$ (với $\\alpha$ là góc giữa $(SBC)$ và $(ABC)$) bằng [[1]].",
-      "c": [
-        "$4\\sqrt{3}$",
-        "$8\\sqrt{3}$",
-        "$\\frac{1}{2}$",
-        "$\\frac{\\sqrt{3}}{3}$",
-        "$\\frac{\\sqrt{6}}{3}$"
-      ],
-      "a": [
-        0,
-        3
-      ],
-      "sol": [
-        "Ô [[0]]: Đặt $AB = AC = x > 0$ và $SA = h > 0$. Gọi $M$ là trung điểm $BC$, ta có $AM \\perp BC$, $AM = \\frac{x}{\\sqrt{2}}$ và $d(A,(SBC)) = d$ thỏa mãn $\\frac{1}{d^2} = \\frac{1}{SA^2} + \\frac{1}{AM^2} = \\frac{1}{h^2} + \\frac{2}{x^2} = \\frac{1}{4}$.",
-        "Áp dụng bất đẳng thức Cô-si cho ba số dương: $\\frac{1}{4} = \\frac{1}{h^2} + \\frac{1}{x^2} + \\frac{1}{x^2} \\ge 3\\sqrt[3]{\\frac{1}{h^2 x^4}} \\Rightarrow \\frac{1}{h^2 x^4} \\le \\frac{1}{1728} \\Rightarrow h x^2 \\ge \\sqrt{1728} = 24\\sqrt{3}$.",
-        "Thể tích khối chóp là $V_{S.ABC} = \\frac{1}{3} h \\cdot \\frac{1}{2} x^2 = \\frac{1}{6} h x^2 \\ge \\frac{24\\sqrt{3}}{6} = 4\\sqrt{3}$.",
-        "Ô [[1]]: Dấu bằng xảy ra khi $\\frac{1}{h^2} = \\frac{1}{x^2} = \\frac{1}{12} \\Rightarrow h = x = 2\\sqrt{3}$, khi đó $AM = \\frac{2\\sqrt{3}}{\\sqrt{2}} = \\sqrt{6}$ và $SM = \\sqrt{h^2 + AM^2} = \\sqrt{12 + 6} = 3\\sqrt{2}$.",
-        "Góc $\\alpha = ((SBC), (ABC)) = \\widehat{SMA}$ có $\\cos\\alpha = \\frac{AM}{SM} = \\frac{\\sqrt{6}}{3\\sqrt{2}} = \\frac{\\sqrt{3}}{3}$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "mc",
-      "q": "Một chiếc đèn trang trí được thiết kế dạng hình chóp tứ giác đều $S.ABCD$ có các cạnh bên bằng $6\\text{ m}$ và góc ở đỉnh của mỗi mặt bên bằng $15^{\\circ}$ ($\\widehat{ASB} = 15^{\\circ}$). Người ta cần quấn một vòng dây đèn LED bắt đầu từ đỉnh $A$, đi qua các cạnh bên $SB, SC, SD$ rồi kết thúc tại trung điểm $Q$ của cạnh $SA$. Chiều dài ngắn nhất của dây đèn LED cần dùng bằng",
-      "o": [
-        "$3\\sqrt{2}\\text{ m}$",
-        "$3\\sqrt{3}\\text{ m}$",
-        "$6\\text{ m}$",
-        "$4\\sqrt{3}\\text{ m}$"
-      ],
-      "a": 1,
-      "sol": [
-        "Trải phẳng $4$ mặt bên liên tiếp của hình chóp $S.ABCD$ dọc theo cạnh $SA$ thành $4$ tam giác cân chung đỉnh $S$: $SAB, SBC, SCD, SDA_1$ với $SA = SA_1 = 6\\text{ m}$.",
-        "Góc hợp bởi hai tia $SA$ và $SA_1$ sau khi trải phẳng là $\\widehat{ASA_1} = 4 \\cdot 15^{\\circ} = 60^{\\circ}$. Điểm $Q$ thuộc cạnh $SA_1$ với $SQ = \\frac{SA_1}{2} = 3\\text{ m}$.",
-        "Chiều dài dây đèn LED ngắn nhất chính là độ dài đoạn thẳng $AQ$ trên hình trải phẳng.",
-        "Áp dụng Định lí Côsin trong tam giác $SAQ$: $AQ^2 = SA^2 + SQ^2 - 2SA \\cdot SQ \\cdot \\cos 60^{\\circ} = 6^2 + 3^2 - 2 \\cdot 6 \\cdot 3 \\cdot \\frac{1}{2} = 36 + 9 - 18 = 27 \\Rightarrow AQ = 3\\sqrt{3}\\text{ m}$. Chọn đáp án $3\\sqrt{3}\\text{ m}$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "fill",
-      "q": "Trong thiết kế sân khấu ngoài trời có dạng mô hình hình lập phương $ABCD.A'B'C'D'$ cạnh bằng $6\\text{ m}$, người ta căng một dàn đèn thẳng nối từ điểm $M$ thuộc đường chéo $AD'$ tới điểm $N$ thuộc đường chéo $BD$ sao cho $AM = DN$. Chiều dài ngắn nhất có thể của dàn đèn $MN$ (làm tròn kết quả đến hàng phần trăm theo đơn vị mét) là [[0]].",
-      "a": [
-        3.46
-      ],
-      "e": 0.006,
-      "sol": [
-        "Gắn hệ trục tọa độ $Oxyz$ với gốc $A(0;0;0)$, $B(6;0;0)$, $D(0;6;0)$, $A'(0;0;6)$, $D'(0;6;6)$ (đơn vị mét).",
-        "Đường chéo $AD'$ và $BD$ có độ dài $6\\sqrt{2}$. Đặt $AM = DN = s\\sqrt{2}$ với $s \\in [0; 6]$.",
-        "Khi đó tọa độ các điểm là $M(0; s; s)$ và $N(s; 6 - s; 0)$.",
-        "Độ dài $MN^2 = (s - 0)^2 + (6 - 2s)^2 + (0 - s)^2 = s^2 + 36 - 24s + 4s^2 + s^2 = 6s^2 - 24s + 36 = 6(s - 2)^2 + 12 \\ge 12$.",
-        "Dấu bằng xảy ra khi $s = 2 \\in [0;6]$, suy ra $MN_{\\min} = \\sqrt{12} = 2\\sqrt{3} \\approx 3{,}464\\text{ m} \\approx 3{,}46\\text{ m}$."
       ],
       "solved": true
     }

@@ -1,132 +1,50 @@
 {
-  "title": "Đề Kiểm Tra 15 Phút - Buổi 20: Hình học Oxy 2 (Bài toán tìm điểm, Khoảng cách, Góc, Cực trị hình học)",
+  "title": "Đề Kiểm Tra 15 Phút - Buổi 20: Hình học Oxy 2 - Ba đường Conic & Bài toán thực tế (Thư mục 8, 9)",
   "minutes": 15,
   "questions": [
     {
       "t": "mc",
-      "q": "Trong mặt phẳng $Oxy$, cho hai điểm $A(1;1)$, $B(5;3)$ và đường thẳng $\\Delta: x - y + 2 = 0$. Tọa độ điểm $M$ thuộc $\\Delta$ sao cho tam giác $MAB$ cân tại $M$ là",
+      "q": "Cho elip $(E): \\frac{x^2}{169} + \\frac{y^2}{144} = 1$ có hai tiêu điểm là $F_1$ và $F_2$. Hai điểm $A, B$ nằm trên $(E)$ thỏa mãn $AF_1 + BF_2 = 18$. Giá trị của biểu thức $AF_2 + BF_1$ bằng",
       "o": [
-        "$M(2; 4)$",
-        "$M(1; 3)$",
-        "$M(3; 5)$",
-        "$M(0; 2)$"
+        "$34$",
+        "$26$",
+        "$30$",
+        "$8$"
       ],
       "a": 0,
       "sol": [
-        "Vì $M \\in \\Delta: x - y + 2 = 0$ nên đặt $M(t; t + 2)$ ($t \\in \\mathbb{R}$).",
-        "Tam giác $MAB$ cân tại $M$ khi $MA = MB \\Leftrightarrow MA^2 = MB^2$ (và $M, A, B$ không thẳng hàng).",
-        "Ta có $(t - 1)^2 + (t + 2 - 1)^2 = (t - 5)^2 + (t + 2 - 3)^2 \\Leftrightarrow (t - 1)^2 + (t + 1)^2 = (t - 5)^2 + (t - 1)^2$.",
-        "Rút gọn: $(t + 1)^2 = (t - 5)^2 \\Leftrightarrow t^2 + 2t + 1 = t^2 - 10t + 25 \\Leftrightarrow 12t = 24 \\Leftrightarrow t = 2$.",
-        "Suy ra $M(2; 4)$. Thử lại $M(2;4)$ không thẳng hàng với $A(1;1), B(5;3)$ nên thỏa mãn. Chọn đáp án $M(2; 4)$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "mcm",
-      "q": "Trong mặt phẳng $Oxy$, cho hai đường thẳng $d: x + 2y - 3 = 0$ và $\\Delta: 3x + 4y - 4 = 0$. Những điểm $M$ nào sau đây thuộc đường thẳng $d$ và có khoảng cách đến $\\Delta$ bằng $1$?",
-      "o": [
-        "$M(3; 0)$",
-        "$M(1; 1)$",
-        "$M(-7; 5)$",
-        "$M(-3; 3)$"
-      ],
-      "a": [
-        0,
-        2
-      ],
-      "sol": [
-        "Vì $M \\in d: x = 3 - 2y$ nên đặt $M(3 - 2t; t)$ ($t \\in \\mathbb{R}$).",
-        "Khoảng cách từ $M$ đến $\\Delta$ là $d(M, \\Delta) = \\frac{|3(3 - 2t) + 4t - 4|}{\\sqrt{3^2 + 4^2}} = \\frac{|5 - 2t|}{5}$.",
-        "Theo giả thiết $\\frac{|5 - 2t|}{5} = 1 \\Leftrightarrow |5 - 2t| = 5 \\Leftrightarrow 5 - 2t = 5$ hoặc $5 - 2t = -5$.",
-        "Giải ra được $t = 0 \\Rightarrow M(3; 0)$ hoặc $t = 5 \\Rightarrow M(-7; 5)$. Chọn hai đáp án $M(3; 0)$ và $M(-7; 5)$."
+        "Từ phương trình chính tắc của elip $(E)$: $a^2 = 169 \\Rightarrow a = 13$.",
+        "Theo định nghĩa elip, với mọi điểm $M \\in (E)$ ta luôn có $MF_1 + MF_2 = 2a = 26$.",
+        "Suy ra $(AF_1 + AF_2) + (BF_1 + BF_2) = 26 + 26 = 52$.",
+        "Do đó $AF_2 + BF_1 = 52 - (AF_1 + BF_2) = 52 - 18 = 34$. Chọn đáp án $34$."
       ],
       "solved": true
     },
     {
       "t": "mc",
-      "q": "Trong mặt phẳng $Oxy$, góc giữa hai đường thẳng $d_1: x - 2y + 3 = 0$ và $d_2: 3x - y - 1 = 0$ bằng",
+      "q": "Trong mặt phẳng $Oxy$, cho hypebol $(H): \\frac{x^2}{9} - \\frac{y^2}{16} = 1$. Độ dài trục thực, độ dài trục ảo và tiêu cự của hypebol $(H)$ lần lượt là",
       "o": [
-        "$30^{\\circ}$",
-        "$45^{\\circ}$",
-        "$60^{\\circ}$",
-        "$90^{\\circ}$"
-      ],
-      "a": 1,
-      "sol": [
-        "Vectơ pháp tuyến của $d_1, d_2$ lần lượt là $\\vec{n}_1 = (1; -2)$ và $\\vec{n}_2 = (3; -1)$.",
-        "Gọi $\\varphi$ là góc giữa $d_1$ và $d_2$: $\\cos\\varphi = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1| \\cdot |\\vec{n}_2|} = \\frac{|1 \\cdot 3 + (-2) \\cdot (-1)|}{\\sqrt{1^2 + (-2)^2}\\cdot\\sqrt{3^2 + (-1)^2}} = \\frac{5}{\\sqrt{5}\\cdot\\sqrt{10}} = \\frac{5}{5\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$.",
-        "Suy ra $\\varphi = 45^{\\circ}$. Chọn đáp án $45^{\\circ}$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "mc",
-      "q": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ có ba đỉnh $A(2;5)$, $B(-2;1)$ và $C(4;-1)$. Tọa độ trực tâm $H$ của tam giác $ABC$ là",
-      "o": [
-        "$H(1; 2)$",
-        "$H(2; 1)$",
-        "$H(1; 3)$",
-        "$H(0; 2)$"
+        "$6$, $8$, $10$",
+        "$3$, $4$, $5$",
+        "$6$, $8$, $2\\sqrt{7}$",
+        "$9$, $16$, $25$"
       ],
       "a": 0,
       "sol": [
-        "Gọi $H(x; y)$ là trực tâm tam giác $ABC$. Ta có $\\overrightarrow{BC} = (6; -2)$, $\\overrightarrow{AC} = (2; -6)$, $\\overrightarrow{AH} = (x - 2; y - 5)$, $\\overrightarrow{BH} = (x + 2; y - 1)$.",
-        "Vì $AH \\perp BC$ và $BH \\perp AC$ nên ta có hệ phương trình:",
-        "$6(x - 2) - 2(y - 5) = 0 \\Leftrightarrow 3x - y = 1$;",
-        "$2(x + 2) - 6(y - 1) = 0 \\Leftrightarrow x - 3y = -5$.",
-        "Giải hệ: từ $y = 3x - 1$ thay vào phương trình dưới được $x - 3(3x - 1) = -5 \\Leftrightarrow -8x = -8 \\Leftrightarrow x = 1 \\Rightarrow y = 2$.",
-        "Vậy $H(1; 2)$. Chọn đáp án $H(1; 2)$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "fill",
-      "q": "Trong mặt phẳng $Oxy$, cho đường thẳng $\\Delta: x + y - 4 = 0$ và đường tròn $(C): (x - 1)^2 + (y + 1)^2 = 1$ có tâm $I$. Từ một điểm $M$ thuộc $\\Delta$ (với $x_M > 2$) kẻ hai tiếp tuyến $MA, MB$ đến đường tròn $(C)$ ($A, B$ là các tiếp điểm) sao cho diện tích tứ giác $MAIB$ bằng $5$. Giá trị của $x_M^2 + y_M^2$ bằng [[0]].",
-      "a": [
-        40
-      ],
-      "sol": [
-        "Đường tròn $(C)$ có tâm $I(1; -1)$ và bán kính $R = IA = IB = 1$.",
-        "Diện tích tứ giác $MAIB$ bằng $2S_{\\triangle MAI} = IA \\cdot MA = 1 \\cdot MA = 5 \\Rightarrow MA = 5$.",
-        "Áp dụng định lí Pi-ta-go trong tam giác vuông $MAI$: $MI^2 = MA^2 + IA^2 = 5^2 + 1^2 = 26$.",
-        "Vì $M \\in \\Delta: x + y - 4 = 0$ nên $M(t; 4 - t)$. Ta có $(t - 1)^2 + (5 - t)^2 = 26 \\Leftrightarrow 2t^2 - 12t = 0 \\Leftrightarrow t = 0$ hoặc $t = 6$.",
-        "Do giả thiết $x_M > 2$ nên $t = 6$, suy ra $M(6; -2)$. Khi đó $x_M^2 + y_M^2 = 6^2 + (-2)^2 = 40$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "drag",
-      "q": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ có đỉnh $B(2;3)$, đường phân giác trong của góc $A$ có phương trình $AD: y = 0$ và đường trung tuyến kẻ từ $A$ có phương trình $AM: 3x + 2y - 3 = 0$. Khi đó tọa độ điểm $B'$ đối xứng với $B$ qua $AD$ là [[0]], tọa độ đỉnh $A$ là [[1]] và tọa độ đỉnh $C$ là [[2]].",
-      "c": [
-        "$(2; -3)$",
-        "$(-2; 3)$",
-        "$(1; 0)$",
-        "$(0; 1)$",
-        "$(4; -9)$",
-        "$(3; -6)$"
-      ],
-      "a": [
-        0,
-        2,
-        4
-      ],
-      "sol": [
-        "Ô [[0]]: Đường phân giác $AD: y = 0$ chính là trục hoành $Ox$. Điểm $B'$ đối xứng với $B(2; 3)$ qua $Ox$ có tọa độ $(2; -3)$.",
-        "Ô [[1]]: Đỉnh $A$ là giao điểm của $AD: y = 0$ và $AM: 3x + 2y - 3 = 0$. Thay $y = 0$ vào phương trình $AM$ được $3x - 3 = 0 \\Rightarrow x = 1$. Vậy $A(1; 0)$.",
-        "Ô [[2]]: Vì $AD$ là phân giác góc $A$ nên điểm đối xứng $B'(2; -3)$ nằm trên đường thẳng $AC$. Đường thẳng $AC$ đi qua $A(1; 0)$ và $B'(2; -3)$ có VTCP $\\overrightarrow{AB'} = (1; -3)$, nên $C$ có dạng $(1 + t; -3t)$.",
-        "Trung điểm $M$ của $BC$ có tọa độ $M\\left(\\frac{3 + t}{2}; \\frac{3 - 3t}{2}\\right)$. Vì $M \\in AM: 3x + 2y - 3 = 0$ nên $3\\cdot\\frac{3+t}{2} + 2\\cdot\\frac{3-3t}{2} - 3 = 0 \\Leftrightarrow 9 + 3t + 6 - 6t - 6 = 0 \\Leftrightarrow 3t = 9 \\Leftrightarrow t = 3$.",
-        "Thay $t = 3$ suy ra đỉnh $C(4; -9)$."
+        "Từ phương trình chính tắc $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, ta có $a^2 = 9 \\Rightarrow a = 3$ và $b^2 = 16 \\Rightarrow b = 4$.",
+        "Tiêu cự được xác định từ $c = \\sqrt{a^2 + b^2} = \\sqrt{9 + 16} = 5$.",
+        "Độ dài trục thực bằng $2a = 6$, độ dài trục ảo bằng $2b = 8$ và tiêu cự bằng $2c = 10$."
       ],
       "solved": true
     },
     {
       "t": "tf",
-      "q": "Trong mặt phẳng $Oxy$, cho hai điểm $A(1;3)$, $B(5;1)$ và đường thẳng $d: x + y - 2 = 0$. Điểm $M$ di động trên đường thẳng $d$. Xét tính đúng/sai của các mệnh đề sau:",
+      "q": "Trong mặt phẳng $Oxy$, cho các điểm $A(6;0)$, $B(5;0)$, $C(3;0)$. Xét tính đúng/sai của các mệnh đề về ba đường conic chính tắc sau:",
       "s": [
-        "Hai điểm $A$ và $B$ nằm cùng phía đối với đường thẳng $d$.",
-        "Điểm đối xứng với $A$ qua đường thẳng $d$ là $A'(-1; 1)$.",
-        "Giá trị nhỏ nhất của tổng $MA + MB$ bằng $6$.",
-        "Tổng $MA + MB$ đạt giá trị nhỏ nhất khi $M$ có tọa độ là $(2; 0)$."
+        "Parabol $(P)$ có tiêu điểm là $A(6;0)$ có phương trình chính tắc là $y^2 = 24x$.",
+        "Hypebol $(H)$ có một tiêu điểm là $B(5;0)$ và đi qua điểm $C(3;0)$ có độ dài trục ảo bằng $8$.",
+        "Elip $(E)$ có một tiêu điểm là $C(3;0)$ và đi qua điểm $B(5;0)$ có phương trình chính tắc là $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$.",
+        "Tiêu cự của elip $(E)$ ở mệnh đề thứ ba bằng $3$."
       ],
       "a": [
         1,
@@ -135,44 +53,123 @@
         0
       ],
       "sol": [
-        "Ý 1 (Đúng): Đặt $f(x;y) = x + y - 2$. Ta có $f(A) = 1 + 3 - 2 = 2 > 0$ và $f(B) = 5 + 1 - 2 = 4 > 0$. Vì $f(A)\\cdot f(B) > 0$ nên $A, B$ nằm cùng phía đối với $d$.",
-        "Ý 2 (Đúng): Đường thẳng qua $A(1;3)$ vuông góc với $d$ là $x - y + 2 = 0$, giao điểm với $d$ là $H(0; 2)$. Vì $H$ là trung điểm $AA'$ nên $A' = 2H - A = (-1; 1)$.",
-        "Ý 3 (Đúng): Do $A, B$ cùng phía với $d$ nên $MA + MB = MA' + MB \\ge A'B = \\sqrt{(5 - (-1))^2 + (1 - 1)^2} = 6$.",
-        "Ý 4 (Sai): Dấu bằng xảy ra khi $M = A'B \\cap d$. Đường thẳng $A'B$ đi qua $A'(-1;1)$ và $B(5;1)$ có phương trình $y = 1$. Giao với $d: x + y - 2 = 0$ tại $M(1; 1) \\neq (2; 0)$."
-      ],
-      "solved": true
-    },
-    {
-      "t": "fill",
-      "q": "Trong mặt phẳng $Oxy$, đường thẳng $d$ đi qua điểm $M(2;3)$ và cắt hai tia $Ox, Oy$ lần lượt tại hai điểm $A, B$ khác gốc tọa độ $O$ sao cho diện tích tam giác $OAB$ đạt giá trị nhỏ nhất. Diện tích nhỏ nhất của tam giác $OAB$ bằng [[0]].",
-      "a": [
-        12
-      ],
-      "sol": [
-        "Gọi $A(a; 0)$ và $B(0; b)$ với $a > 0, b > 0$. Phương trình đoạn chắn của $d$ là $\\frac{x}{a} + \\frac{y}{b} = 1$.",
-        "Vì $M(2; 3) \\in d$ nên $\\frac{2}{a} + \\frac{3}{b} = 1$.",
-        "Áp dụng bất đẳng thức Cô-si cho hai số dương: $1 = \\frac{2}{a} + \\frac{3}{b} \\ge 2\\sqrt{\\frac{6}{ab}} \\Leftrightarrow \\sqrt{\\frac{6}{ab}} \\le \\frac{1}{2} \\Leftrightarrow \\frac{6}{ab} \\le \\frac{1}{4} \\Leftrightarrow ab \\ge 24$.",
-        "Diện tích tam giác $OAB$ là $S_{\\triangle OAB} = \\frac{1}{2} ab \\ge \\frac{1}{2} \\cdot 24 = 12$.",
-        "Dấu bằng xảy ra khi $\\frac{2}{a} = \\frac{3}{b} = \\frac{1}{2} \\Leftrightarrow a = 4, b = 6$. Vậy diện tích nhỏ nhất bằng $12$."
+        "Ý 1 (Đúng): Parabol chính tắc $y^2 = 2px$ có tiêu điểm $F\\left(\\frac{p}{2}; 0\\right) = (6;0) \\Rightarrow \\frac{p}{2} = 6 \\Rightarrow p = 12$. Phương trình là $y^2 = 24x$.",
+        "Ý 2 (Đúng): Hypebol $(H)$ đi qua $C(3;0)$ nên $a = 3$, tiêu điểm $B(5;0)$ nên $c = 5$. Khi đó $b = \\sqrt{c^2 - a^2} = \\sqrt{25 - 9} = 4$, nên độ dài trục ảo bằng $2b = 8$.",
+        "Ý 3 (Đúng): Elip $(E)$ đi qua $B(5;0)$ nên $a = 5$, tiêu điểm $C(3;0)$ nên $c = 3$. Khi đó $b^2 = a^2 - c^2 = 25 - 9 = 16$, phương trình là $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$.",
+        "Ý 4 (Sai): Tiêu cự của elip $(E)$ bằng $2c = 2 \\cdot 3 = 6 \\neq 3$."
       ],
       "solved": true
     },
     {
       "t": "mc",
-      "q": "Trong mặt phẳng $Oxy$, đường thẳng $\\Delta$ đi qua điểm $E(1;4)$ và cắt hai tia $Ox, Oy$ lần lượt tại $M, N$ khác $O$ sao cho tổng độ dài $OM + ON$ đạt giá trị nhỏ nhất. Giá trị nhỏ nhất của $OM + ON$ bằng",
+      "q": "Cho parabol $(P): y^2 = 12x$ có tiêu điểm $F$. Một đường thẳng $\\Delta$ bất kì đi qua $F$ (không trùng với trục hoành) cắt $(P)$ tại hai điểm phân biệt $A$ và $B$. Tích các khoảng cách từ $A$ và $B$ đến trục hoành bằng",
       "o": [
-        "$8$",
-        "$9$",
-        "$10$",
-        "$12$"
+        "$6$",
+        "$12$",
+        "$36$",
+        "$144$"
+      ],
+      "a": 2,
+      "sol": [
+        "Parabol $(P): y^2 = 12x$ có $2p = 12 \\Rightarrow p = 6$, tiêu điểm $F(3; 0)$.",
+        "Đường thẳng $\\Delta$ đi qua $F(3; 0)$ và không trùng trục $Ox$ có phương trình dạng $x = my + 3$ ($m \\in \\mathbb{R}$).",
+        "Thay vào phương trình parabol $(P)$: $y^2 = 12(my + 3) \\Leftrightarrow y^2 - 12my - 36 = 0$.",
+        "Theo định lí Vi-ét, hai tung độ $y_A, y_B$ của giao điểm thỏa mãn $y_A \\cdot y_B = -36$.",
+        "Khoảng cách từ $A, B$ đến trục hoành lần lượt là $|y_A|$ và $|y_B|$, nên tích của chúng là $|y_A| \\cdot |y_B| = |y_A y_B| = 36$. Chọn đáp án $36$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Trong mặt phẳng $Oxy$, cho hai đường tròn $(C_1): (x - 1)^2 + (y - 2)^2 = 4$ và $(C_2): (x - 7)^2 + (y - 10)^2 = 16$. Số tiếp tuyến chung của hai đường tròn $(C_1)$ và $(C_2)$ là [[0]].",
+      "a": [
+        4
+      ],
+      "sol": [
+        "Đường tròn $(C_1)$ có tâm $I_1(1; 2)$ và bán kính $R_1 = 2$; đường tròn $(C_2)$ có tâm $I_2(7; 10)$ và bán kính $R_2 = 4$.",
+        "Khoảng cách giữa hai tâm là $I_1I_2 = \\sqrt{(7 - 1)^2 + (10 - 2)^2} = \\sqrt{6^2 + 8^2} = 10$.",
+        "Vì $I_1I_2 = 10 > R_1 + R_2 = 2 + 4 = 6$ nên hai đường tròn nằm ngoài nhau.",
+        "Do đó hai đường tròn có đúng $4$ tiếp tuyến chung ($2$ tiếp tuyến chung ngoài và $2$ tiếp tuyến chung trong)."
+      ],
+      "solved": true
+    },
+    {
+      "t": "tf",
+      "q": "Theo bản đồ tọa độ địa lý, sân bay $A$ có vĩ độ $21^{\\circ}$ Bắc, kinh độ $105{,}5^{\\circ}$ Đông; sân bay $B$ có vĩ độ $15^{\\circ}$ Bắc, kinh độ $108{,}5^{\\circ}$ Đông. Một máy bay bay thẳng từ $A$ đến $B$, tại thời điểm $t$ giờ ($t \\ge 0$) kể từ lúc xuất phát, máy bay ở vị trí có vĩ độ $x^{\\circ}$ Bắc và kinh độ $y^{\\circ}$ Đông thỏa mãn $\\begin{cases} x = 21 - 4t \\\\ y = 105{,}5 + 2t \\end{cases}$. Xét tính đúng/sai của các mệnh đề sau:",
+      "s": [
+        "Thời gian bay từ sân bay $A$ đến sân bay $B$ là $1{,}5$ giờ.",
+        "Tại thời điểm $1$ giờ kể từ lúc cất cánh, máy bay ở vị trí có vĩ độ $17^{\\circ}$ Bắc.",
+        "Tại thời điểm $0{,}5$ giờ kể từ lúc cất cánh, máy bay ở vị trí có kinh độ $107^{\\circ}$ Đông.",
+        "Trên hệ trục $(x; y)$, đường bay của máy bay nằm trên đường thẳng có phương trình $x + 2y - 232 = 0$."
+      ],
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "sol": [
+        "Ý 1 (Đúng): Máy bay đến $B$ khi $21 - 4t = 15$ và $105{,}5 + 2t = 108{,}5$, giải được $t = 1{,}5$ giờ.",
+        "Ý 2 (Đúng): Với $t = 1$, vĩ độ của máy bay là $x = 21 - 4\\cdot 1 = 17^{\\circ}$ Bắc.",
+        "Ý 3 (Sai): Với $t = 0{,}5$, kinh độ của máy bay là $y = 105{,}5 + 2\\cdot 0{,}5 = 106{,}5^{\\circ}$ Đông, không phải $107^{\\circ}$ Đông.",
+        "Ý 4 (Đúng): Từ phương trình thứ nhất ta có $2t = 10{,}5 - \\frac{x}{2}$, thế vào phương trình thứ hai: $y = 105{,}5 + 10{,}5 - \\frac{x}{2} = 116 - \\frac{x}{2} \\Leftrightarrow x + 2y - 232 = 0$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "mc",
+      "q": "Gia đình bạn Minh dự định kê một chiếc tủ vào vị trí gầm cầu thang có mặt cắt là hình thang vuông với hai đáy đứng lần lượt là $120\\text{ cm}$ và $240\\text{ cm}$, chiều cao hình thang (bề ngang gầm cầu thang) là $160\\text{ cm}$. Chiếc tủ có bề ngang $85\\text{ cm}$, được kê sát cạnh đứng cao $240\\text{ cm}$ và có chiều cao là số nguyên dương $h$ (đơn vị: $\\text{cm}$). Giá trị lớn nhất của $h$ để chiếc tủ không chạm vào cầu thang là",
+      "o": [
+        "$175$",
+        "$176$",
+        "$177$",
+        "$180$"
       ],
       "a": 1,
       "sol": [
-        "Đặt $M(a; 0)$ và $N(0; b)$ với $a > 0, b > 0$. Phương trình đoạn chắn của $\\Delta$ là $\\frac{x}{a} + \\frac{y}{b} = 1$.",
-        "Vì $E(1;4) \\in \\Delta$ nên $\\frac{1}{a} + \\frac{4}{b} = 1$.",
-        "Ta có $OM + ON = a + b = (a + b)\\left(\\frac{1}{a} + \\frac{4}{b}\\right) = 1 + 4 + \\frac{b}{a} + \\frac{4a}{b} = 5 + \\frac{b}{a} + \\frac{4a}{b}$.",
-        "Áp dụng bất đẳng thức Cô-si: $\\frac{b}{a} + \\frac{4a}{b} \\ge 2\\sqrt{\\frac{b}{a}\\cdot\\frac{4a}{b}} = 4 \\Rightarrow OM + ON \\ge 5 + 4 = 9$.",
-        "Dấu bằng xảy ra khi $\\frac{b}{a} = \\frac{4a}{b} \\Leftrightarrow b = 2a$, suy ra $a = 3, b = 6$. Chọn đáp án $9$."
+        "Gắn hệ trục tọa độ $Oxy$ sao cho đáy ngang của gầm cầu thang nằm trên trục $Ox$ từ $O(0; 0)$ đến $B(160; 0)$, cạnh đứng cao $240\\text{ cm}$ nằm trên $Oy$ từ $O(0; 0)$ đến $A(0; 240)$, và cạnh đứng cao $120\\text{ cm}$ nối $B(160; 0)$ với $C(160; 120)$.",
+        "Đường thẳng dốc cầu thang đi qua $A(0; 240)$ và $C(160; 120)$ có hệ số góc $k = \\frac{120 - 240}{160 - 0} = -\\frac{3}{4}$, nên có phương trình $y = 240 - \\frac{3}{4}x$.",
+        "Chiếc tủ bề ngang $85\\text{ cm}$ kê sát trục $Oy$ chiếm đoạn $0 \\le x \\le 85$, nên chiều cao tối đa bị giới hạn tại mép ngoài $x = 85$.",
+        "Thay $x = 85$: $y(85) = 240 - \\frac{3 \\cdot 85}{4} = 240 - 63{,}75 = 176{,}25\\text{ cm}$.",
+        "Vì $h$ là số nguyên dương và $h \\le 176{,}25$ nên giá trị lớn nhất của $h$ là $176$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "fill",
+      "q": "Một nhà vòm chứa máy bay có mặt cắt đứng là hình nửa elip rộng $24\\text{ m}$ và cao $9\\text{ m}$ (phía trên mặt nền nằm ngang). Chọn hệ trục tọa độ $Oxy$ sao cho gốc $O$ là trung điểm nền nhà vòm, trục $Ox$ nằm trên nền nhà và trục $Oy$ hướng thẳng đứng lên trên. Khoảng cách theo phương thẳng đứng từ một điểm trên nền cách tâm $O$ một đoạn $6\\text{ m}$ lên đến nóc nhà vòm (làm tròn đến hàng phần trăm theo đơn vị mét) bằng [[0]].",
+      "a": [
+        7.79
+      ],
+      "e": 0.006,
+      "sol": [
+        "Nửa elip mặt cắt có độ dài trục lớn $2a = 24 \\Rightarrow a = 12$ và nửa trục bé $b = 9$.",
+        "Phương trình chính tắc của elip là $\\frac{x^2}{144} + \\frac{y^2}{81} = 1$ (với $y \\ge 0$).",
+        "Điểm trên nền cách tâm $O$ một đoạn $6\\text{ m}$ có hoành độ $|x| = 6$. Thay $x^2 = 36$ vào phương trình elip:",
+        "$\\frac{36}{144} + \\frac{y^2}{81} = 1 \\Leftrightarrow \\frac{1}{4} + \\frac{y^2}{81} = 1 \\Leftrightarrow \\frac{y^2}{81} = \\frac{3}{4} \\Rightarrow y = \\frac{9\\sqrt{3}}{2} \\approx 7{,}794\\text{ m}$.",
+        "Làm tròn đến hàng phần trăm ta được chiều cao là $7{,}79\\text{ m}$."
+      ],
+      "solved": true
+    },
+    {
+      "t": "drag",
+      "q": "Một tháp làm nguội của một nhà máy có mặt cắt đứng là hình hypebol có phương trình $\\frac{x^2}{20^2} - \\frac{y^2}{30^2} = 1$ (đơn vị: mét). Biết chiều cao của tháp là $100\\text{ m}$ và khoảng cách từ nóc tháp đến tâm đối xứng của hypebol bằng $\\frac{2}{3}$ khoảng cách từ tâm đối xứng đến đáy tháp. Khi đó bán kính nóc tháp và bán kính đáy tháp (làm tròn đến hàng phần trăm) lần lượt là [[0]] mét và [[1]] mét.",
+      "c": [
+        "$33{,}33$",
+        "$44{,}72$",
+        "$30{,}00$",
+        "$40{,}00$",
+        "$50{,}00$",
+        "$28{,}28$"
+      ],
+      "a": [
+        0,
+        1
+      ],
+      "sol": [
+        "Gọi khoảng cách từ nóc tháp đến tâm đối xứng là $h_1$ và từ tâm đối xứng đến đáy tháp là $h_2$. Theo giả thiết: $h_1 + h_2 = 100$ và $h_1 = \\frac{2}{3}h_2$, suy ra $h_1 = 40\\text{ m}$ và $h_2 = 60\\text{ m}$.",
+        "Ô trống 1 (bán kính nóc tháp): Thay $y = 40$ vào phương trình hypebol ta được $\\frac{x^2}{400} = 1 + \\frac{40^2}{900} = 1 + \\frac{16}{9} = \\frac{25}{9} \\Rightarrow x = 20 \\cdot \\frac{5}{3} = \\frac{100}{3} \\approx 33{,}33\\text{ m}$.",
+        "Ô trống 2 (bán kính đáy tháp): Thay $y = -60$ vào phương trình hypebol ta được $\\frac{x^2}{400} = 1 + \\frac{60^2}{900} = 1 + 4 = 5 \\Rightarrow x = 20\\sqrt{5} \\approx 44{,}72\\text{ m}$."
       ],
       "solved": true
     },
